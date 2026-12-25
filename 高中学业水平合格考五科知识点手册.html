@@ -1,0 +1,3703 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>河南省合格考 · 五科知识点精讲手册（2025 级高二阶段）</title>
+<style>
+:root{
+  --paper:#f7f8fa;
+  --paper-2:#ffffff;
+  --ink:#191c21;
+  --ink-2:#3a424c;
+  --muted:#68717e;
+  --line:#e2e5eb;
+  --line-2:#eef0f4;
+  --red:#b23a2e;
+  --red-deep:#8a2118;
+  --gold:#c08a3e;
+  --shadow:0 1px 2px rgba(20,24,30,.03),0 6px 18px rgba(20,24,30,.04);
+  --fs-body:17.5px;
+  --fs-small:14.8px;
+  --fs-table:15.8px;
+  --fs-th:14.8px;
+  --fs-callout:15.8px;
+  --fs-h3:23px;
+  --fs-h4:17px;
+  --fs-yw:18px;
+  --fs-note:15.8px;
+  --fs-code:15.4px;
+  --fs-step:15.4px;
+  --fs-kv:14.8px;
+  --fs-formula:18px;
+}
+body.zoom-1{
+  --fs-body:19.5px;--fs-small:16.2px;--fs-table:17.2px;--fs-th:16.2px;--fs-callout:17.2px;
+  --fs-h3:25px;--fs-h4:18.5px;--fs-yw:19.6px;--fs-note:17.2px;--fs-code:17px;--fs-step:17px;--fs-kv:16.2px;--fs-formula:19.4px;
+}
+body.zoom-2{
+  --fs-body:21.5px;--fs-small:18px;--fs-table:19px;--fs-th:18px;--fs-callout:19px;
+  --fs-h3:27px;--fs-h4:20.5px;--fs-yw:21.6px;--fs-note:19px;--fs-code:18.6px;--fs-step:18.6px;--fs-kv:17.8px;--fs-formula:21px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:var(--fs-body);line-height:1.9;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+.serif{font-family:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","SimSun",serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 26px 80px}
+
+/* 顶部阅读进度 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--red);z-index:120;transition:width .1s linear}
+
+/* ---------- 顶部导航 ---------- */
+.topnav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1000px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:4px;height:58px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.brand{font-weight:900;font-size:18px;color:var(--red-deep);text-decoration:none;margin-right:10px;white-space:nowrap;letter-spacing:.02em}
+.topnav a.nav-link{color:var(--ink-2);text-decoration:none;font-size:15px;font-weight:500;padding:7px 12px;border-radius:20px;white-space:nowrap;transition:.15s}
+.topnav a.nav-link:hover{background:#f0f2f5;color:var(--red-deep)}
+.topnav a.nav-link.active{background:var(--red-deep);color:#fff}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px;flex:none}
+.tool-btn{border:1px solid var(--line);color:var(--ink-2);background:#fff;border-radius:20px;font-size:13.5px;font-weight:600;padding:6px 11px;cursor:pointer;white-space:nowrap;font-family:inherit;line-height:1.2}
+.tool-btn:hover{border-color:var(--red-deep);color:var(--red-deep)}
+.print-btn{border:1px solid var(--red-deep);color:var(--red-deep);background:transparent;border-radius:20px;font-size:13.5px;font-weight:600;padding:6px 14px;cursor:pointer;white-space:nowrap;font-family:inherit;line-height:1.2;margin-left:2px}
+.print-btn:hover{background:var(--red-deep);color:#fff}
+
+/* ---------- 封面 ---------- */
+.hero{position:relative;overflow:hidden;background:#fff;border-bottom:1px solid var(--line);color:var(--ink);padding:56px 26px 46px}
+.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#b23a2e 0%,#d08a5a 52%,#1f6f68 100%)}
+.hero::after{content:"学";position:absolute;right:2%;bottom:-22%;font-family:"Noto Serif CJK SC",serif;font-size:clamp(200px,28vw,320px);line-height:1;color:rgba(25,28,33,.035);font-weight:700;pointer-events:none}
+.hero-in{max-width:1000px;margin:0 auto;position:relative;z-index:1}
+.kicker{font-size:13px;letter-spacing:.2em;color:var(--red);font-weight:800}
+.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.22;margin:16px 0 8px;font-weight:900;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero-sub{font-size:clamp(15px,1.9vw,19px);color:var(--ink-2);margin:8px 0 26px;letter-spacing:.03em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px}
+.hero-meta span{font-size:13.4px;font-weight:500;color:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:6px 14px;background:#f7f8fa}
+
+/* ---------- 通用 ---------- */
+h2{font-size:clamp(28px,3.6vw,40px);margin:0;line-height:1.28;font-weight:900;letter-spacing:-.01em}
+h3{font-size:var(--fs-h3);margin:46px 0 12px;padding-left:14px;border-left:5px solid var(--accent,var(--red));line-height:1.45;font-weight:800;letter-spacing:.01em}
+h4{font-size:var(--fs-h4);margin:0;font-weight:800;line-height:1.5}
+p{margin:10px 0}
+.lead{font-size:19.2px;color:var(--ink-2);line-height:1.9}
+.lead strong{color:var(--red-deep)}
+a{color:var(--red-deep)}
+.small{font-size:var(--fs-small);color:var(--muted);line-height:1.8}
+
+/* ---------- 速通 ---------- */
+.crash{padding-top:40px}
+.crash .lead{font-size:18.8px;color:#443514;background:#fffbef;border-left:4px solid #e0bd6e;padding:14px 18px;border-radius:0 10px 10px 0}
+.crash .lead strong{color:var(--red-deep)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 8px}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 15px}
+.step span{font-family:Georgia,serif;font-size:13.4px;letter-spacing:.1em;color:var(--red);font-weight:700}
+.step h4{margin:4px 0 6px;font-size:18.5px;line-height:1.4}
+.step p{font-size:var(--fs-step);color:var(--ink-2);margin:0;line-height:1.82}
+.note{background:#fffbef;border:1px solid #ecd9ae;border-radius:12px;padding:15px 20px;font-size:var(--fs-note);color:#574413;margin:20px 0;line-height:1.85}
+.note b{color:#7a4a06}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:14px 0 8px}
+.pack{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c,var(--red));border-radius:12px;padding:15px 18px 14px}
+.pack .ph{display:flex;align-items:baseline;gap:10px;margin-bottom:2px}
+.pack .pno{font-family:Georgia,serif;font-size:13.6px;font-weight:700;color:var(--c,var(--red));letter-spacing:.08em}
+.pack h4{font-size:20px;margin:0;color:var(--c,var(--red))}
+.pack .tagline{font-size:var(--fs-small);color:var(--muted);margin:2px 0 4px}
+.pack ol{margin:6px 0 10px;padding-left:24px}
+.pack li{font-size:15.6px;line-height:1.82;margin:5px 0}
+.pack li b{color:var(--ink)}
+.mn{background:#f4f6f9;border:1px solid var(--line);color:#222932;border-radius:10px;padding:10px 14px;font-size:15.4px;line-height:1.75;letter-spacing:.02em}
+.mn b{color:var(--c,var(--red));margin-right:8px;letter-spacing:.1em}
+.flowbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px 14px;margin:10px 0}
+.flowbox .ft{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:6px}
+.flowbox .ft b{font-size:17.5px;color:var(--c,var(--red))}
+.flowbox .ft span{font-size:var(--fs-small);color:var(--muted)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:8px;counter-reset:fs;margin:0}
+.fstep{counter-increment:fs;position:relative;background:#f8f9fb;border:1px solid var(--line-2);border-radius:9px;padding:8px 12px 8px 40px;font-size:var(--fs-small);color:var(--ink-2);line-height:1.6}
+.fstep::before{content:counter(fs);position:absolute;left:10px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:var(--c,var(--red));color:#fff;font-size:12.5px;line-height:22px;text-align:center;font-weight:700;font-family:Georgia,serif}
+.fstep b{display:block;font-size:15px;color:var(--ink)}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:7px 26px;margin:10px 0 0;padding-left:24px}
+.rules li{font-size:15.8px;line-height:1.82;padding-left:2px}
+.night{width:100%;border-collapse:collapse;font-size:15.6px;min-width:0}
+.night td{padding:9px 12px;border-bottom:1px solid var(--line-2);line-height:1.7}
+.night td:first-child{white-space:nowrap;font-weight:800;color:var(--red-deep);width:24%}
+.night td:last-child{width:56px;text-align:center;color:var(--muted);font-size:18px;white-space:nowrap}
+.night tr:last-child td{border-bottom:none}
+
+/* ---------- 学科区块 ---------- */
+.subject{padding-top:26px;margin-top:46px;border-top:1px solid var(--line);scroll-margin-top:70px}
+.subject-head{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.subj-no{font-family:Georgia,"Times New Roman",serif;font-size:58px;line-height:1;font-weight:700;color:var(--accent);opacity:.24}
+.subj-title small{display:block;font-size:12.8px;letter-spacing:.14em;color:var(--accent);font-weight:800;margin-bottom:2px}
+.exam-card{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px;margin:18px 0 4px}
+.exam-card div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font-size:15px;line-height:1.65}
+.exam-card b{display:block;font-size:11.8px;letter-spacing:.08em;color:var(--accent);font-weight:800;margin-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.chip{font-size:14px;padding:5px 14px;border-radius:18px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid transparent;font-weight:700}
+.chip.ghost{background:transparent;border-color:var(--line);color:var(--ink-2);font-weight:400}
+
+/* 说人话框 */
+.dummies{position:relative;background:#fffaf0;border:1.5px dashed #e0bd6e;border-radius:14px;padding:15px 20px 14px;margin:18px 0 24px}
+.dummies .tag{display:inline-block;background:#2b2f36;color:#ffe9a8;font-size:12.4px;font-weight:800;letter-spacing:.14em;padding:3px 10px;border-radius:4px;margin-bottom:8px}
+.dummies h4{font-size:18px;margin:0 0 4px;color:#5a3b00}
+.dummies ul{margin:4px 0 0;padding-left:22px}
+.dummies li{font-size:var(--fs-callout);line-height:1.85;margin:5px 0;color:#33290f}
+.dummies .mn{margin-top:10px;background:#fff;border-color:#edd9ab}
+
+/* ---------- 表格 ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;margin:14px 0 22px}
+table{width:100%;border-collapse:collapse;font-size:var(--fs-table);min-width:760px}
+th{background:#f4f6f8;color:var(--accent-ink,var(--ink));text-align:left;padding:12px 14px;font-weight:800;font-size:var(--fs-th);letter-spacing:.02em;border-bottom:2px solid var(--line);white-space:nowrap}
+td{padding:12px 14px;border-bottom:1px solid var(--line-2);vertical-align:top;line-height:1.82}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:nth-child(even){background:#fafbfc}
+td:first-child{font-weight:800;color:var(--accent-ink);width:18%;white-space:nowrap}
+code{font-family:"Cambria Math","Times New Roman",Georgia,serif;font-size:var(--fs-code);color:#1b2026;background:#f1f3f6;border-radius:4px;padding:1px 4px}
+td code,.mono{font-family:"Cambria Math","Times New Roman",Georgia,serif;font-size:var(--fs-code);color:#1b2026;background:#f1f3f6;border-radius:4px;padding:0 4px}
+.f{font-family:"Cambria Math","Times New Roman",Georgia,serif;font-weight:600;color:#1d2228;white-space:nowrap}
+.hl{background:linear-gradient(transparent 58%,#ffe3aa 58%);padding:0 1px}
+.warn-t{color:#b4451f;font-weight:700}
+
+/* ---------- 提示框 ---------- */
+.callout{border:1px solid var(--line);border-left:4px solid var(--accent,var(--red));background:#fff;border-radius:0 12px 12px 0;padding:16px 22px;margin:18px 0}
+.callout h4{margin-bottom:6px;font-size:17.5px;color:var(--accent-ink)}
+.callout p,.callout li{font-size:var(--fs-callout);line-height:1.85}
+.callout.tip{border-left-color:#1f6f68;background:#f6fbfa;border-color:#d6eae7;border-left-color:#1f6f68}
+.callout.tip h4{color:#11504a}
+.callout.warn{border-left-color:#c08a3e;background:#fffbf2;border-color:#f0e0c0;border-left-color:#c08a3e}
+.callout.warn h4{color:#7a4f10}
+.callout.purple{border-left-color:#694a8b;background:#faf8fd;border-color:#e6dcf1;border-left-color:#694a8b}
+.callout.purple h4{color:#46305f}
+.callout ul{margin:4px 0 0;padding-left:22px}
+.callout li{margin:3px 0}
+
+/* ---------- 列表 ---------- */
+.mistakes{counter-reset:m;list-style:none;padding:0;margin:6px 0 0}
+.mistakes li{counter-increment:m;position:relative;padding-left:34px;margin:9px 0;font-size:var(--fs-callout);line-height:1.85}
+.mistakes li::before{content:counter(m);position:absolute;left:0;top:5px;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:12.8px;line-height:24px;text-align:center;font-weight:700;font-family:Georgia,serif}
+.recite{list-style:none;padding:0;margin:6px 0 0;counter-reset:r}
+.recite li{counter-increment:r;position:relative;padding:8px 0 8px 38px;border-bottom:1px dashed var(--line-2);font-size:var(--fs-callout);line-height:1.82}
+.recite li:last-child{border-bottom:none}
+.recite li::before{content:counter(r,decimal-leading-zero);position:absolute;left:0;top:9px;font-family:Georgia,serif;font-size:12.8px;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.recite b{color:var(--accent-ink)}
+.recite .e{color:#c0260c;font-style:normal;font-weight:700;border-bottom:2px dotted #e08a66}
+
+/* ---------- 虚词卡片 ---------- */
+.kv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:8px;margin:12px 0 20px}
+.kv{background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 11px;font-size:var(--fs-kv);line-height:1.65;color:var(--ink-2)}
+.kv b{display:inline-block;font-family:"Noto Serif CJK SC",serif;font-size:19px;color:var(--accent-ink);margin-right:5px}
+
+/* ---------- 公式块 ---------- */
+.formula-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:10px 0 18px}
+.formula{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.formula span{display:block;font-size:12.8px;letter-spacing:.05em;color:var(--muted);margin-bottom:2px}
+.formula strong{font-family:"Cambria Math","Times New Roman",Georgia,serif;font-size:var(--fs-formula);font-weight:600;color:#14191f;line-height:1.6}
+
+/* ---------- 页脚 ---------- */
+footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 10px;color:var(--muted);font-size:14px}
+footer p{margin:4px 0}
+
+.backtop{position:fixed;right:20px;bottom:24px;z-index:80;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--red-deep);font-size:18px;line-height:1;cursor:pointer;box-shadow:var(--shadow);display:none;font-family:inherit}
+.backtop.show{display:block}
+.backtop:hover{background:var(--red-deep);color:#fff;border-color:var(--red-deep)}
+
+/* 古诗文原文 */
+.yw{border:1px solid var(--line);border-left:4px solid var(--accent);background:#fff;padding:18px 22px 14px;margin:16px 0 20px;border-radius:0 8px 8px 0}
+.yw h4{margin:0 0 10px;font-size:18px;color:var(--accent-ink);letter-spacing:.02em}
+.yw h4 small{font-weight:500;font-size:13px;color:var(--muted);margin-left:8px;letter-spacing:0}
+.yw .txt{font-family:"Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;font-size:var(--fs-yw);line-height:2.2;letter-spacing:.02em;color:#1d1912}
+.yw .txt p{margin:0 0 3px}
+.yw .txt .e{color:#c0260c;font-weight:700;background:#fdeee6;border-radius:3px;padding:0 1px;font-style:normal}
+.yw .hint{margin:10px 0 0;padding-top:9px;border-top:1px dashed var(--line);font-size:14.8px;color:#4f4739;line-height:1.95}
+.yw .hint b{color:#8a2118}
+ul.tight{margin:0;padding-left:20px}
+ul.tight li{margin-bottom:8px;line-height:1.85}
+
+table.pol2{table-layout:fixed;min-width:0}
+table.pol2 th{white-space:normal}
+table.pol2 td:first-child{white-space:normal;width:56%;font-weight:400;color:var(--ink)}
+table.pol2 td:last-child{width:44%}
+
+/* 手机端：表格自动变成卡片，避免左右拖动 */
+@media screen and (max-width:820px){
+  .wrap{padding:0 17px 60px}
+  .steps{grid-template-columns:1fr}
+  .packs{grid-template-columns:1fr}
+  .rules{grid-template-columns:1fr}
+  .hero{padding:44px 18px 38px}
+  .subject-head{grid-template-columns:auto 1fr;gap:10px}
+  .subj-no{font-size:38px}
+  .subj-title small{letter-spacing:.04em;font-size:11px;line-height:1.6}
+  h3{font-size:21px;margin-top:38px}
+  .lead,.crash .lead{font-size:17.6px}
+  .exam-card{grid-template-columns:repeat(2,1fr)}
+  .flowbox .ft{flex-direction:column;gap:0}
+  .rules{padding-left:20px}
+  body.zoom-1{--fs-body:19px;--fs-table:16.4px;--fs-callout:16.6px}
+  body.zoom-2{--fs-body:20.6px;--fs-table:17.8px;--fs-callout:18px}
+}
+@media screen and (max-width:760px){
+  .table-wrap{overflow:visible;border:none;background:transparent;border-radius:0;margin:14px 0 20px}
+  table:not(.no-stack){min-width:0;display:block;width:100%}
+  table:not(.no-stack) thead{display:none}
+  table:not(.no-stack) tbody{display:block}
+  table:not(.no-stack) tr{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:12px 15px}
+  table:not(.no-stack) tr:nth-child(even){background:#fff}
+  table:not(.no-stack) td{display:block;width:auto;border:none;padding:5px 0;white-space:normal;line-height:1.82}
+  table:not(.no-stack) td::before{content:attr(data-label);display:block;font-size:12.6px;font-weight:800;letter-spacing:.04em;color:var(--accent,var(--red));margin-bottom:1px}
+  table:not(.no-stack) td:first-child{font-size:17.5px;color:var(--ink);padding-top:0;width:auto}
+  table:not(.no-stack) td:first-child::before{display:none}
+  table.pol2 td:first-child{font-size:16px;font-weight:700;color:var(--ink)}
+  table.pol2 td:first-child::before{display:block;color:var(--accent,var(--red));font-size:12.6px;font-weight:800}
+  table.pol2 td:last-child{width:auto}
+  .night{display:table}
+  .night tbody{display:table-row-group}
+  .night tr{display:table-row;border:none;border-radius:0;margin:0;padding:0;background:transparent}
+  .night td{display:table-cell;padding:9px 8px;border-bottom:1px solid var(--line-2);white-space:normal}
+  .night td::before{display:none}
+}
+
+@media print{
+  @page{size:A4;margin:12mm 11mm}
+  body,body.zoom-1,body.zoom-2{
+    --fs-body:11pt;--fs-small:9.6pt;--fs-table:10pt;--fs-th:9.5pt;--fs-callout:10.2pt;--fs-h3:14pt;
+    --fs-h4:10.8pt;--fs-yw:12pt;--fs-note:10.2pt;--fs-code:9.8pt;--fs-step:10pt;--fs-kv:9.6pt;--fs-formula:11.4pt;
+  }
+  body{background:#fff;line-height:1.72}
+  .topnav,.print-btn,.tools,.progress,.backtop,.hero::before,.hero::after{display:none!important}
+  .hero{background:#fff!important;color:#111;padding:0 0 6mm;border-bottom:2pt solid #8a2118}
+  .hero .kicker{color:#8a2118}
+  .hero h1 em{color:#8a2118}
+  .hero-sub,.hero-meta span{color:#222;border-color:#bbb;background:none}
+  .wrap{max-width:none;padding:0}
+  .intro{padding-top:6mm;page-break-after:always}
+  .crash{padding-top:5mm}
+  .subject{page-break-before:always;border-top:none;margin-top:0;padding-top:0}
+  .table-wrap{overflow:visible}
+  table{min-width:0;font-size:var(--fs-table)}
+  table{display:table!important}
+  thead{display:table-header-group!important}
+  tbody{display:table-row-group!important}
+  tr{display:table-row!important;border:none!important;padding:0!important;margin:0!important;background:transparent!important}
+  td{display:table-cell!important;padding:5pt 7pt!important;border-bottom:.6pt solid #ddd!important;white-space:normal}
+  td:first-child{white-space:normal}
+  td::before{display:none!important}
+  .callout,.step,.exam-card div,.kv,.formula,.recite li,tr,.pack,.flowbox,.dummies{break-inside:avoid}
+  h3,h4{break-after:avoid}
+  .flow.flow{grid-template-columns:repeat(4,1fr)}
+  .flow.flow7{grid-template-columns:repeat(4,1fr)}
+  .flow.flow5{grid-template-columns:repeat(5,1fr)}
+  .flow.flow4{grid-template-columns:repeat(4,1fr)}
+  .flow.flow3{grid-template-columns:repeat(3,1fr)}
+  .pack-last{grid-column:auto}
+  .mistakes li{margin:5px 0;line-height:1.72}
+  .formula-grid{gap:7px;margin:7px 0 12px}
+  .formula{padding:7px 10px}
+  .callout p,.callout li{line-height:1.75}
+  .exam-card{grid-template-columns:repeat(5,1fr);gap:5px;margin:10px 0 2px}
+  .exam-card div{padding:6px 8px;font-size:9pt;line-height:1.55}
+  .exam-card b{font-size:8pt}
+  .chips{gap:5px;margin:9px 0 3px}
+  .chip{font-size:9pt;padding:3px 9px}
+  .dummies{padding:10px 14px;margin:10px 0 14px}
+  .dummies li{margin:3px 0;line-height:1.75}
+  .dummies h4{font-size:12pt}
+  .dummies .tag{font-size:8pt;margin-bottom:4px;padding:2px 7px}
+  .dummies .mn{margin-top:7px;padding:7px 10px}
+  .subject h3{margin:7mm 0 2mm}
+  .crash h3{margin:5mm 0 1.6mm}
+  .crash h3.pb{break-before:page;margin-top:0}
+  .crash .rules{gap:4px 20px;margin-top:2mm}
+  .crash .rules li{font-size:9.6pt;line-height:1.7}
+  .crash .night td{padding:5px 8px}
+  .crash .note{margin:10px 0 0;padding:10px 14px}
+  .night{break-inside:avoid}
+  .mn{background:#fff!important;color:#111!important;border:.8pt solid #999}
+  .mn b{color:#8a2118!important}
+  .dummies{background:#fffdf5}
+  .crash .lead{background:#fff;border-left:2pt solid #c08a3e}
+  .yw{break-inside:auto}
+  .yw h4{break-after:avoid}
+  .yw .hint{break-before:avoid}
+  .callout.allowbreak{break-inside:auto}
+  .callout.allowbreak h4{break-after:avoid}
+}
+
+
+.flow7{grid-template-columns:repeat(auto-fit,minmax(118px,1fr))}
+@media screen and (max-width:820px){
+  .hero-meta span:nth-child(2),.hero-meta span:nth-child(4){display:none}
+}
+
+@media screen and (min-width:821px){
+  .packs{grid-template-columns:repeat(2,1fr)}
+  .pack.pack-last{grid-column:1/-1}
+}
+code sub,code sup,strong sub,strong sup{font-size:.78em;line-height:0}
+code sup,strong sup{vertical-align:.5em}
+code sub,strong sub{vertical-align:-.18em}
+code sup sub,code sub sup,strong sup sub,strong sub sup{font-size:.88em}</style>
+</head>
+<body id="top">
+<div class="progress" id="progress"></div>
+
+<nav class="topnav">
+  <div class="nav-in">
+    <a class="brand" href="#top">学考手册</a>
+    <a class="nav-link" href="#crash">速通</a>
+    <a class="nav-link" href="#intro">总览</a>
+    <a class="nav-link" href="#chinese">语文</a>
+    <a class="nav-link" href="#math">数学</a>
+    <a class="nav-link" href="#english">英语</a>
+    <a class="nav-link" href="#physics">物理</a>
+    <a class="nav-link" href="#politics">政治</a>
+    <a class="nav-link" href="#plan">冲刺</a>
+    <div class="tools">
+      <button class="tool-btn" id="zoomBtn" type="button" title="切换字号">字号：标准</button>
+      <button class="print-btn" onclick="window.print()">打印 / 存 PDF</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="kicker">河南省普通高中学业水平合格性考试　·　2025 级高二阶段</div>
+    <h1>五科知识点<em>精讲手册</em></h1>
+    <p class="hero-sub">语文 · 数学 · 英语 · 物理 · 思想政治　｜　河南专版 · 大白话速通 · 大字舒适版</p>
+    <div class="hero-meta">
+      <span>全省统一命题 · 每科 100 分</span>
+      <span>先看“傻瓜速通” 10 分钟</span>
+      <span>2026 年 12 月 26—27 日考试</span>
+      <span>语数外 90 分钟 · 物理/政治 80 分钟</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" style="--accent:#b23a2e;--accent-ink:#8a2118;--accent-soft:#f7e8e5">
+
+  <!-- ================= 傻瓜速通 ================= -->
+  <section class="crash" id="crash" style="--accent:#b23a2e;--accent-ink:#8a2118;--accent-soft:#f7e8e5">
+    <div class="kicker" style="color:var(--red);letter-spacing:.16em;font-size:12.6px;font-weight:800">先看这里　·　只要 10 分钟</div>
+    <h2>傻瓜速通：10 分钟搞懂这场考试</h2>
+    <p class="lead">这一节不讲课，只告诉你<strong>这场考试到底怎么回事、每科最少要做什么、上考场怎么下笔</strong>。时间紧就只看这一节；想拿高分、看细节，再往后翻各科。记住一句：<strong>合格考不是比谁考得高，是比谁不垫底。</strong></p>
+
+    <div class="steps">
+      <div class="step">
+        <span>01　考什么</span>
+        <h4>只考必修，没有偏题怪题</h4>
+        <p>语文背默、数学公式、英语时态、物理概念、政治主体，全是课本上现成的东西。把本手册的“必背”和“易错”吃透，就覆盖了绝大部分题。</p>
+      </div>
+      <div class="step">
+        <span>02　怎么算过</span>
+        <h4>不是 60 分及格，是不当最后 5%</h4>
+        <p>成绩按人数排队：前 20% 是 A，接着 30% 是 B，再 30% 是 C，剩下 20% 是 D 和 E，其中 <b>E 才是不合格，不超过 5%</b>。正常复习、不空题，基本掉不到 E。</p>
+      </div>
+      <div class="step">
+        <span>03　难不难</span>
+        <h4>不会做也别空着，写了就有分</h4>
+        <p>数学写公式、物理写公式和单位、政治抄材料加原理、语文把作文写满——都按步骤、按点给分。空着一定是 0 分，写了就可能得分。</p>
+      </div>
+    </div>
+
+    <h3 class="pb">五科“最小必过包”：每科只做三件事</h3>
+    <p class="small">时间不够就只做这三条；三条做到，过线基本没问题。每科后面的详细表格，是给想更稳的同学看的。</p>
+
+    <div class="packs">
+      <div class="pack" style="--c:#b23a2e">
+        <div class="ph"><span class="pno">01</span><h4>语文</h4></div>
+        <p class="tagline">90 分钟 · 先把白送的分拿到</p>
+        <ol>
+          <li><b>默写只背“标红字”。</b>翻到“六、必背古诗文原文”，每篇只看“默写提醒”，把标红的字在纸上写两遍。</li>
+          <li><b>作文照五段写。</b>标题 → 开头点题 → 三个分论点各一段 → 结尾回扣，写满要求字数；标题、开头、结尾都出现题目关键词。</li>
+          <li><b>选择题用排除法。</b>先划掉明显错的，剩下的读一遍选最顺的；文言实词看字形和上下文，不懂的先跳。</li>
+        </ol>
+        <div class="mn"><b>口诀</b>默写写对字　作文不跑题　选择不空题</div>
+      </div>
+
+      <div class="pack" style="--c:#2c5f8f">
+        <div class="ph"><span class="pno">02</span><h4>数学</h4></div>
+        <p class="tagline">90 分钟 · 先把会做的拿稳</p>
+        <ol>
+          <li><b>先背“十个必背公式”。</b>集合运算、指对运算、三角公式、向量坐标、正弦余弦定理，背到能默写。</li>
+          <li><b>先做四块送分题。</b>集合、复数、平面向量、概率统计，题型固定，套定义就能得分。</li>
+          <li><b>大题写三行。</b>写公式 → 代数据 → 写结论。算不出最后结果也要写，步骤分照给。</li>
+        </ol>
+        <div class="mn"><b>口诀</b>选填先拿分　大题写公式　绝不留空白</div>
+      </div>
+
+      <div class="pack" style="--c:#694a8b">
+        <div class="ph"><span class="pno">03</span><h4>英语</h4></div>
+        <p class="tagline">90 分钟 · 作文和阅读是大头</p>
+        <ol>
+          <li><b>背作文三段模板。</b>感谢 / 目的 → 两条细节 → 期待 / 落款，用本册“三段式万能框架”，考场上换几个词就能用。</li>
+          <li><b>语法只攻三处。</b>时态（现在完成时 vs 一般过去时）、被动语态、非谓语（to do / doing / done）。</li>
+          <li><b>阅读先看题干。</b>带着问题回原文找“同义词”，不要整篇翻译。</li>
+        </ol>
+        <div class="mn"><b>口诀</b>作文学三段　阅读划关键词　时态别写错</div>
+      </div>
+
+      <div class="pack" style="--c:#1f6f68">
+        <div class="ph"><span class="pno">04</span><h4>物理</h4></div>
+        <p class="tagline">80 分钟 · 计算题就靠两板斧</p>
+        <ol>
+          <li><b>先画受力图。</b>按“重力 → 弹力 → 摩擦力 → 其他力”的顺序，一步都不能少。</li>
+          <li><b>只练两个公式。</b><code>F=ma</code> 和动能定理 <code>W合=½mv²−½mv₀²</code>，能覆盖大多数计算题。</li>
+          <li><b>每个数字都带单位。</b>m、kg、s、N、J、W；单位写对也是得分点。</li>
+        </ol>
+        <div class="mn"><b>口诀</b>先画力　再列式　带单位</div>
+      </div>
+
+      <div class="pack pack-last" style="--c:#94651a">
+        <div class="ph"><span class="pno">05</span><h4>思想政治</h4></div>
+        <p class="tagline">80 分钟 · 主观题按点给分</p>
+        <ol>
+          <li><b>选择题先看主体。</b>党、政府、人大、政协、公民、企业，主体不对直接排除；“消除、杜绝、唯一”这类太绝对的话先怀疑。</li>
+          <li><b>主观题问什么答什么。</b>一条一句“原理 + 材料中……”，分点写，别写成一大段。</li>
+          <li><b>时政记“热词 + 一句万能话”。</b>看本册“时政热词 30 个”表，不用背新闻全文。</li>
+        </ol>
+        <div class="mn"><b>口诀</b>主体对　术语准　材料抄一句</div>
+      </div>
+    </div>
+
+    <h3>上考场照着做：五科时间怎么分</h3>
+    <p class="small">按河南卷时长排的。开考先看一眼，到点就换题，别在一道题上耗死；最后一定留几分钟检查涂卡。</p>
+
+    <div class="flowbox" style="--c:#b23a2e">
+      <div class="ft"><b>语文 · 90 分钟</b><span>作文必须留够 28 分钟</span></div>
+      <div class="flow flow7">
+        <div class="fstep"><b>默写</b>4 分钟</div>
+        <div class="fstep"><b>语言运用</b>12 分钟</div>
+        <div class="fstep"><b>文言文</b>18 分钟</div>
+        <div class="fstep"><b>诗歌</b>8 分钟</div>
+        <div class="fstep"><b>现代文</b>18 分钟</div>
+        <div class="fstep"><b>作文</b>28 分钟</div>
+        <div class="fstep"><b>检查</b>2 分钟</div>
+      </div>
+    </div>
+
+    <div class="flowbox" style="--c:#2c5f8f">
+      <div class="ft"><b>数学 · 90 分钟</b><span>选填 40 分钟内必须结束</span></div>
+      <div class="flow flow4">
+        <div class="fstep"><b>选择</b>约 28 分钟</div>
+        <div class="fstep"><b>填空</b>约 12 分钟</div>
+        <div class="fstep"><b>解答题</b>45 分钟</div>
+        <div class="fstep"><b>检查</b>5 分钟</div>
+      </div>
+    </div>
+
+    <div class="flowbox" style="--c:#694a8b">
+      <div class="ft"><b>英语 · 90 分钟</b><span>作文字迹要清楚</span></div>
+      <div class="flow flow5">
+        <div class="fstep"><b>语法填空 / 单选</b>15 分钟</div>
+        <div class="fstep"><b>完形填空</b>15 分钟</div>
+        <div class="fstep"><b>阅读理解</b>35 分钟</div>
+        <div class="fstep"><b>书面表达</b>20 分钟</div>
+        <div class="fstep"><b>检查涂卡</b>5 分钟</div>
+      </div>
+    </div>
+
+    <div class="flowbox" style="--c:#1f6f68">
+      <div class="ft"><b>物理 · 80 分钟</b><span>多选题宁少勿多</span></div>
+      <div class="flow flow4">
+        <div class="fstep"><b>选择题</b>25 分钟</div>
+        <div class="fstep"><b>实验与填空</b>15 分钟</div>
+        <div class="fstep"><b>计算题</b>30 分钟</div>
+        <div class="fstep"><b>检查</b>10 分钟</div>
+      </div>
+    </div>
+
+    <div class="flowbox" style="--c:#94651a">
+      <div class="ft"><b>思想政治 · 80 分钟</b><span>主观题一题都别空</span></div>
+      <div class="flow flow3">
+        <div class="fstep"><b>选择题</b>约 26 分钟</div>
+        <div class="fstep"><b>材料分析题</b>44 分钟</div>
+        <div class="fstep"><b>检查</b>10 分钟</div>
+      </div>
+    </div>
+
+    <h3>保命 10 条：现在就看一遍</h3>
+    <div class="callout warn">
+      <ol class="rules">
+        <li><b>证件。</b>准考证 + 身份证，今晚装进透明文具袋，出门前再摸一次。</li>
+        <li><b>时间。</b>物理、语文、政治、外语开考前 30 分钟到场，数学提前 20 分钟；<b>外语 10:15 后禁止入场</b>。</li>
+        <li><b>文具。</b>透明外壳黑色中性笔（带备用芯）、2B 涂卡铅笔、橡皮、直尺、三角板、圆规；手机、智能手表、涂改液、修正带一律不带。</li>
+        <li><b>先填信息。</b>开考先写姓名、考号，再动笔答题；选择题做完一题涂一题，别攒到最后。</li>
+        <li><b>不许提前交卷。</b>写完了就检查，别趴着，别发呆。</li>
+        <li><b>写在框内。</b>答案写在答题卡指定区域，作文别写出格子；字写正楷，不连笔。</li>
+        <li><b>绝不空题。</b>不会也写公式、术语、要点，哪怕只写两三行。</li>
+        <li><b>考完不对答案。</b>出考场直接准备下一科，别人说啥都不听。</li>
+        <li><b>今晚 23:00 前睡。</b>明早 6:40 起；早餐吃平时吃惯的，别喝太多水。</li>
+        <li><b>紧张就呼吸。</b>进考场前上一次厕所，坐下深呼吸 3 次。你不是一个人在考。</li>
+      </ol>
+    </div>
+
+    <h3>今晚怎么过：照着时间表做</h3>
+    <p class="small">今天是 12 月 25 日，明天上午 8:20 考物理。按你的时间往后顺延，做完一项勾一项；<strong>到 22:30 不管做到哪，都收手睡觉</strong>。</p>
+    <div class="table-wrap">
+      <table class="night no-stack">
+        <tbody>
+          <tr><td>18:40–19:20</td><td>物理：看“十六个必背公式”，读“受力分析顺序 + 计算题规范”，不做新题。</td><td>□</td></tr>
+          <tr><td>19:30–20:10</td><td>数学：背“十个必背公式”；做一套选填，会的认真做，不会的直接看答案。</td><td>□</td></tr>
+          <tr><td>20:20–21:00</td><td>语文：26 篇的“默写提醒”过一遍，只写标红字；看“五、写作”的五段结构。</td><td>□</td></tr>
+          <tr><td>21:10–21:50</td><td>英语：背应用文“三段式万能框架”；看时态、被动、非谓语三张表。</td><td>□</td></tr>
+          <tr><td>22:00–22:20</td><td>政治：主体定位表 + 时政热词 30 个，各读一遍，不背全文。</td><td>□</td></tr>
+          <tr><td>22:30</td><td>装透明文具袋（准考证、身份证、笔、2B 铅笔、橡皮、尺规），定闹钟，睡觉。</td><td>□</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <b>最后一句。</b>把会做的做对，把不会的写上，把字写清楚，把答题卡涂满——做到这四件事，你就能过。明天加油。
+    </div>
+
+  </section>
+
+  <!-- ================= 总览 ================= -->
+  <section class="intro" id="intro">
+    <h2>河南 2025 级：两天五科，先看日程</h2>
+    <p class="lead">你参加的是<strong>河南省 2025 级普通高中学生学业水平合格性考试（高二阶段）</strong>：全省统一命题、统一考试、统一阅卷，只考必修内容，每科卷面 100 分。考试就在 <strong>2026 年 12 月 26—27 日</strong>，五科两天考完；<strong>E 等级才是不合格</strong>，正常复习基本不会落到 E。抓基础、记准确、规范书写，就足够过关。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>日期</th><th>时间（时长）</th><th>科目</th><th>入场与迟到</th></tr></thead>
+        <tbody>
+          <tr><td><b>12 月 26 日</b> 周六</td><td>8:20–9:40（80 分钟）</td><td><b>物理</b></td><td>开考前 30 分钟入场；开考 15 分钟后不得入场</td></tr>
+          <tr><td><b>12 月 26 日</b> 周六</td><td>10:30–12:00（90 分钟）</td><td><b>数学</b></td><td>开考前 20 分钟入场；开考 15 分钟后不得入场</td></tr>
+          <tr><td><b>12 月 26 日</b> 周六</td><td>15:00–16:30（90 分钟）</td><td><b>语文</b></td><td>开考前 30 分钟入场；开考 15 分钟后不得入场</td></tr>
+          <tr><td><b>12 月 27 日</b> 周日</td><td>8:20–9:40（80 分钟）</td><td style="white-space:nowrap"><b>思想政治</b></td><td>开考前 30 分钟入场；开考 15 分钟后不得入场</td></tr>
+          <tr><td><b>12 月 27 日</b> 周日</td><td>10:30–12:00（90 分钟）</td><td><b>外语</b></td><td>开考前 30 分钟入场；<strong>开考前 15 分钟（10:15）后不得入场</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">信息技术：2027 年 1 月 5—6 日上午，另行通知，不在本次两天内。</p>
+
+    <div class="note">
+      <b>河南规则速记。</b>① 每科满分 100 分，成绩按人数比例分为 A、B、C、D、E 五等：A 约 20%、B 约 30%、C 约 30%、D 与 E 共约 20%，其中 <strong>E 为不合格</strong>（比例不超过 5%）；② 不合格可随下一年级<strong>补考一次</strong>；③ 合格考合格是普通高中毕业的主要依据；④ 考试期间<strong>不允许提前交卷</strong>；⑤ 开考 15 分钟后（外语为开考前 15 分钟）迟到不得入场。
+    </div>
+
+    <h3>五科考情总览（河南）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>科目</th><th>考试时间</th><th style="white-space:nowrap">时长 / 满分</th><th>河南考试范围</th><th>主攻方向</th></tr></thead>
+        <tbody>
+          <tr><td>物理</td><td>12 月 26 日 8:20–9:40</td><td style="white-space:nowrap">80 分钟 / 100 分</td><td>必修 1、2、3</td><td>牛顿定律；能量；电场电路；磁场与电磁感应初步</td></tr>
+          <tr><td>数学</td><td>12 月 26 日 10:30–12:00</td><td style="white-space:nowrap">90 分钟 / 100 分</td><td>必修第一、二册</td><td>公式与图像；集合函数；三角向量；概率统计</td></tr>
+          <tr><td>语文</td><td>12 月 26 日 15:00–16:30</td><td style="white-space:nowrap">90 分钟 / 100 分</td><td>必修上册、下册</td><td>默写零失误；文言实词虚词；作文不偏题</td></tr>
+          <tr><td style="white-space:nowrap">思想政治</td><td>12 月 27 日 8:20–9:40</td><td style="white-space:nowrap">80 分钟 / 100 分</td><td>必修 1–4 + 2024 年 4 月以来时政</td><td>主体定位；“原理 + 材料”；时政术语</td></tr>
+          <tr><td>外语</td><td>12 月 27 日 10:30–12:00</td><td style="white-space:nowrap">90 分钟 / 100 分</td><td>必修第一、二、三册</td><td>核心词汇；时态语态；非谓语；定语从句；应用文</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <b>三点提醒。</b>① 河南合格考全省统一命题，只考必修内容，题量小、基础题多——把本手册的“必背”“易错”吃透，比刷难题有用；② 等级按人数比例划，E 不超过 5%，正常复习基本不会落到 E，不必因一两道题慌；③ 思想政治的时政范围，2024 级文件写的是“2024 年 4 月以来国内外重要时事 + 党的二十大和二十届三中全会精神”，2025 级请以学校下发范围为准，本手册时政专题已把二十届四中全会、“十五五”、新质生产力等一并列入。
+    </div>
+
+  </section>
+
+  <!-- ================= 语文 ================= -->
+  <section class="subject" id="chinese" style="--accent:#b23a2e;--accent-ink:#8a2118;--accent-soft:#fbf0ee">
+    <div class="subject-head">
+      <div class="subj-no">01</div>
+      <div class="subj-title">
+        <small>CHINESE　·　必修上册 / 必修下册</small>
+        <h2>语文</h2>
+      </div>
+    </div>
+
+    <div class="exam-card">
+      <div><b>考试范围</b>必修上册、必修下册</div>
+      <div><b>考试时长</b>90 分钟（12 月 26 日 15:00–16:30）</div>
+      <div><b>卷面分值</b>100 分</div>
+      <div><b>常见题型</b>选择、文言阅读、诗歌鉴赏、默写、现代文阅读、写作</div>
+      <div><b>难度定位</b>基础为主，默写与语用是送分题</div>
+    </div>
+
+    <div class="chips">
+      <span class="chip">语言文字运用</span>
+      <span class="chip">文言文阅读</span>
+      <span class="chip">古代诗歌鉴赏</span>
+      <span class="chip">名篇名句默写</span>
+      <span class="chip">现代文阅读</span>
+      <span class="chip">写作</span>
+      <span class="chip">必背原文 26 篇</span>
+      <span class="chip ghost">名著：《乡土中国》《红楼梦》</span>
+    </div>
+
+    <div class="dummies">
+      <span class="tag">说人话 · 时间不够就看这里</span>
+      <h4>语文：最少时间怎么拿分</h4>
+      <ul>
+        <li><b>书翻到哪：</b>先看本节最后的“六、必背古诗文原文”，每篇只看标题下的“默写提醒”和标红的字——卷子上的默写题就出自这里。</li>
+        <li><b>作文别发愁：</b>不管什么题，都按“五、写作”的五段结构写——标题 → 开头点题 → 三段分论点 → 结尾回扣，标题和结尾一定出现题目关键词。</li>
+        <li><b>文言文读不懂：</b>别硬翻。先看注释，再看选择题选项（选项常是现成翻译），实词拿不准就按“字形 + 上下文”猜。</li>
+      </ul>
+      <div class="mn"><b>口诀</b>默写写对字　作文不跑题　选择不空题</div>
+    </div>
+
+    <h3>一、语言文字运用（约 20–25 分）</h3>
+    <p class="small">这一块是“纯基础题”，会就是会，不会就只能猜。复习方法只有一个：把下面表格里的易错点当成清单，逐条自测。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>常考方式</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>字音字形</td>
+            <td>
+              多音字据义定音：处（chǔ 理 / chù 所）、强（qiǎng 迫 / qiáng 大）、给（jǐ 予 / gěi）、殷（yān 红 / yīn 切）。<br>
+              形近字据义辨形：赡养/瞻仰、寒暄/喧哗、竣工/疏浚、沧桑/苍凉。<br>
+              常见别字（正 → 误）：迫不及待→迫不急待、川流不息→穿流不息、世外桃源→世外桃园、墨守成规→墨守陈规、走投无路→走头无路、一筹莫展→一愁莫展、针砭时弊→针贬时弊、相形见绌→相形见拙、卑躬屈膝→卑恭屈膝、趋之若鹜→趋之若骛、张皇失措→张惶失措、不胫而走→不径而走、破釜沉舟→破斧成舟、相辅相成→相辅相承。
+            </td>
+            <td>选择题辨读音、辨字形，或放在语段中结合语境判断</td>
+          </tr>
+          <tr>
+            <td>成语（熟语）</td>
+            <td>
+              五类误用：<br>
+              ① <b>望文生义</b>——差强人意（大体令人满意）、首当其冲（最先受冲击）、明日黄花（过时之物）、不刊之论（不可修改）、万人空巷（人多热闹）；<br>
+              ② <b>褒贬误用</b>——处心积虑、无所不为、始作俑者、趋之若鹜（贬）；叹为观止、蔚然成风（褒）；<br>
+              ③ <b>对象误用</b>——豆蔻年华（少女）、相敬如宾 / 破镜重圆（夫妻）、汗牛充栋（书籍）、巧夺天工（人工）、美轮美奂（建筑）；<br>
+              ④ <b>谦敬错位</b>——蓬荜生辉、抛砖引玉（谦）；鼎力相助、高抬贵手（敬）；<br>
+              ⑤ <b>重复赘余</b>——忍俊不禁地笑了、令人堪忧、大约……左右、莘莘学子们。
+            </td>
+            <td>辨析近义成语：看语素差异、适用对象、感情色彩、上下文搭配</td>
+          </tr>
+          <tr>
+            <td>病句</td>
+            <td>
+              六大类型：语序不当、搭配不当、成分残缺或赘余、结构混乱、表意不明、不合逻辑。<br>
+              标志词排查：“通过……使……”（缺主语）；“能否 / 是否”（两面对一面）；“防止 / 杜绝 / 避免……不”（否定失当）；“大约……左右”（重复）；“原因是……造成的”“本着……为原则”（句式杂糅）；“深受……所欢迎”（杂糅）。<br>
+              方法：<b>压缩主干看搭配，找标志词看残缺，理逻辑看两面</b>。
+            </td>
+            <td>选择题判断病因；语段中修改病句（增、删、调、换）</td>
+          </tr>
+          <tr>
+            <td>标点符号</td>
+            <td>
+              顿号：并列词语之间用；概数不用（“三四个”）；并列的引号、书名号之间不用（《呐喊》《彷徨》）。<br>
+              问号：连续问每句都用，选择问只在句末用。<br>
+              引号：完整引用，点号在引号内；部分引用，点号在引号外。<br>
+              冒号：管到句末；破折号：解释、补充、转折、延长；省略号：不与“等”连用。
+            </td>
+            <td>选择题辨析标点正误</td>
+          </tr>
+          <tr>
+            <td>修辞手法</td>
+            <td>
+              比喻（相似）、比拟（拟人 / 拟物）、借代（相关）、夸张、对偶、排比、反复、设问、反问、引用、对比、通感。<br>
+              效果术语：生动形象、突出强调、增强气势、引人思考、委婉含蓄、通俗易懂。
+            </td>
+            <td>判断修辞并分析表达效果；仿写、续写</td>
+          </tr>
+          <tr>
+            <td>语言连贯</td>
+            <td>
+              五看：话题统一、句式协调、逻辑顺序（时间 / 空间 / 事理）、前后照应、关联词衔接。<br>
+              排序题：定首句 → 抓代词、关联词、重复词 → 看句式 → 代入验证。<br>
+              补写句子：看上下文、看标点、看关联词、字数相当。
+            </td>
+            <td>语句排序、补写句子、语句衔接选择题</td>
+          </tr>
+          <tr>
+            <td>句式与压缩</td>
+            <td>
+              长句变短句：提主干、拆修饰、调语序、加指代；短句变长句反之。<br>
+              仿写：句式一致、修辞一致、话题一致、字数相当。<br>
+              压缩：提取关键词、拟标题、一句话新闻、下定义（被定义者 + 属概念 + 种差）。
+            </td>
+            <td>主观题，4–6 分，注意字数限制</td>
+          </tr>
+          <tr>
+            <td>图文转换</td>
+            <td>
+              图表：先看标题、图例、极值，再概括趋势与结论；<br>
+              徽标：构图要素 + 寓意；漫画：画面 + 标题 + 寓意；<br>
+              流程图：按顺序用“首先、然后、接着、最后”串起来。
+            </td>
+            <td>主观题，信息要全、顺序要清</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、文言文阅读（约 15–20 分）</h3>
+    <p class="small">合格考文言文选文多取自课内或与课内难度相当的浅易文言文，如《劝学》《师说》《赤壁赋》《六国论》《谏太宗十思疏》《阿房宫赋》《鸿门宴》《烛之武退师》《庖丁解牛》《齐桓晋文之事》《子路、曾皙、冉有、公西华侍坐》。<b>课内篇目逐句过关，是最省力的复习法。</b></p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>文言实词</td>
+            <td>
+              <b>通假字</b>：距（拒）、共（供）、戒（诫）、知（智）。<br>
+              <b>古今异义</b>：妻子（妻子儿女）、爪牙（得力助手）、行李（使者）、非常（意外变故）、其实（它的实际）、卑鄙（地位低、见识浅）、指示（指给人看）、穷困（处境困窘）。<br>
+              <b>一词多义</b>：兵、亡、绝、举、识、谢、顾、间、属、卒、顾、幸、爱、被、除、辞。<br>
+              <b>偏义复词</b>：出入（偏“入”）、异同（偏“异”）、得失（偏“失”）。
+            </td>
+          </tr>
+          <tr>
+            <td>词类活用</td>
+            <td>
+              名作动：“假舟楫者，非能水也”（水：游泳）、“以事秦之心礼天下之奇才”（礼：礼遇）。<br>
+              名作状：“君子博学而日参省乎己”（日：每天）、“上食埃土，下饮黄泉”（上、下：向上、向下）。<br>
+              形作动：“不知东方之既白”（白：变白）；形作名：“圣益圣，愚益愚”。<br>
+              使动：“舞幽壑之潜蛟”（使……起舞）、“先破秦入咸阳者王之”（使……称王）。<br>
+              意动：“吾从而师之”（以……为师）、“侣鱼虾而友麋鹿”（以……为友）。<br>
+              为动：“等死，死国可乎”（为国而死）。
+            </td>
+          </tr>
+          <tr>
+            <td>特殊句式</td>
+            <td>
+              <b>判断句</b>：……者，……也 / 乃、即、则、非。<br>
+              <b>被动句</b>：于、为……所、见、被，以及无标志（“戍卒叫，函谷举”）。<br>
+              <b>省略句</b>：省主语、宾语、介词“于”。<br>
+              <b>宾语前置</b>：疑问代词作宾语（“沛公安在”）；否定句代词作宾语（“古之人不余欺也”）；“之 / 是”提宾（“句读之不知”“唯利是图”）；介词宾语前置（“何以战”）。<br>
+              <b>定语后置</b>：“蚓无爪牙之利，筋骨之强”。<b>状语后置</b>：“青，取之于蓝，而青于蓝”。<b>主谓倒装</b>：“甚矣，汝之不惠”。<br>
+              <b>固定句式</b>：“得无……乎”“无乃……与”“何以……为”“孰与”“所以”“然则”“有以 / 无以”。
+            </td>
+          </tr>
+          <tr>
+            <td>断句</td>
+            <td>
+              ① 找名词、代词，定句读；② 找动词，看动作由谁发出；③ 看虚词——句首（夫、盖、若夫、至若、且夫、于是），句末（也、矣、焉、哉、乎、耳、而已）；④ 看对称、排比、对偶；⑤ 看对话标志（曰、云、言）。
+            </td>
+          </tr>
+          <tr>
+            <td>翻译</td>
+            <td>
+              六字法：<b>留</b>（人名、地名、官名、年号、器物）、<b>删</b>（发语词、语气词）、<b>换</b>（古今异义、通假、活用）、<b>调</b>（倒装）、<b>补</b>（省略成分）、<b>变</b>（意译）。<br>
+              原则：字字落实、直译为主、语句通顺；关键词（实词、虚词、特殊句式）就是采分点。
+            </td>
+          </tr>
+          <tr>
+            <td>文化常识</td>
+            <td>
+              <b>年龄</b>：垂髫（幼年）、总角（童年）、豆蔻（女子十三四）、束发（男子十五）、弱冠（男子二十）、而立（三十）、不惑（四十）、知命（五十）、花甲（六十）、古稀（七十）、耄耋（八九十）、期颐（百岁）。<br>
+              <b>官职</b>：拜、除、授（任命）、擢（提拔）、迁（调动）、谪（贬降）、罢（免职）、致仕 / 乞骸骨（退休）。<br>
+              <b>科举</b>：乡试—举人，会试—贡士，殿试—进士（状元、榜眼、探花）。<br>
+              <b>纪年</b>：干支、年号、王公即位年次。<b>时间</b>：朔（初一）、望（十五）、既望（十六）、晦（月末）。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout purple">
+      <h4>18 个常见文言虚词 · 一句话速记</h4>
+      <div class="kv-grid" style="margin-bottom:4px">
+        <div class="kv"><b>而</b>并列 / 承接 / 递进 / 转折 / 修饰 / 假设</div>
+        <div class="kv"><b>何</b>什么 / 为什么 / 多么</div>
+        <div class="kv"><b>乎</b>吗 / 呢 / 啊 / 相当于“于”</div>
+        <div class="kv"><b>乃</b>于是 / 才 / 竟然 / 是</div>
+        <div class="kv"><b>其</b>他的 / 那 / 其中的 / 反问、推测语气</div>
+        <div class="kv"><b>且</b>并且 / 尚且 / 将要</div>
+        <div class="kv"><b>若</b>像 / 你 / 如果</div>
+        <div class="kv"><b>所</b>所字结构 / “为……所”表被动</div>
+        <div class="kv"><b>为</b>动词 / 替 / 被 / 因为 / 语气</div>
+        <div class="kv"><b>焉</b>兼词“于之” / 语气 / 代词</div>
+        <div class="kv"><b>也</b>句末语气 / 句中停顿</div>
+        <div class="kv"><b>以</b>用 / 凭 / 因为 / 来 / 以致</div>
+        <div class="kv"><b>因</b>于是 / 凭借 / 通过 / 因为</div>
+        <div class="kv"><b>于</b>在 / 到 / 从 / 对 / 比 / 被</div>
+        <div class="kv"><b>与</b>和 / 给 / 参与 / 语气</div>
+        <div class="kv"><b>则</b>就 / 却 / 如果</div>
+        <div class="kv"><b>者</b>……的人 / ……的原因 / 提顿</div>
+        <div class="kv"><b>之</b>代词 / 的 / 取消句子独立性 / 宾前标志 / 到</div>
+      </div>
+    </div>
+
+    <h3>三、古代诗歌鉴赏（约 6–9 分）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>意象与意境</td>
+            <td>
+              常见意象：月（思乡怀人）、柳（惜别）、梧桐（凄凉）、杜鹃（哀怨）、鸿雁（书信、思乡）、长亭（送别）、羌笛（边塞愁）、菊（隐逸）、松（坚贞）、竹（气节）、兰（高洁）。<br>
+              意境术语：雄浑壮阔、萧瑟凄凉、恬静优美、明丽清新、苍凉悲壮、孤寂冷清。
+            </td>
+          </tr>
+          <tr>
+            <td>表达技巧</td>
+            <td>
+              抒情：直抒胸臆、借景抒情、情景交融、托物言志、借古讽今、用典抒情；<br>
+              描写：动静结合、虚实结合、视听结合、白描、细节、远近高低；<br>
+              修辞：比喻、拟人、夸张、对偶、用典、互文、借代；<br>
+              结构：起承转合、首尾呼应、以景结情；其他：对比、衬托、抑扬、象征。
+            </td>
+          </tr>
+          <tr>
+            <td>炼字</td>
+            <td>
+              紧盯动词、形容词、数词、副词。答题三步：<b>释含义</b>（字义 + 语境义）→ <b>描景象</b>（放回诗句还原画面）→ <b>点效果</b>（手法、意境、情感）。
+            </td>
+          </tr>
+          <tr>
+            <td>思想情感</td>
+            <td>忧国伤时、壮志难酬、羁旅思乡、赠友送别、归隐田园、怀古讽今、咏物抒怀、爱情闺怨、边塞征戍。</td>
+          </tr>
+          <tr>
+            <td>答题模板</td>
+            <td>手法 + 诗句分析 + 效果 + 情感。例：“本诗运用……手法，通过……（诗句），写出了……景象，表达了诗人……的情感。”</td>
+          </tr>
+          <tr>
+            <td>课内重点篇目</td>
+            <td>《沁园春·长沙》《短歌行》《归园田居（其一）》《梦游天姥吟留别》《登高》《琵琶行》《念奴娇·赤壁怀古》《永遇乐·京口北固亭怀古》《声声慢》《静女》《涉江采芙蓉》《虞美人》《鹊桥仙》《登岳阳楼》《桂枝香·金陵怀古》《念奴娇·过洞庭》《游园》。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>四、现代文阅读（约 20–25 分）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>文体</th><th>核心内容</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>论述类文本</td>
+            <td>
+              三要素：论点、论据（事实 / 道理）、论证。<br>
+              论证方法：举例、道理、对比、比喻、类比、引用、因果。<br>
+              结构：总分总、并列、递进、对照；思路：首先……接着……最后……。<br>
+              <b>选项设错</b>：偷换概念、以偏概全、混淆时态、无中生有、强加因果、曲解文意、绝对化、张冠李戴。
+            </td>
+          </tr>
+          <tr>
+            <td>小说</td>
+            <td>
+              人物：正面（肖像、语言、动作、心理、细节）、侧面（他人衬托、环境烘托）；<br>
+              情节：开端—发展—高潮—结局；线索、伏笔、照应、悬念、铺垫、突转；<br>
+              环境：自然 / 社会，作用为交代背景、渲染气氛、烘托心理、推动情节、深化主题；<br>
+              叙述：第一人称真实亲切，第二人称便于抒情，第三人称客观全面；顺叙、倒叙、插叙、补叙；<br>
+              此外还有主题、语言风格。
+            </td>
+          </tr>
+          <tr>
+            <td>散文</td>
+            <td>
+              形散神聚；线索（物、事、情、理）；抒情方式（直接抒情、间接抒情）；<br>
+              表现手法：象征、托物言志、抑扬、虚实、对比；语言风格：质朴、华丽、幽默、含蓄。
+            </td>
+          </tr>
+          <tr>
+            <td>实用类文本</td>
+            <td>
+              新闻：标题、导语、主体、背景、结语；真实性、时效性、准确性。<br>
+              传记：真实性 + 文学性，事件与人物品质；报告、科普、访谈；非连续性文本：多材料对比、信息整合。
+            </td>
+          </tr>
+          <tr>
+            <td>通用方法</td>
+            <td>
+              先读题干明确区间 → 回原文定位 → 分层概括 → 分点作答。<br>
+              作用题三角度：<b>内容 + 结构 + 效果</b>；词句理解：<b>表层义 + 深层义</b>；4 分题一般答 2–4 点，看分踩点。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>五、写作（约 40–50 分）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>环节</th><th>核心内容</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>审题</td>
+            <td>抓材料关键词句与情感倾向，明确任务指令（对象、身份、文体、字数）；命题作文抓题眼，材料作文抓关键词与关系。</td>
+          </tr>
+          <tr>
+            <td>立意</td>
+            <td>准确（不跑题）→ 深刻（由表及里）→ 辩证（两面看）→ 新颖（小切口）。</td>
+          </tr>
+          <tr>
+            <td>结构</td>
+            <td>
+              议论文“引—议—联—结”，并列式、递进式、对照式；<br>
+              记叙文起承转合、一条线索、细节描写、制造波澜；<br>
+              开头：引用、设问、场景、对比；结尾：升华、呼应、号召。
+            </td>
+          </tr>
+          <tr>
+            <td>论证</td>
+            <td>举例、道理、对比、比喻、引用。素材按“人物 + 事件 + 名言 + 数据”积累；“观点 + 材料 + 分析”三句一组。</td>
+          </tr>
+          <tr>
+            <td>语言</td>
+            <td>准确、连贯、得体；少用口语、网络语；适当修辞；书写工整，不涂改。</td>
+          </tr>
+          <tr>
+            <td>规范</td>
+            <td>标题不能漏（漏写扣 2 分）；字数达标（一般不少于 600 / 800 字）；5–7 段；不出现真实校名、人名；标点规范。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <h4>名篇名句默写 · 高频清单（必修上、下册）</h4>
+      <ol class="recite">
+        <li><b>《沁园春·长沙》</b>　看万山红遍，层林尽染；漫江碧透，百<em class="e">舸</em>争流。鹰击长空，鱼翔浅底，万类霜天<em class="e">竞</em>自由。怅<em class="e">寥廓</em>，问<em class="e">苍茫</em>大地，谁主沉浮？</li>
+        <li><b>《短歌行》</b>　青青子<em class="e">衿</em>，悠悠我心。但为君故，沉<em class="e">吟</em>至今。山不厌高，海不厌深。周公吐<em class="e">哺</em>，天下归心。</li>
+        <li><b>《归园田居（其一）》</b>　<em class="e">羁</em>鸟恋旧林，池鱼思故渊。开荒南野际，守<em class="e">拙</em>归园田。<em class="e">暧暧</em>远人村，依依<em class="e">墟</em>里烟。</li>
+        <li><b>《梦游天姥吟留别》</b>　安能<em class="e">摧</em>眉折腰事权贵，使我不得开心颜！</li>
+        <li><b>《登高》</b>　无边落木<em class="e">萧萧</em>下，不尽长江滚滚来。万里悲秋常<em class="e">作客</em>，百年多病独登台。艰难苦恨繁霜<em class="e">鬓</em>，<em class="e">潦倒</em>新停浊酒杯。</li>
+        <li><b>《琵琶行》</b>　同是天涯<em class="e">沦</em>落人，相逢何必曾相识！别有<em class="e">幽愁</em>暗恨生，此时无声胜有声。银瓶<em class="e">乍</em>破水浆<em class="e">迸</em>，铁骑突出刀枪鸣。</li>
+        <li><b>《念奴娇·赤壁怀古》</b>　乱石<em class="e">穿空</em>，惊涛<em class="e">拍岸</em>，卷起千堆雪。江山如画，一时多少<em class="e">豪杰</em>。</li>
+        <li><b>《永遇乐·京口北固亭怀古》</b>　斜阳草树，寻常<em class="e">巷陌</em>，人道<em class="e">寄奴</em>曾住。想当年，金戈铁马，气吞万里如虎。凭谁问：<em class="e">廉颇</em>老矣，尚能饭否？</li>
+        <li><b>《声声慢》</b>　寻寻觅觅，冷冷清清，凄凄惨惨<em class="e">戚戚</em>。<em class="e">乍</em>暖还寒时候，最难<em class="e">将息</em>。三杯两盏淡酒，怎<em class="e">敌</em>他、晚来风急！</li>
+        <li><b>《劝学》</b>　故不积<em class="e">跬</em>步，无以<em class="e">至</em>千里；不积小流，无以成江海。<em class="e">锲</em>而舍之，朽木不折；锲而不舍，金石可<em class="e">镂</em>。君子博学而日<em class="e">参省</em>乎己，则知明而行无过矣。</li>
+        <li><b>《师说》</b>　师者，所以传道<em class="e">受</em>业解惑也。是故无贵无贱，无长无少，道之所存，师之所存也。闻道有先后，术业有专<em class="e">攻</em>，如是而已。</li>
+        <li><b>《赤壁赋》</b>　寄<em class="e">蜉蝣</em>于天地，渺沧海之一<em class="e">粟</em>。哀吾生之<em class="e">须臾</em>，羡长江之无穷。舞幽<em class="e">壑</em>之潜蛟，泣孤舟之<em class="e">嫠</em>妇。</li>
+        <li><b>《登泰山记》</b>　苍山<em class="e">负</em>雪，明<em class="e">烛</em>天南；道中迷雾冰滑，<em class="e">磴</em>几不可登。</li>
+        <li><b>《谏太宗十思疏》</b>　居安思危，戒<em class="e">奢</em>以俭。载舟<em class="e">覆</em>舟，所宜深<em class="e">慎</em>。竭诚则胡越为一体，傲物则骨肉为行路。</li>
+        <li><b>《阿房宫赋》</b>　六王毕，四海一，蜀山<em class="e">兀</em>，阿房出。……秦人不<em class="e">暇</em>自哀，而后人哀之；后人哀之而不<em class="e">鉴</em>之，亦使后人而复哀后人也。</li>
+        <li><b>《六国论》</b>　六国破灭，非兵不利，战不善，<em class="e">弊</em>在<em class="e">赂</em>秦。……<em class="e">苟</em>以天下之大，下而从六国破亡之故事，是又在六国下矣。</li>
+        <li><b>古诗词诵读四首</b>　《静女》“爱而不见，搔首<em class="e">踟蹰</em>”；《涉江采芙蓉》“同心而离居，忧伤以终老”；《虞美人》“问君能有几多愁？恰似一江春水向东流”；《鹊桥仙》“两情若是久长时，又岂在朝朝暮暮”。</li>
+        <li><b>必修下古诗词诵读</b>　《登岳阳楼》“吴楚东南<em class="e">坼</em>，乾坤日夜浮”；《念奴娇·过洞庭》“孤光自照，肝肺皆冰雪”；《游园》“原来<em class="e">姹紫嫣红</em>开遍，似这般都付与断井<em class="e">颓垣</em>”。</li>
+      </ol>
+      <p class="small" style="margin-top:8px">注：篇目以本校教材标注为准；默写一律写正楷，错一字即不得分，写完通读一遍查同音字。全部篇目原文见本节之后“六、必背古诗文原文”。</p>
+    </div>
+
+    <div class="callout warn">
+      <h4>高频易错点</h4>
+      <ol class="mistakes">
+        <li>默写同音字混淆：“萧萧”非“潇潇”，“作客”非“做客”，“受业”非“授业”，“参省”非“叁省”。</li>
+        <li>“首当其冲”误当“首先”，“差强人意”误当“不满意”，“不刊之论”误当“不能刊登”。</li>
+        <li>病句只凭语感，不找标志词，漏掉“通过……使……”这类缺主语或“能否”两面对一面的问题。</li>
+        <li>文言翻译只译大意，漏掉关键词与特殊句式；使动、意动、宾语前置常丢分。</li>
+        <li>断句靠读起来顺，不找名词、动词、虚词，不看对称句式。</li>
+        <li>诗歌鉴赏只写“表达了诗人的情感”，不引诗句、不点手法、不分点。</li>
+        <li>现代文作用题只答内容，不答结构作用；4 分题只写 1 点。</li>
+        <li>作文漏标题、字数不足、结构松散；用网络语、口水话；真实校名人名未处理。</li>
+        <li>名著只记情节：《乡土中国》要记“乡土本色、差序格局、礼治秩序、无讼、长老统治、血缘与地缘”等核心概念；《红楼梦》要理顺人物关系与判词。</li>
+        <li>卷面潦草、涂改严重、答题不分点。</li>
+      </ol>
+    </div>
+
+    <div class="callout tip">
+      <h4>考场时间与策略（河南 90 分钟）</h4>
+      <p>默写 4 分钟 → 语言文字运用 12 分钟 → 文言文 18 分钟 → 诗歌 8 分钟 → 现代文 18 分钟 → 作文 28 分钟 → 检查 2 分钟。选择题用排除法，先做有把握的；主观题一律“分点 + 术语 + 结合文本”；作文动笔前用 3 分钟列提纲，标题先写上。若本省卷面不设大作文，把作文时间按分值比例移给阅读。</p>
+    </div>
+
+    <h3 id="yuanwen">六、必背古诗文原文（必修上、下册）</h3>
+    <p class="small">按教材顺序收录必修上、下册全部要求背诵的古诗文全文，共 26 篇。原文中<em class="e">标红</em>的是默写高频易错字；每篇末附“默写提醒”。《鸿门宴》《烛之武退秦师》《齐桓晋文之事》《庖丁解牛》《谏逐客书》等长篇文言文不属于默写篇目，原文见教材，情节与考点见前文表格。</p>
+
+    <h4 style="margin:22px 0 4px">（一）必修上册 · 词曲</h4>
+
+    <div class="yw">
+      <h4>《沁园春·长沙》<small>毛泽东</small></h4>
+      <div class="txt">
+        <p>独立寒秋，湘江北去，橘子洲头。看万山红遍，层林尽染；漫江碧透，百<em class="e">舸</em>争流。鹰击长空，鱼翔浅底，万类霜天<em class="e">竞</em>自由。怅<em class="e">寥廓</em>，问<em class="e">苍茫</em>大地，谁主沉浮？</p>
+        <p>携来百侣曾游，忆往昔<em class="e">峥嵘</em>岁月稠。恰同学少年，风华正茂；书生意气，挥斥方<em class="e">遒</em>。指点江山，激扬文字，粪土当年万户侯。曾记否，到中流击水，浪<em class="e">遏</em>飞舟？</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“舸”不写作“柯”；“寥廓”不写作“廖廊”；“遒”右边是“酋”；“遏”不写作“扼”；上片写景，下片抒情，默写常考“看万山红遍……谁主沉浮”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《短歌行》<small>曹操</small></h4>
+      <div class="txt">
+        <p>对酒当歌，人生几何！譬如朝露，去日苦多。慨当以慷，忧思难忘。何以解忧？唯有杜康。</p>
+        <p>青青子<em class="e">衿</em>，悠悠我心。但为君故，沉<em class="e">吟</em>至今。<em class="e">呦呦</em>鹿鸣，食野之<em class="e">苹</em>。我有嘉宾，鼓瑟吹笙。</p>
+        <p>明明如月，何时可<em class="e">掇</em>？忧从中来，不可断绝。越<em class="e">陌</em>度<em class="e">阡</em>，枉用相存。契阔谈<em class="e">讌</em>，心念旧恩。</p>
+        <p>月明星稀，乌鹊南飞。绕树三<em class="e">匝</em>，何枝可依？山不厌高，海不厌深。周公吐<em class="e">哺</em>，天下归心。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“衿”是衣字旁；“呦呦”不写成“悠悠”；“苹”通“萍”，按教材写“苹”；“掇”不写作“缀”；“讌”同“宴”，教材作“讌”；“匝”不写作“扎”；“哺”不写作“蒲”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《归园田居（其一）》<small>陶渊明</small></h4>
+      <div class="txt">
+        <p>少无适俗<em class="e">韵</em>，性本爱丘山。误落尘网中，一去三十年。</p>
+        <p><em class="e">羁</em>鸟恋旧林，池鱼思故渊。开荒南野际，守<em class="e">拙</em>归园田。</p>
+        <p>方宅十余亩，草屋八九间。榆柳<em class="e">荫</em>后檐，桃李罗堂前。</p>
+        <p><em class="e">暧暧</em>远人村，依依<em class="e">墟</em>里烟。狗吠深巷中，鸡鸣桑树<em class="e">颠</em>。</p>
+        <p>户庭无尘杂，虚室有余闲。久在<em class="e">樊</em>笼里，复得返自然。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“韵”是“音”加“匀”；“羁”上半是“罒”；“暧暧”不写作“暖暖”；“墟”是土字旁；“颠”不写作“巅”；“樊”不写作“攀”；“荫”读 yìn。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《梦游天姥吟留别》<small>李白 · 古体诗</small></h4>
+      <div class="txt">
+        <p>海客谈<em class="e">瀛</em>洲，烟涛微茫信难求；越人语天<em class="e">姥</em>，云霞明灭或可睹。天姥连天向天横，势<em class="e">拔</em>五岳掩赤城。天台四万八千丈，对此欲倒东南<em class="e">倾</em>。</p>
+        <p>我欲因之梦吴越，一夜飞<em class="e">度</em>镜湖月。湖月照我影，送我至<em class="e">剡</em>溪。谢公宿处今尚在，<em class="e">渌</em>水荡漾清猿啼。脚著谢公<em class="e">屐</em>，身登青云梯。半壁见海日，空中闻天鸡。千岩万转路不定，迷花倚石忽已<em class="e">暝</em>。熊<em class="e">咆</em>龙吟<em class="e">殷</em>岩泉，<em class="e">栗</em>深林兮惊层<em class="e">巅</em>。云青青兮欲雨，水<em class="e">澹澹</em>兮生烟。列缺<em class="e">霹雳</em>，丘<em class="e">峦</em>崩<em class="e">摧</em>。洞天石<em class="e">扉</em>，<em class="e">訇</em>然中开。青冥浩荡不见底，日月照耀金银台。霓为衣兮风为马，云之君兮纷纷而来下。虎鼓瑟兮<em class="e">鸾</em>回车，仙之人兮列如麻。忽魂<em class="e">悸</em>以魄动，<em class="e">恍</em>惊起而长<em class="e">嗟</em>。惟觉时之枕席，失向来之烟霞。</p>
+        <p>世间行乐亦如此，古来万事东流水。别君去兮何时还？且放白鹿青崖间，须行即骑访名山。安能<em class="e">摧</em>眉折腰事权贵，使我不得开心颜！</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“瀛”不写作“赢”；“剡”读 shàn；“渌”不写作“绿”；“屐”不写作“履”；“暝”是日字旁（山间夜黑）；“殷”读 yǐn，震响；“栗”不作“慄”；“澹澹”不写作“淡淡”；“霹雳”不写作“霹历”；“扉”不写作“菲”；“鸾”不写作“峦”；“悸”不写作“季”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《登高》<small>杜甫 · 七言律诗</small></h4>
+      <div class="txt">
+        <p>风急天高猿<em class="e">啸</em>哀，<em class="e">渚</em>清沙白鸟飞回。</p>
+        <p>无边落木<em class="e">萧萧</em>下，不尽长江滚滚来。</p>
+        <p>万里悲秋常<em class="e">作客</em>，百年多病独登台。</p>
+        <p>艰难苦恨繁霜<em class="e">鬓</em>，<em class="e">潦倒</em>新停浊酒杯。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“渚”不写作“诸”；“萧萧”不写作“潇潇”；“常作客”不写作“长做客”；“鬓”不写作“鬃”；“潦倒”不写作“缭倒”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《琵琶行并序》<small>白居易 · 七言古诗（序为散文）</small></h4>
+      <div class="txt">
+        <p><b>序：</b>元和十年，予左迁九江郡司马。明年秋，送客<em class="e">湓</em>浦口，闻舟中夜弹琵琶者，听其音，<em class="e">铮铮</em>然有京都声。问其人，本长安倡女，尝学琵琶于穆、曹二善才，年长色衰，委身为<em class="e">贾</em>人妇。遂命酒，使快弹数曲。曲罢<em class="e">悯</em>然，自叙少小时欢乐事，今漂沦憔悴，转<em class="e">徙</em>于江湖间。予出官二年，<em class="e">恬</em>然自安，感斯人言，是夕始觉有迁<em class="e">谪</em>意。因为长句，歌以赠之，凡六百一十六言，命曰《琵琶行》。</p>
+        <p>浔阳江头夜送客，枫叶<em class="e">荻</em>花秋瑟瑟。主人下马客在船，举酒欲饮无管弦。醉不成欢惨将别，别时茫茫江<em class="e">浸</em>月。</p>
+        <p>忽闻水上琵琶声，主人忘归客不发。寻声暗问弹者谁，琵琶声停欲语迟。移船相近邀相见，添酒回灯重开宴。千呼万唤始出来，<em class="e">犹</em>抱琵琶半遮面。转<em class="e">轴</em>拨弦三两声，未成曲调先有情。弦弦<em class="e">掩</em>抑声声<em class="e">思</em>，似诉平生不得志。低眉信手续续弹，说尽心中无限事。轻<em class="e">拢</em>慢<em class="e">捻</em>抹复挑，初为《<em class="e">霓裳</em>》后《<em class="e">六幺</em>》。大弦<em class="e">嘈嘈</em>如急雨，小弦切切如私语。嘈嘈切切错杂弹，大珠小珠落玉盘。<em class="e">间</em>关莺语花底滑，幽<em class="e">咽</em>泉流冰下难。冰泉冷<em class="e">涩</em>弦凝绝，凝绝不通声<em class="e">暂</em>歇。别有<em class="e">幽愁</em>暗恨生，此时无声胜有声。银瓶<em class="e">乍</em>破水浆<em class="e">迸</em>，铁骑突出刀枪鸣。曲终收<em class="e">拨</em>当心<em class="e">画</em>，四弦一声如裂<em class="e">帛</em>。东船西<em class="e">舫</em>悄无言，<em class="e">唯</em>见江心秋月白。</p>
+        <p>沉吟放拨插弦中，整顿衣裳起<em class="e">敛容</em>。自言本是京城女，家在<em class="e">虾蟆</em>陵下住。十三学得琵琶成，名属教坊第一部。曲罢曾教善才<em class="e">服</em>，妆成每被秋娘<em class="e">妒</em>。五陵年少争<em class="e">缠头</em>，一曲红<em class="e">绡</em>不知数。<em class="e">钿</em>头银<em class="e">篦</em>击节碎，血色罗裙翻酒污。今年欢笑复明年，秋月春风等闲度。弟走从军阿姨死，暮去朝来颜色<em class="e">故</em>。门前冷落<em class="e">鞍</em>马稀，老大嫁作商人妇。商人重利轻别离，前月<em class="e">浮梁</em>买茶去。去来江口守空船，绕船月明江水寒。夜深忽梦少年事，梦啼妆泪红<em class="e">阑干</em>。</p>
+        <p>我闻琵琶已叹息，又闻此语重<em class="e">唧唧</em>。同是天涯<em class="e">沦</em>落人，相逢何必曾相识！我从去年辞帝京，<em class="e">谪</em>居卧病浔阳城。浔阳地<em class="e">僻</em>无音乐，终岁不闻丝竹声。住近<em class="e">湓</em>江地低湿，黄<em class="e">芦</em>苦竹绕宅生。其间<em class="e">旦暮</em>闻何物？杜鹃啼血猿哀鸣。春江花朝秋月夜，往往取酒还独<em class="e">倾</em>。岂无山歌与村笛，<em class="e">呕哑</em><em class="e">嘲哳</em>难为听。今夜闻君琵琶语，如听仙乐耳<em class="e">暂</em>明。莫<em class="e">辞</em>更坐弹一曲，为君<em class="e">翻</em>作《琵琶行》。</p>
+        <p>感我此言良久立，却坐<em class="e">促</em>弦弦转急。凄凄不似向前声，满座重闻皆掩<em class="e">泣</em>。座中泣下谁最多？江州司马青衫湿。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“湓”不写作“盆”；“荻”不写作“狄”；“思”读 sì；“拢捻”不写作“笼捻”；“霓裳”不写作“倪裳”；“间关”不写作“间观”；“幽咽”的“咽”读 yè；“乍破”不写作“炸破”；“迸”不写作“蹦”；“舫”不写作“坊”；“敛容”不写作“脸容”；“虾蟆”教材写法，不写“蛤蟆”；“篦”不写作“蓖”；“阑干”不写作“栏干”；“呕哑嘲哳”四字最易错；“谪”不写作“滴”。全诗最长，默写只考名句，但“序”中的“湓浦口”“转徙”“恬然”“迁谪”常单独考。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《念奴娇·赤壁怀古》<small>苏轼</small></h4>
+      <div class="txt">
+        <p>大江东去，浪淘尽，千古风流人物。故<em class="e">垒</em>西边，人道是，三国周郎赤壁。乱石<em class="e">穿空</em>，惊涛<em class="e">拍岸</em>，卷起千堆雪。江山如画，一时多少豪杰。</p>
+        <p>遥想公<em class="e">瑾</em>当年，小乔初嫁了，雄姿英发。羽扇<em class="e">纶</em>巾，谈笑间，<em class="e">樯橹</em>灰飞烟灭。故国神游，多情应笑我，早生<em class="e">华</em>发。人生如梦，一<em class="e">尊</em>还<em class="e">酹</em>江月。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“垒”不写作“磊”；“纶”读 guān，不读 lún；“樯橹”不写作“墙橹”；“华发”的“华”通“花”，读 huā；“尊”通“樽”，按教材写“尊”；“酹”不写作“酎”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《永遇乐·京口北固亭怀古》<small>辛弃疾</small></h4>
+      <div class="txt">
+        <p>千古江山，英雄无<em class="e">觅</em>，孙仲谋处。舞<em class="e">榭</em>歌台，风流总被，雨打风吹去。斜阳草树，寻常<em class="e">巷陌</em>，人道<em class="e">寄奴</em>曾住。想当年，金戈铁马，气吞万里如虎。</p>
+        <p>元嘉草草，封狼居<em class="e">胥</em>，赢得仓皇北顾。四十三年，望中犹记，<em class="e">烽火</em>扬州路。可堪回首，<em class="e">佛狸</em>祠下，一片神鸦社鼓。凭谁问：<em class="e">廉颇</em>老矣，尚能饭否？</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“榭”不写作“谢”；“巷陌”不写作“巷莫”；“胥”不写作“婿”；“佛狸”读 bì lí，不读 fó；“廉颇”不写作“廉波”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《声声慢》<small>李清照</small></h4>
+      <div class="txt">
+        <p>寻寻觅觅，冷冷清清，凄凄惨惨<em class="e">戚戚</em>。<em class="e">乍</em>暖还寒时候，最难<em class="e">将息</em>。三杯两盏淡酒，怎<em class="e">敌</em>他、晚来风急！雁过也，正伤心，却是旧时相识。</p>
+        <p>满地黄花堆积。憔悴<em class="e">损</em>，如今有谁<em class="e">堪</em>摘？守着窗儿，独自怎生得黑！梧桐更<em class="e">兼</em>细雨，到黄昏、点点滴滴。这次第，怎一个愁字了<em class="e">得</em>！</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“戚戚”不写作“凄凄”；“乍”不写作“炸”；“将息”不写作“将惜”；“敌”不写作“低”；“憔悴”不写作“蕉萃”；“堪摘”不写作“堪滴”。开篇十四叠字是标志性考点。</p>
+    </div>
+
+    <h4 style="margin:24px 0 4px">（二）必修上册 · 古文</h4>
+
+    <div class="yw">
+      <h4>《劝学》（节选）<small>荀子</small></h4>
+      <div class="txt">
+        <p>君子曰：学不可以<em class="e">已</em>。</p>
+        <p>青，取之于蓝，而青于蓝；冰，水为之，而寒于水。木直<em class="e">中</em>绳，<em class="e">輮</em>以为轮，其曲中规。虽有<em class="e">槁暴</em>，不复挺者，輮使之然也。故木受绳则直，金就<em class="e">砺</em>则利，君子博学而日<em class="e">参省</em>乎己，则知明而行无过矣。</p>
+        <p>吾尝终日而思矣，不如<em class="e">须臾</em>之所学也；吾尝<em class="e">跂</em>而望矣，不如登高之博见也。登高而招，臂非加长也，而见者远；顺风而呼，声非加疾也，而闻者<em class="e">彰</em>。假<em class="e">舆</em>马者，非利足也，而<em class="e">致</em>千里；假舟<em class="e">楫</em>者，非能水也，而绝江河。君子<em class="e">生</em>非异也，善假于物也。</p>
+        <p>积土成山，风雨兴焉；积水成渊，<em class="e">蛟</em>龙生焉；积善成德，而神明自得，圣心备焉。故不积<em class="e">跬</em>步，无以<em class="e">至</em>千里；不积小流，无以成江海。<em class="e">骐骥</em>一跃，不能十步；<em class="e">驽</em>马十<em class="e">驾</em>，功在不舍。<em class="e">锲</em>而舍之，朽木不折；锲而不舍，金石可<em class="e">镂</em>。<em class="e">蚓</em>无爪牙之利，筋骨之强，上食埃土，下饮黄泉，用心一也。蟹六<em class="e">跪</em>而二<em class="e">螯</em>，非蛇<em class="e">鳝</em>之穴无可寄托者，用心<em class="e">躁</em>也。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“已”不写作“矣”；“輮”不写作“柔”；“槁暴”不写作“槁曝”；“砺”不写作“励”；“参省”读 cān xǐng；“跂”不写作“企”；“彰”不写作“章”；“舆”不写作“与”；“楫”不写作“辑”；“生”通“性”；“跬”不写作“硅”；“骐骥”不写作“麒麟”；“锲”不写作“契”；“镂”不写作“缕”；“螯”不写作“熬”；“躁”不写作“燥”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《师说》<small>韩愈</small></h4>
+      <div class="txt">
+        <p>古之学者必有师。师者，所以传道<em class="e">受</em>业解惑也。人非生而知之者，<em class="e">孰</em>能无惑？惑而不从师，其为惑也，终不解矣。生乎吾前，其闻道也固先乎吾，吾从而师之；生乎吾后，其闻道也亦先乎吾，吾从而师之。吾师道也，夫<em class="e">庸</em>知其年之先后生于吾乎？是故无贵无贱，无长无少，道之所存，师之所存也。</p>
+        <p>嗟乎！师道之不传也久矣！欲人之无惑也难矣！古之圣人，其<em class="e">出</em>人也远矣，犹且从师而问焉；今之众人，其下圣人也亦远矣，而<em class="e">耻</em>学于师。是故圣益圣，愚益愚。圣人之所以为圣，愚人之所以为愚，其皆出于此乎？爱其子，择师而教之；于其身也，则耻师焉，<em class="e">惑</em>矣。彼童子之师，授之书而习其<em class="e">句读</em>者，非吾所谓传其道解其惑者也。句读之不知，惑之不解，或师焉，或不焉，小学而大<em class="e">遗</em>，吾未见其明也。巫医乐师百工之人，不耻相师。士大夫之族，曰师曰弟子云者，则群聚而笑之。问之，则曰：“彼与彼年相若也，道相似也。位卑则足羞，官盛则近<em class="e">谀</em>。”呜呼！师道之不复，可知矣。巫医乐师百工之人，君子不<em class="e">齿</em>，今其智乃反不能及，其可怪也<em class="e">欤</em>！</p>
+        <p>圣人无常师。孔子师郯子、苌弘、师襄、老聃。郯子之<em class="e">徒</em>，其贤不及孔子。孔子曰：三人行，则必有我师。是故弟子不必不如师，师不必贤于弟子，闻道有先后，术业有专<em class="e">攻</em>，如是而已。</p>
+        <p>李氏子蟠，年十七，好古文，六艺经传皆通习之，不拘于时，学于余。余<em class="e">嘉</em>其能行古道，作《师说》以<em class="e">贻</em>之。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“受”通“授”，不能写成“授”（教材作“受”）；“孰”不写作“熟”；“庸”不写作“拥”；“句读”的“读”读 dòu；“遗”不写作“疑”；“谀”不写作“臾”；“欤”不写作“与”；“郯”不写作“谈”；“苌”不写作“长”；“攻”不写作“功”；“贻”不写作“遗”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《赤壁赋》<small>苏轼</small></h4>
+      <div class="txt">
+        <p><em class="e">壬戌</em>之秋，七月<em class="e">既望</em>，苏子与客泛舟游于赤壁之下。清风徐来，水波不兴。举酒<em class="e">属</em>客，诵明月之诗，歌<em class="e">窈窕</em>之章。少焉，月出于东山之上，徘徊于斗牛之间。白露横江，水光接天。纵一<em class="e">苇</em>之所如，<em class="e">凌</em>万<em class="e">顷</em>之茫然。浩浩乎如<em class="e">冯</em>虚御风，而不知其所止；飘飘乎如遗世独立，羽化而登仙。</p>
+        <p>于是饮酒乐甚，扣<em class="e">舷</em>而歌之。歌曰：“桂<em class="e">棹</em>兮兰<em class="e">桨</em>，击空明兮<em class="e">溯</em>流光。渺渺兮予怀，望美人兮天一方。”客有吹洞<em class="e">箫</em>者，倚歌而和之。其声呜呜然，如怨如慕，如泣如诉；余音<em class="e">袅袅</em>，不绝如<em class="e">缕</em>。舞幽<em class="e">壑</em>之潜蛟，泣孤舟之<em class="e">嫠</em>妇。</p>
+        <p>苏子<em class="e">愀</em>然，正襟危坐而问客曰：“何为其然也？”客曰：“‘月明星稀，乌鹊南飞’，此非曹孟德之诗乎？西望夏口，东望武昌，山川相<em class="e">缪</em>，<em class="e">郁</em>乎苍苍，此非孟德之困于周郎者乎？方其破荆州，下江陵，顺流而东也，<em class="e">舳舻</em>千里，<em class="e">旌</em>旗蔽空，<em class="e">酾</em>酒临江，横<em class="e">槊</em>赋诗，固一世之雄也，而今安在哉？况吾与子渔<em class="e">樵</em>于江<em class="e">渚</em>之上，侣鱼虾而友<em class="e">麋</em>鹿，驾一叶之扁舟，举<em class="e">匏</em>樽以相属。寄<em class="e">蜉蝣</em>于天地，渺沧海之一<em class="e">粟</em>。哀吾生之<em class="e">须臾</em>，羡长江之无穷。<em class="e">挟</em>飞仙以<em class="e">遨</em>游，抱明月而长终。知不可乎<em class="e">骤</em>得，托遗响于悲风。”</p>
+        <p>苏子曰：“客亦知夫水与月乎？逝者如斯，而未尝往也；盈虚者如彼，而<em class="e">卒</em>莫消长也。盖将自其变者而观之，则天地<em class="e">曾</em>不能以一瞬；自其不变者而观之，则物与我皆无尽也，而又何羡乎！且夫天地之间，物各有主，<em class="e">苟</em>非吾之所有，虽一毫而莫取。惟江上之清风，与山间之明月，耳得之而为声，目遇之而成色，取之无<em class="e">禁</em>，用之不<em class="e">竭</em>。是造物者之无尽<em class="e">藏</em>也，而吾与子之所共<em class="e">适</em>。”</p>
+        <p>客喜而笑，洗<em class="e">盏</em>更酌。<em class="e">肴核</em>既尽，杯盘狼<em class="e">籍</em>。相与枕<em class="e">藉</em>乎舟中，不知东方之既白。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“壬戌”不写作“壬戍”（戌里有一横）；“既望”是十六日，不写“即望”；“属”读 zhǔ，通“嘱”；“冯”通“凭”；“舷”不写作“炫”；“棹”不写作“掉”；“溯”不写作“朔”；“袅袅”不写作“袅娜”；“嫠”不写作“孀”；“愀”不写作“悄”；“缪”读 liáo，通“缭”；“舳舻”不写作“轴炉”；“酾”不写作“洒”；“槊”不写作“朔”；“匏”不写作“袍”；“蜉蝣”不写作“浮游”；“粟”不写作“栗”；“骤”不写作“聚”；“适”通“悦”，教材作“适”；“狼籍”教材写“籍”不写“藉”；“枕藉”的“藉”读 jiè。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《登泰山记》<small>姚鼐</small></h4>
+      <div class="txt">
+        <p>泰山之<em class="e">阳</em>，<em class="e">汶</em>水西流；其阴，济水东流。阳谷皆入汶，阴谷皆入济。当其南北分者，古长城也。最高日观峰，在长城南十五里。</p>
+        <p>余以乾隆三十九年十二月，自京师<em class="e">乘</em>风雪，历齐河、长清，穿泰山西北谷，越长城之<em class="e">限</em>，至于泰安。是月<em class="e">丁未</em>，与知府朱孝纯子<em class="e">颖</em>由南<em class="e">麓</em>登。四十五里，道皆砌石为<em class="e">磴</em>，其级七千有余。泰山正南面有三谷。中谷绕泰安城下，郦道元所谓环水也。余始<em class="e">循</em>以入，道少半，越中岭，复循西谷，遂至其<em class="e">巅</em>。古时登山，循东谷入，道有天门。东谷者，古谓之天门溪水，余所不至也。今所经中岭及山<em class="e">巅</em>崖<em class="e">限</em>当道者，世皆谓之天门云。道中迷雾冰滑，磴几不可登。及既上，苍山<em class="e">负</em>雪，明<em class="e">烛</em>天南。望晚日照城<em class="e">郭</em>，汶水、<em class="e">徂徕</em>如画，而半山居雾若带然。</p>
+        <p><em class="e">戊申</em>晦，五<em class="e">鼓</em>，与子颖坐日观亭，待日出。大风扬积雪击面。亭东自足下皆云漫。稍见云中白若<em class="e">樗蒱</em>数十立者，山也。极天云一线异色，须<em class="e">臾</em>成五采。日上，正赤如丹，下有红光动摇承之。或曰，此东海也。回视日观以西峰，或得日或否，<em class="e">绛</em>皓驳色，而皆若<em class="e">偻</em>。</p>
+        <p>亭西有<em class="e">岱</em>祠，又有碧霞元君祠。皇帝行宫在碧霞元君祠东。是日观道中石刻，自唐显庆以来；其远古刻尽<em class="e">漫失</em>。僻不当道者，皆不及往。</p>
+        <p>山多石，少土。石苍黑色，多平方，少<em class="e">圜</em>。少杂树，多松，生石<em class="e">罅</em>，皆平顶。冰雪，无瀑水，无鸟兽音迹。至日观数里内无树，而雪与人膝齐。</p>
+        <p>桐城姚<em class="e">鼐</em>记。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“阴阳”指山南水北，不写“阳阴”；“汶”不写作“纹”；“麓”不写作“鹿”；“磴”不写作“登”；“徂徕”不写作“组来”；“烛”是名词作动词“照”；“樗蒱”不写作“摴蒲”；“绛皓”不写作“降浩”；“偻”不写作“楼”；“岱”不写作“代”；“圜”通“圆”，教材作“圜”；“罅”不写作“隙”；“鼐”不写作“鼎”。</p>
+    </div>
+
+    <h4 style="margin:24px 0 4px">（三）必修上册 · 古诗词诵读</h4>
+
+    <div class="yw">
+      <h4>《静女》<small>《诗经·邶风》</small></h4>
+      <div class="txt">
+        <p>静女其<em class="e">姝</em>，<em class="e">俟</em>我于城<em class="e">隅</em>。爱而不见，搔首<em class="e">踟蹰</em>。</p>
+        <p>静女其<em class="e">娈</em>，贻我<em class="e">彤</em>管。彤管有<em class="e">炜</em>，说<em class="e">怿</em>女美。</p>
+        <p>自牧归<em class="e">荑</em>，<em class="e">洵</em>美且异。匪女之为美，美人之<em class="e">贻</em>。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“姝”不写作“殊”；“俟”不写作“侍”；“隅”不写作“偶”；“踟蹰”不写作“踟躇”；“娈”不写作“恋”；“彤”不写作“桐”；“炜”不写作“伟”；“怿”不写作“译”；“荑”不写作“提”；“洵”不写作“询”；“说怿”的“说”通“悦”，读 yuè；“匪”通“非”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《涉江采芙蓉》<small>《古诗十九首》</small></h4>
+      <div class="txt">
+        <p>涉江采芙<em class="e">蓉</em>，兰泽多芳草。采之欲<em class="e">遗</em>谁？所思在远道。</p>
+        <p>还顾望旧乡，长路<em class="e">漫浩浩</em>。同心而离居，忧伤以终老。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“遗”读 wèi，赠送，不写作“遣”；“漫浩浩”不写作“慢浩浩”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《虞美人》<small>李煜</small></h4>
+      <div class="txt">
+        <p>春花秋月何时了？往事知多少。小楼昨夜又东风，故国不堪回首月明中。</p>
+        <p><em class="e">雕</em>栏玉<em class="e">砌</em>应犹在，只是朱颜改。问君能有几多愁？恰似一江春水向东流。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“雕”不写作“凋”；“砌”不写作“彻”；“应犹在”不写作“应尤在”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《鹊桥仙》<small>秦观</small></h4>
+      <div class="txt">
+        <p><em class="e">纤</em>云弄巧，飞星传恨，银汉<em class="e">迢迢</em>暗度。金风玉露一相逢，便胜却人间无数。</p>
+        <p>柔情似水，佳期如梦，忍顾<em class="e">鹊</em>桥归路。两情若是久长时，又岂在朝朝暮暮。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“纤”读 xiān，不写作“千”；“迢迢”不写作“招招”；“度”不写作“渡”（教材作“度”）；“鹊”不写作“雀”。</p>
+    </div>
+
+    <h4 style="margin:24px 0 4px">（四）必修下册 · 古文</h4>
+
+    <div class="yw">
+      <h4>《子路、曾皙、冉有、公西华侍坐》<small>《论语》· 部分学校要求背诵</small></h4>
+      <div class="txt">
+        <p>子路、曾<em class="e">皙</em>、冉有、公西华<em class="e">侍坐</em>。子曰：“以吾一日长乎尔，毋吾以也。居则曰：‘不吾知也！’如或知尔，则何以哉？”</p>
+        <p>子路<em class="e">率尔</em>而对曰：“千<em class="e">乘</em>之国，<em class="e">摄</em>乎大国之间，加之以师旅，因之以饥<em class="e">馑</em>；由也为之，比及三年，可使有勇，且知方也。”</p>
+        <p>夫子<em class="e">哂</em>之。</p>
+        <p>“求！尔何如？”</p>
+        <p>对曰：“方六七十，如五六十，求也为之，比及三年，可使足民。如其礼乐，以<em class="e">俟</em>君子。”</p>
+        <p>“赤！尔何如？”</p>
+        <p>对曰：“非曰能之，愿学焉。宗庙之事，如会同，<em class="e">端章甫</em>，愿为小相焉。”</p>
+        <p>“点！尔何如？”</p>
+        <p>鼓瑟<em class="e">希</em>，<em class="e">铿</em>尔，<em class="e">舍</em>瑟而作，对曰：“异乎三子者之<em class="e">撰</em>。”</p>
+        <p>子曰：“何伤乎？亦各言其志也。”</p>
+        <p>曰：“<em class="e">莫</em>春者，春服既成，<em class="e">冠</em>者五六人，童子六七人，浴乎沂，风乎舞<em class="e">雩</em>，咏而归。”</p>
+        <p>夫子<em class="e">喟</em>然叹曰：“吾与点也！”</p>
+        <p>三子者出，曾皙后。曾皙曰：“夫三子者之言何如？”</p>
+        <p>子曰：“亦各言其志也已矣。”</p>
+        <p>曰：“夫子何哂由也？”</p>
+        <p>曰：“为国以礼，其言不<em class="e">让</em>，是故哂之。”</p>
+        <p>“唯求则非邦也与？”</p>
+        <p>“安见方六七十如五六十而非邦也者？”</p>
+        <p>“唯赤则非邦也与？”</p>
+        <p>“宗庙会同，非诸侯而何？赤也为之小，<em class="e">孰</em>能为之大？”</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“皙”不写作“淅”；“率尔”不写作“蟀尔”；“乘”读 shèng；“哂”不写作“晒”；“俟”不写作“侍”；“铿”不写作“吭”；“希”通“稀”；“撰”不写作“选”；“莫”通“暮”；“冠”读 guàn；“雩”不写作“云”；“喟”不写作“胃”；“孰”不写作“熟”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《谏太宗十思疏》<small>魏征</small></h4>
+      <div class="txt">
+        <p>臣闻求木之长者，必固其根本；欲流之远者，必<em class="e">浚</em>其泉源；思国之安者，必积其德义。源不深而望流之远，根不固而求木之长，德不厚而思国之<em class="e">理</em>，臣虽下愚，知其不可，而况于明哲乎！人君当神<em class="e">器</em>之重，居域中之大，将<em class="e">崇</em>极天之<em class="e">峻</em>，永保无疆之<em class="e">休</em>，不念居安思危，戒<em class="e">奢</em>以俭，德不处其厚，情不胜其欲，斯亦伐根以求木茂，塞源而欲流长者也。</p>
+        <p>凡百元首，承天<em class="e">景</em>命，莫不<em class="e">殷忧</em>而道著，功成而德衰。有善始者实<em class="e">繁</em>，能<em class="e">克</em>终者盖<em class="e">寡</em>。岂取之易而守之难乎？盖在殷忧，必竭诚以待下；既得志，则纵情以傲物。竭诚则胡越为一体，傲物则骨肉为行路。虽<em class="e">董</em>之以严刑，<em class="e">振</em>之以威怒，终<em class="e">苟</em>免而不怀仁，貌恭而不心服。怨不在大，可畏惟人；载舟覆舟，所宜深<em class="e">慎</em>。奔车<em class="e">朽索</em>，其可忽乎！</p>
+        <p>君人者，诚能见可欲则思知足以自戒，将有作则思知<em class="e">止</em>以安人，念高危则思谦<em class="e">冲</em>以自<em class="e">牧</em>，惧满<em class="e">溢</em>则思江海下百川，乐<em class="e">盘游</em>则思三<em class="e">驱</em>以为度，忧懈怠则思<em class="e">慎始而敬终</em>，虑<em class="e">壅蔽</em>则思虚心以纳下，想<em class="e">谗邪</em>则思正身以<em class="e">黜</em>恶，恩所加则思无因喜以<em class="e">谬赏</em>，罚所及则思无因怒而<em class="e">滥刑</em>。总此十思，<em class="e">弘</em>兹九德，简能而任之，择善而从之，则智者尽其谋，勇者竭其力，仁者播其惠，信者效其忠。文武争驰，在君无事，可以尽<em class="e">豫游</em>之乐，可以养松、乔之寿，鸣琴<em class="e">垂拱</em>，不言而化。何必劳神苦思，代下司职，役聪明之耳目，亏无为之大道哉！</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“浚”不写作“骏”；“理”通“治”，教材作“理”（避唐高宗讳）；“崇”不写作“祟”；“休”意为美善；“殷忧”的“殷”读 yīn；“董”是督察；“振”通“震”；“苟免”不写作“狗免”；“慎”不写作“谨”；“冲”通“虚”？教材作“谦冲”；“牧”是约束；“壅蔽”不写作“拥蔽”；“黜”不写作“绌”；“谬赏”不写作“缪赏”；“弘”不写作“宏”；“垂拱”不写作“捶拱”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《答司马谏议书》<small>王安石</small></h4>
+      <div class="txt">
+        <p>某启：昨日蒙教，窃以为与君实<em class="e">游处</em>相好之日久，而议事每不合，所操之术多异故也。虽欲强<em class="e">聒</em>，终必不蒙见察，故略上报，不复一一自<em class="e">辨</em>。重念蒙君实视遇厚，于反<em class="e">覆</em>不宜<em class="e">卤莽</em>，故今<em class="e">具</em>道所以，冀君实或见<em class="e">恕</em>也。</p>
+        <p>盖儒者所争，尤在于名实，名实已明，而天下之理得矣。今君实所以见教者，以为<em class="e">侵官</em>、生事、<em class="e">征利</em>、拒谏，以致天下怨<em class="e">谤</em>也。某则以谓受命于人主，议法度而修之于朝廷，以授之于有司，不为侵官；举先王之政，以兴利除弊，不为生事；为天下理财，不为征利；<em class="e">辟</em>邪说，<em class="e">难</em>壬人，不为拒谏。至于怨<em class="e">诽</em>之多，则固前知其如此也。</p>
+        <p>人习于<em class="e">苟且</em>非一日，士大夫多以不<em class="e">恤</em>国事、同俗自<em class="e">媚</em>于众为善，上乃欲变此，而某不<em class="e">量</em>敌之众<em class="e">寡</em>，欲出力助上以<em class="e">抗</em>之，则众何为而不<em class="e">汹汹然</em>？盘庚之迁，<em class="e">胥</em>怨者民也，非特朝廷士大夫而已；盘庚不为怨者故改其<em class="e">度</em>，度义而后动，是而不见可悔故也。如君实责我以在位久，未能助上大有为，以<em class="e">膏泽</em>斯民，则某知罪矣；如曰今日当一切不<em class="e">事事</em>，守前所为而已，则非某之所敢知。</p>
+        <p>无由会<em class="e">晤</em>，不任<em class="e">区区</em>向往之至！</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“辨”不写作“辩”（教材作“辨”）；“覆”不写作“复”；“卤莽”不写作“鲁莽”；“冀”不写作“翼”；“谤”不写作“傍”；“辟”读 pì，排除；“难”读 nàn，责难；“壬人”不写作“任人”；“恤”是竖心旁；“汹汹然”不写作“凶凶然”；“胥”不写作“婿”；“度”前一读 duó，后一读 dù；“膏泽”不写作“高泽”；“事事”第一个“事”是动词。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《阿房宫赋》<small>杜牧</small></h4>
+      <div class="txt">
+        <p>六王毕，四海一，蜀山<em class="e">兀</em>，阿房出。覆压三百余里，隔离天日。<em class="e">骊</em>山北构而西折，直走咸阳。二川<em class="e">溶溶</em>，流入宫墙。五步一楼，十步一阁；廊腰<em class="e">缦</em>回，<em class="e">檐</em>牙高<em class="e">啄</em>；各抱地势，<em class="e">钩心斗角</em>。盘盘焉，<em class="e">囷囷</em>焉，蜂房水<em class="e">涡</em>，<em class="e">矗</em>不知其几千万落。长桥卧波，未云何龙？复道行空，不<em class="e">霁</em>何虹？高低<em class="e">冥迷</em>，不知西东。歌台暖响，春光融融；舞殿冷袖，风雨凄凄。一日之内，一宫之间，而气候不齐。</p>
+        <p>妃<em class="e">嫔</em><em class="e">媵嫱</em>，王子皇孙，辞楼下殿，<em class="e">辇</em>来于秦。朝歌夜<em class="e">弦</em>，为秦宫人。明星<em class="e">荧荧</em>，开妆镜也；绿云扰扰，梳晓<em class="e">鬟</em>也；渭流涨<em class="e">腻</em>，弃脂水也；烟斜雾横，<em class="e">焚椒兰</em>也。雷霆乍惊，宫车过也；<em class="e">辘辘</em>远听，<em class="e">杳</em>不知其所之也。一肌一容，尽态极<em class="e">妍</em>，<em class="e">缦立</em>远视，而望幸焉。有不见者，三十六年。燕赵之收藏，韩魏之经营，齐楚之精英，几世几年，<em class="e">剽掠</em>其人，<em class="e">倚叠</em>如山。一旦不能有，输来其间。鼎<em class="e">铛</em>玉石，金块珠<em class="e">砾</em>，弃掷<em class="e">逦迤</em>，秦人视之，亦不甚惜。</p>
+        <p>嗟乎！一人之心，千万人之心也。秦爱纷<em class="e">奢</em>，人亦念其家。奈何取之尽<em class="e">锱铢</em>，用之如泥沙？使负栋之柱，多于南亩之农夫；架梁之<em class="e">椽</em>，多于机上之工女；钉头<em class="e">磷磷</em>，多于在<em class="e">庾</em>之粟粒；瓦缝<em class="e">参差</em>，多于周身之<em class="e">帛</em>缕；直栏横<em class="e">槛</em>，多于九土之城郭；管弦<em class="e">呕哑</em>，多于市人之言语。使天下之人，不敢言而敢怒。独夫之心，日益<em class="e">骄固</em>。<em class="e">戍卒</em>叫，函谷<em class="e">举</em>，楚人一<em class="e">炬</em>，可怜焦土！</p>
+        <p>呜呼！灭六国者六国也，非秦也；<em class="e">族</em>秦者秦也，非天下也。嗟乎！使六国各爱其人，则足以拒秦；使秦复爱六国之人，则递三世可至万世而为君，谁得而族灭也？秦人不<em class="e">暇</em>自哀，而后人哀之；后人哀之而不<em class="e">鉴</em>之，亦使后人而复哀后人也。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“兀”不写作“元”；“骊”不写作“丽”；“缦”不写作“慢”；“啄”不写作“琢”；“囷囷”不写作“菌菌”；“涡”不写作“窝”；“矗”是三个“直”；“霁”不写作“济”；“嫔”不写作“宾”；“媵嫱”不写作“滕墙”；“辇”不写作“撵”；“鬟”不写作“环”；“腻”不写作“贰”；“杳”是“日”下“木”；“妍”不写作“研”；“剽掠”不写作“飘掠”；“铛”不写作“挡”；“砾”不写作“烁”；“逦迤”两字都是走之旁；“锱铢”不写作“淄朱”；“椽”不写作“缘”；“庾”不写作“庚”；“槛”读 jiàn；“呕哑”不写作“欧哑”；“戍卒”不写作“戊卒”；“族秦”的“族”是名词作动词，灭族；“暇”不写作“瑕”；“鉴”不写作“签”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《六国论》<small>苏洵</small></h4>
+      <div class="txt">
+        <p>六国破灭，非兵不利，战不善，<em class="e">弊</em>在<em class="e">赂</em>秦。赂秦而力亏，破灭之道也。或曰：六国互丧，<em class="e">率</em>赂秦耶？曰：不赂者以赂者丧。盖失强<em class="e">援</em>，不能独完。故曰：弊在赂秦也。</p>
+        <p>秦以攻取之外，小则获<em class="e">邑</em>，大则得城。较秦之所得，与战胜而得者，其实百倍；诸侯之所亡，与战败而亡者，其实亦百倍。则秦之所大欲，诸侯之所大患，固不在战矣。思<em class="e">厥</em>先祖父，<em class="e">暴</em>霜露，<em class="e">斩荆棘</em>，以有尺寸之地。子孙视之不甚惜，举以<em class="e">予</em>人，如弃草<em class="e">芥</em>。今日割五城，明日割十城，然后得一夕安<em class="e">寝</em>。起视四境，而秦兵又至矣。然则诸侯之地有限，暴秦之欲无<em class="e">厌</em>，奉之<em class="e">弥</em>繁，侵之愈急。故不战而强弱胜负已<em class="e">判</em>矣。至于颠覆，理固宜然。古人云：“以地事秦，<em class="e">犹</em>抱薪救火，薪不尽，火不灭。”此言得之。</p>
+        <p>齐人未尝赂秦，终继五国<em class="e">迁灭</em>，何哉？与<em class="e">嬴</em>而不助五国也。五国既丧，齐亦不免矣。燕赵之君，始有远略，能守其土，<em class="e">义</em>不赂秦。是故燕虽小国而后亡，斯用兵之效也。至丹以荆卿为计，始<em class="e">速</em>祸焉。赵尝五战于秦，二败而三胜。后秦击赵者<em class="e">再</em>，李牧连<em class="e">却</em>之。<em class="e">洎</em>牧以谗<em class="e">诛</em>，邯郸为郡，惜其用武而不终也。且燕赵处秦革灭<em class="e">殆尽</em>之际，可谓智力孤危，战败而亡，诚不得已。<em class="e">向使</em>三国各爱其地，齐人勿<em class="e">附</em>于秦，刺客不行，良将犹在，则胜负之<em class="e">数</em>，存亡之理，当与秦相较，或未易<em class="e">量</em>。</p>
+        <p>呜呼！以赂秦之地封天下之谋臣，以事秦之心礼天下之奇才，并力西向，则吾恐秦人食之不得下<em class="e">咽</em>也。悲夫！有如此之势，而为秦人<em class="e">积威</em>之所<em class="e">劫</em>，日削月割，以趋<em class="e">于</em>亡。为国者无使为积威之所劫<em class="e">哉</em>！</p>
+        <p>夫六国与秦皆诸侯，其势弱于秦，而犹有可以不赂而胜之之势。<em class="e">苟</em>以天下之大，下而从六国破亡之<em class="e">故事</em>，是又在六国下矣。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“弊”不写作“蔽”；“赂”不写作“路”；“率”读 shuài，全、都；“厥”不写作“决”；“暴”通“曝”，读 pù；“芥”不写作“介”；“厌”通“餍”，满足；“弥”不写作“迷”；“犹”不写作“尤”；“嬴”不写作“赢”（秦为嬴姓）；“义”是名词作动词；“再”是两次，不是“又”；“洎”不写作“泊”；“向使”不写作“乡使”；“数”读 shù，命运；“咽”读 yàn；“劫”不写作“却”；“故事”是旧事、前例。</p>
+    </div>
+
+    <h4 style="margin:24px 0 4px">（五）必修下册 · 古诗词诵读</h4>
+
+    <div class="yw">
+      <h4>《登岳阳楼》<small>杜甫</small></h4>
+      <div class="txt">
+        <p>昔闻洞庭水，今上岳阳楼。</p>
+        <p>吴楚东南<em class="e">坼</em>，乾坤日夜浮。</p>
+        <p>亲朋无一字，老病有孤舟。</p>
+        <p>戎马关山北，凭轩<em class="e">涕泗</em>流。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“坼”不写作“折”或“拆”；“涕泗”不写作“涕四”；“凭”不写作“平”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《桂枝香·金陵怀古》<small>王安石</small></h4>
+      <div class="txt">
+        <p>登临送目，正故国晚秋，天气初<em class="e">肃</em>。千里<em class="e">澄</em>江似<em class="e">练</em>，翠峰如<em class="e">簇</em>。征帆去<em class="e">棹</em>残阳里，背西风，酒旗斜<em class="e">矗</em>。彩舟云淡，星河<em class="e">鹭</em>起，画图难足。</p>
+        <p>念往昔，繁华竞逐，叹门外楼头，悲恨相续。千古凭高对此，<em class="e">谩</em>嗟荣辱。六朝旧事随流水，但寒烟<em class="e">衰草</em>凝绿。至今商女，时时犹唱，《<em class="e">后庭</em>》遗曲。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“肃”不写作“箫”；“澄”不写作“橙”；“练”不写作“炼”；“簇”不写作“族”；“棹”不写作“掉”；“矗”不写作“直”；“谩”不写作“漫”；“衰草”的“衰”读 cuī；“《后庭》”指《玉树后庭花》。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《念奴娇·过洞庭》<small>张孝祥</small></h4>
+      <div class="txt">
+        <p>洞庭青草，近中秋，更无一点风色。玉<em class="e">鉴</em>琼田三万<em class="e">顷</em>，着我扁舟一叶。素月分辉，明河共影，表里俱<em class="e">澄澈</em>。悠然心会，妙处难与君说。</p>
+        <p>应念岭海经年，孤光自照，肝肺皆冰雪。短发<em class="e">萧骚</em>襟袖冷，稳泛<em class="e">沧浪</em>空阔。尽<em class="e">挹</em>西江，细<em class="e">斟</em>北斗，万象为宾客。扣<em class="e">舷</em>独啸，不知今夕何夕。</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“鉴”不写作“监”；“顷”不写作“倾”；“澄澈”不写作“澄彻”；“萧骚”不写作“萧搔”；“沧浪”不写作“苍浪”；“挹”不写作“揖”；“斟”不写作“勘”；“舷”不写作“弦”。</p>
+    </div>
+
+    <div class="yw">
+      <h4>《游园（皂罗袍）》<small>汤显祖 · 昆曲《牡丹亭》</small></h4>
+      <div class="txt">
+        <p>原来<em class="e">姹紫嫣红</em>开遍，似这般都付与<em class="e">断井颓垣</em>。良辰美景奈何天，赏心乐事谁家院！朝飞暮卷，云霞翠轩；雨丝风片，烟波画船——锦屏人<em class="e">忒</em>看的这韶光<em class="e">贱</em>！</p>
+      </div>
+      <p class="hint"><b>默写提醒：</b>“姹”不写作“诧”；“嫣”不写作“焉”；“颓垣”不写作“颓桓”；“忒”读 tuī，太；“韶光”不写作“绍光”。</p>
+    </div>
+  </section>
+
+  <!-- ================= 数学 ================= -->
+  <section class="subject" id="math" style="--accent:#2c5f8f;--accent-ink:#1c4267;--accent-soft:#edf3fa">
+    <div class="subject-head">
+      <div class="subj-no">02</div>
+      <div class="subj-title">
+        <small>MATHEMATICS　·　必修第一册 / 必修第二册</small>
+        <h2>数学</h2>
+      </div>
+    </div>
+
+    <div class="exam-card">
+      <div><b>考试范围</b>必修第一、二册（人教 A 版）</div>
+      <div><b>考试时长</b>90 分钟（12 月 26 日 10:30–12:00）</div>
+      <div><b>卷面分值</b>100 分</div>
+      <div><b>常见题型</b>选择、填空、解答；2024 级卷共 24 小题，选择 15 题 45 分</div>
+      <div><b>难度定位</b>基础题约七成，重通性通法</div>
+    </div>
+
+    <div class="chips">
+      <span class="chip">集合与逻辑</span>
+      <span class="chip">不等式</span>
+      <span class="chip">函数</span>
+      <span class="chip">指数与对数</span>
+      <span class="chip">三角函数</span>
+      <span class="chip">平面向量</span>
+      <span class="chip">复数</span>
+      <span class="chip">立体几何</span>
+      <span class="chip">统计</span>
+      <span class="chip">概率</span>
+    </div>
+
+    <div class="dummies">
+      <span class="tag">说人话 · 时间不够就看这里</span>
+      <h4>数学：最少时间怎么拿分</h4>
+      <ul>
+        <li><b>先背公式：</b>翻到本节最后的“临考速查 · 十个必背公式”，抄一遍、默一遍，比做十道题管用。</li>
+        <li><b>只练四块：</b>集合、复数、平面向量、概率统计——题型固定，套定义就算得出来，性价比最高。</li>
+        <li><b>大题别怕：</b>解答题按“写公式 → 代数据 → 写结论”三行写。算错只扣结果分，公式写对就有步骤分。</li>
+      </ul>
+      <div class="mn"><b>口诀</b>选填先拿分　大题写公式　绝不留空白</div>
+    </div>
+
+    <div class="note" style="margin-top:12px">
+      <b>范围提示。</b>人教 A 版把<strong>数列、导数、直线与圆、圆锥曲线</strong>放在选择性必修，不属于合格考的必修范围；解三角形（正弦、余弦定理）在必修第二册，属于范围。若本省考试说明另有要求，以本省为准。
+    </div>
+
+    <h3>一、集合与常用逻辑用语</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>集合的概念</td>
+            <td>
+              元素的三大特性：确定性、互异性、无序性。<br>
+              常见数集：<code>N</code> 自然数集、<code>N*</code>（或 <code>N₊</code>）正整数集、<code>Z</code> 整数集、<code>Q</code> 有理数集、<code>R</code> 实数集。<br>
+              符号：<code>∈</code> 属于、<code>∉</code> 不属于、<code>⊆</code> 包含于、<code>⫋</code> 真包含于。
+            </td>
+            <td>含参数的集合求出后<strong>必须检验互异性</strong>；<code>∅</code> 是任何集合的子集，是任何非空集合的真子集。</td>
+          </tr>
+          <tr>
+            <td>子集个数</td>
+            <td>n 元集合的子集有 <code>2ⁿ</code> 个，真子集 <code>2ⁿ−1</code> 个，非空真子集 <code>2ⁿ−2</code> 个。</td>
+            <td>“子集”与“真子集”别混。</td>
+          </tr>
+          <tr>
+            <td>集合运算</td>
+            <td>
+              交集 <code>A∩B</code>、并集 <code>A∪B</code>、补集 <code>∁<sub>U</sub>A</code>。<br>
+              等价关系：<code>A⊆B ⟺ A∩B=A ⟺ A∪B=B</code>。<br>
+              容斥原理：<code>card(A∪B)=card(A)+card(B)−card(A∩B)</code>。
+            </td>
+            <td><code>A⊆B</code> 或 <code>A∩B=A</code> 时，<strong>先讨论 A=∅</strong>；数轴端点取不取要单独验证。</td>
+          </tr>
+          <tr>
+            <td>充分必要条件</td>
+            <td>
+              <code>p⇒q</code>：p 是 q 的充分条件，q 是 p 的必要条件；<code>p⟺q</code>：充要条件。<br>
+              口诀：<strong>小范围推大范围</strong>——小范围是大范围的充分不必要条件。
+            </td>
+            <td>否定条件时要“条件、结论同时否定”。</td>
+          </tr>
+          <tr>
+            <td>量词命题</td>
+            <td>
+              <code>∀</code> 全称量词（所有、任意）；<code>∃</code> 存在量词（存在、至少一个）。<br>
+              否定：<code>∀x∈A, P(x)</code> 的否定是 <code>∃x∈A, ¬P(x)</code>；<code>∃x∈A, P(x)</code> 的否定是 <code>∀x∈A, ¬P(x)</code>。
+            </td>
+            <td>只改量词和结论，<strong>范围不变</strong>。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、一元二次函数、方程和不等式</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>不等式性质</td>
+            <td>
+              <code>a&gt;b ⇒ a+c&gt;b+c</code>；<code>a&gt;b, c&gt;0 ⇒ ac&gt;bc</code>；<code>a&gt;b, c&lt;0 ⇒ ac&lt;bc</code>；<br>
+              <code>a&gt;b&gt;0, c&gt;d&gt;0 ⇒ ac&gt;bd</code>；<code>a&gt;b, ab&gt;0 ⇒ 1/a&lt;1/b</code>。
+            </td>
+            <td>同向不等式只能相加，不能相减、相除；乘负数要变号。</td>
+          </tr>
+          <tr>
+            <td>基本不等式</td>
+            <td>
+              <code>a+b ≥ 2√(ab)</code>（a&gt;0, b&gt;0），当且仅当 <code>a=b</code> 取等；<br>
+              <code>a²+b² ≥ 2ab</code>；<code>ab ≤ ((a+b)/2)²</code>；<br>
+              “1”的代换：把已知式乘 1 再展开，拆项后用基本不等式。
+            </td>
+            <td>必须满足“<strong>一正、二定、三相等</strong>”；等号取不到时改用函数单调性求最值。</td>
+          </tr>
+          <tr>
+            <td>一元二次不等式</td>
+            <td>
+              步骤：二次项系数化为正 → 求对应方程的根 → 画抛物线 → <strong>大于取两边，小于取中间</strong>。<br>
+              <code>Δ=b²−4ac</code>：Δ&gt;0 两不等实根；Δ=0 两相等实根；Δ&lt;0 无实根（开口向上时恒正）。
+            </td>
+            <td>二次项系数为负时先乘 −1 <strong>变号</strong>；含参数要分类讨论。</td>
+          </tr>
+          <tr>
+            <td>分式不等式</td>
+            <td><code>f/g&gt;0 ⟺ f·g&gt;0</code>；<code>f/g≥0 ⟺ f·g≥0 且 g≠0</code>。</td>
+            <td>别忘了分母不为 0。</td>
+          </tr>
+          <tr>
+            <td>绝对值不等式</td>
+            <td><code>|x|&lt;a ⟺ −a&lt;x&lt;a</code>；<code>|x|&gt;a ⟺ x&gt;a 或 x&lt;−a</code>（a&gt;0）。</td>
+            <td>先确认 a 的正负。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>三、函数的概念与性质</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>函数概念与定义域</td>
+            <td>
+              三要素：定义域、值域、对应关系。<br>
+              定义域限制：分母≠0；偶次根号下≥0；对数真数&gt;0；零次幂底数≠0；实际问题的实际意义。
+            </td>
+            <td>定义域优先：求值域、单调性、奇偶性前先看定义域。</td>
+          </tr>
+          <tr>
+            <td>值域与表示</td>
+            <td>
+              方法：配方法、换元法、单调性法、图像法、基本不等式法。<br>
+              表示法：解析法、列表法、图像法；分段函数“分段求、再合并”。
+            </td>
+            <td>换元后要写新变量范围；分段函数解不等式要每段单独解再取并集。</td>
+          </tr>
+          <tr>
+            <td>单调性</td>
+            <td>
+              定义：区间内 <code>x₁&lt;x₂ ⇒ f(x₁)&lt;f(x₂)</code> 为增函数。<br>
+              证明四步：取值 → 作差 → 变形（因式分解、通分、配方）→ 定号 → 结论。
+            </td>
+            <td>多个单调区间用“和”或逗号连接，<strong>不能用“∪”</strong>。</td>
+          </tr>
+          <tr>
+            <td>奇偶性</td>
+            <td>
+              前提：定义域关于原点对称。<br>
+              偶函数 <code>f(−x)=f(x)</code>，图像关于 y 轴对称；奇函数 <code>f(−x)=−f(x)</code>，图像关于原点对称。<br>
+              若 0 在奇函数定义域内，则 <code>f(0)=0</code>。
+            </td>
+            <td>判断奇偶先看定义域是否对称；奇函数在 x=0 处有定义才有 f(0)=0。</td>
+          </tr>
+          <tr>
+            <td>幂函数</td>
+            <td>
+              <code>y=x<sup>α</sup></code>（α=1, 2, 3, 1/2, −1）的图像与性质；<br>
+              α&gt;0 时在 (0,+∞) 上递增；α&lt;0 时在 (0,+∞) 上递减；图像都过点 (1,1)。
+            </td>
+            <td>α=1/2 时定义域 [0,+∞)；α=−1 时定义域 x≠0。</td>
+          </tr>
+          <tr>
+            <td>函数应用</td>
+            <td>
+              零点：<code>f(x)=0</code> 的实数根 ⟺ 图像与 x 轴交点的横坐标。<br>
+              零点存在定理：<code>f(a)·f(b)&lt;0</code> 且图像连续 ⇒ (a,b) 内存在零点；二分法求近似解。
+            </td>
+            <td>定理只能判断“存在”，不能判断个数；反过来 f(a)f(b)&gt;0 也不代表没有零点。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>四、指数函数与对数函数</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>根式与指数幂</td>
+            <td>
+              <code>ⁿ√(aⁿ)=a</code>（n 为奇数），<code>=|a|</code>（n 为偶数）；<br>
+              <code>a<sup>m/n</sup>=ⁿ√(aᵐ)</code>；<code>a<sup>−n</sup>=1/aⁿ</code>；<code>a⁰=1</code>（a≠0）。<br>
+              运算：<code>aᵐ·aⁿ=a<sup>m+n</sup></code>；<code>(aᵐ)ⁿ=a<sup>mn</sup></code>；<code>(ab)ⁿ=aⁿbⁿ</code>。
+            </td>
+            <td>偶次根号化简先判断正负，出来带绝对值；负指数别丢倒数。</td>
+          </tr>
+          <tr>
+            <td>指数函数</td>
+            <td>
+              <code>y=aˣ</code>（a&gt;0, a≠1）：定义域 R，值域 (0,+∞)，过定点 (0,1)，图像恒在 x 轴上方；<br>
+              a&gt;1 时单调递增，0&lt;a&lt;1 时单调递减。
+            </td>
+            <td>底数含参要分 a&gt;1 与 0&lt;a&lt;1 讨论；<code>aˣ&gt;0</code> 恒成立。</td>
+          </tr>
+          <tr>
+            <td>对数定义</td>
+            <td>
+              <code>aˣ=N ⟺ x=log<sub>a</sub> N</code>（a&gt;0, a≠1, N&gt;0）；<br>
+              <code>log<sub>a</sub> 1=0</code>；<code>log<sub>a</sub> a=1</code>；<code>log<sub>a</sub> aˣ=x</code>；<code>a<sup>log<sub>a</sub> N</sup>=N</code>。
+            </td>
+            <td>真数 &gt;0、底数 &gt;0 且 ≠1，是定义域的两条铁律。</td>
+          </tr>
+          <tr>
+            <td>对数运算</td>
+            <td>
+              <code>log<sub>a</sub>(MN)=log<sub>aM</sub>+log<sub>aN</sub></code>；<code>log<sub>a</sub>(M/N)=log<sub>aM</sub>−log<sub>aN</sub></code>；<br>
+              <code>log<sub>a</sub> Mⁿ=n·log<sub>aM</sub></code>；换底公式 <code>log<sub>a</sub> b=log<sub>c</sub> b / log<sub>c</sub> a</code>；<code>log<sub>a</sub> b·log<sub>b</sub> a=1</code>。
+            </td>
+            <td>没有 <code>log<sub>a</sub>(M+N)</code> 的拆分公式；用换底时别把分子分母写反。</td>
+          </tr>
+          <tr>
+            <td>对数函数</td>
+            <td>
+              <code>y=log<sub>a</sub> x</code>：定义域 (0,+∞)，值域 R，过定点 (1,0)；<br>
+              a&gt;1 递增，0&lt;a&lt;1 递减；与 <code>y=aˣ</code> 互为反函数，图像关于直线 <code>y=x</code> 对称。
+            </td>
+            <td>注意两条渐近线：对数函数以 y 轴为渐近线，指数函数以 x 轴为渐近线。</td>
+          </tr>
+          <tr>
+            <td>比较大小</td>
+            <td>
+              同底：用单调性；同真数：用图像或换底；都不同：找 0、1 作桥梁。<br>
+              例：<code>log₂3&gt;1&gt;log₀.₅3</code>。
+            </td>
+            <td>底数小于 1 时单调性反转，比较前先看底数。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>五、三角函数</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>角与弧度</td>
+            <td>
+              终边相同的角：<code>α+2kπ</code>（k∈Z）；<code>180°=π rad</code>；<code>1 rad=(180/π)°≈57.3°</code>；<code>1°=π/180 rad</code>。
+            </td>
+            <td>弧度制下单位可省略，但 <code>π/3</code> 与 <code>π/3°</code> 完全不同。</td>
+          </tr>
+          <tr>
+            <td>弧长与面积</td>
+            <td><code>l=|α|r</code>；<code>S=½lr=½|α|r²</code>。</td>
+            <td>公式中 α 必须是弧度。</td>
+          </tr>
+          <tr>
+            <td>三角函数定义</td>
+            <td>
+              <code>sinα=y/r</code>，<code>cosα=x/r</code>，<code>tanα=y/x</code>（<code>r=√(x²+y²)</code>）。<br>
+              符号口诀：一全正、二正弦、三正切、四余弦。
+            </td>
+            <td>终边在 y 轴上时 tan 不存在；已知终边点求值时先算 r。</td>
+          </tr>
+          <tr>
+            <td>同角关系</td>
+            <td>
+              <code>sin²α+cos²α=1</code>；<code>tanα=sinα/cosα</code>；<br>
+              <code>sinα+cosα</code>、<code>sinαcosα</code>、<code>sinα−cosα</code> 知一求二。
+            </td>
+            <td>开方时根据角所在象限定符号。</td>
+          </tr>
+          <tr>
+            <td>诱导公式</td>
+            <td>口诀：<strong>奇变偶不变，符号看象限</strong>（把 α 看作锐角）。</td>
+            <td>“奇偶”指 π/2 的奇数倍还是偶数倍；函数名变与不变别记反。</td>
+          </tr>
+          <tr>
+            <td>和差角公式</td>
+            <td>
+              <code>sin(α±β)=sinαcosβ±cosαsinβ</code>；<br>
+              <code>cos(α∓β)=cosαcosβ±sinαsinβ</code>；<br>
+              <code>tan(α±β)=(tanα±tanβ)/(1∓tanαtanβ)</code>。
+            </td>
+            <td>cos 的展开式符号与 sin 相反，最易写错。</td>
+          </tr>
+          <tr>
+            <td>二倍角公式</td>
+            <td>
+              <code>sin2α=2sinαcosα</code>；<br>
+              <code>cos2α=cos²α−sin²α=2cos²α−1=1−2sin²α</code>；<br>
+              <code>tan2α=2tanα/(1−tan²α)</code>。
+            </td>
+            <td>降幂：<code>sin²α=(1−cos2α)/2</code>，<code>cos²α=(1+cos2α)/2</code>。</td>
+          </tr>
+          <tr>
+            <td>辅助角公式</td>
+            <td><code>asinx+bcosx=√(a²+b²)·sin(x+φ)</code>，其中 <code>tanφ=b/a</code>。</td>
+            <td>先化成“一个三角函数”，再求最值、周期、单调区间。</td>
+          </tr>
+          <tr>
+            <td>图像与性质</td>
+            <td>
+              <code>sinx</code>：奇函数，T=2π，增区间 [−π/2+2kπ, π/2+2kπ]，对称轴 x=π/2+kπ，对称中心 (kπ,0)；<br>
+              <code>cosx</code>：偶函数，T=2π，增区间 [−π+2kπ, 2kπ]，对称轴 x=kπ，对称中心 (π/2+kπ,0)；<br>
+              <code>tanx</code>：奇函数，T=π，定义域 x≠π/2+kπ，增区间 (−π/2+kπ, π/2+kπ)。
+            </td>
+            <td>写单调区间必须带 2kπ；tan 的周期是 π，不是 2π。</td>
+          </tr>
+          <tr>
+            <td>y=Asin(ωx+φ)</td>
+            <td>
+              A 为振幅（A&gt;0），<code>T=2π/|ω|</code>，φ 为初相；五点法作图。<br>
+              由图像求解析式：最值定 A、b，周期定 ω，特殊点定 φ。
+            </td>
+            <td>平移“左加右减”只对 x 作用；横坐标变为原来的 <code>1/ω</code> 倍，不是 ω 倍。</td>
+          </tr>
+          <tr>
+            <td>图像变换</td>
+            <td>
+              先平移后伸缩：<code>y=sinx → y=sin(x+φ) → y=sin(ωx+φ)</code>；<br>
+              先伸缩后平移：<code>y=sinx → y=sinωx → y=sin(ωx+φ)</code>，此时平移量为 <code>φ/ω</code>。
+            </td>
+            <td>两种顺序平移量不同，审题时看清“先……后……”。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>六、平面向量及其应用</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>基本概念</td>
+            <td>向量（有大小有方向）、零向量、单位向量、平行（共线）向量、相等向量、相反向量。</td>
+            <td>向量不能比较大小，但模可以；零向量的方向是任意的。</td>
+          </tr>
+          <tr>
+            <td>线性运算</td>
+            <td>
+              加法：三角形法则、平行四边形法则；减法：共起点，指向被减向量；<br>
+              数乘 <code>λa</code>：|λ| 倍长度，λ&gt;0 同向，λ&lt;0 反向。
+            </td>
+            <td>首尾相接用加法，共起点作差；数乘结果仍是向量。</td>
+          </tr>
+          <tr>
+            <td>基本定理与坐标</td>
+            <td>
+              平面向量基本定理：不共线的 <code>e₁, e₂</code> 可表示平面内任一向量；<br>
+              坐标：<code>a=(x₁,y₁)</code>，<code>a±b=(x₁±x₂, y₁±y₂)</code>，<code>λa=(λx₁, λy₁)</code>。
+            </td>
+            <td>基底必须不共线；坐标运算前先统一起点。</td>
+          </tr>
+          <tr>
+            <td>模与距离</td>
+            <td><code>|a|=√(x₁²+y₁²)</code>；<code>|AB|=√((x₂−x₁)²+(y₂−y₁)²)</code>。</td>
+            <td>求模先平方，可避开根号运算。</td>
+          </tr>
+          <tr>
+            <td>数量积</td>
+            <td>
+              <code>a·b=|a||b|cosθ=x₁x₂+y₁y₂</code>；<br>
+              <code>a⊥b ⟺ x₁x₂+y₁y₂=0</code>；<code>a∥b ⟺ x₁y₂−x₂y₁=0</code>。
+            </td>
+            <td>数量积的结果是<strong>数量</strong>；<code>a·b&lt;0</code> 不能直接推出夹角为钝角，要排除反向共线。</td>
+          </tr>
+          <tr>
+            <td>夹角与投影</td>
+            <td>
+              <code>cosθ=(a·b)/(|a||b|)</code>；<br>
+              <code>a</code> 在 <code>b</code> 方向上的投影为 <code>|a|cosθ=(a·b)/|b|</code>。
+            </td>
+            <td>夹角范围 [0,π]；投影可正、可负、可为 0。</td>
+          </tr>
+          <tr>
+            <td>综合应用</td>
+            <td>用向量证明平行、垂直，求长度与夹角；几何图形中选好基底或建系。</td>
+            <td>建系后先写点坐标，再写向量坐标，不易错。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>七、解三角形</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>正弦定理</td>
+            <td>
+              <code>a/sinA=b/sinB=c/sinC=2R</code>（R 为外接圆半径）；<br>
+              变形：<code>a=2RsinA</code>，<code>sinA=a/(2R)</code>，<code>a:b:c=sinA:sinB:sinC</code>。
+            </td>
+            <td>已知两边及其中一边的对角时可能有两解，要判断。</td>
+          </tr>
+          <tr>
+            <td>余弦定理</td>
+            <td>
+              <code>a²=b²+c²−2bc·cosA</code>；<code>cosA=(b²+c²−a²)/(2bc)</code>。
+            </td>
+            <td>已知两边及夹角求第三边，或已知三边求角；钝角时 cos 为负。</td>
+          </tr>
+          <tr>
+            <td>面积公式</td>
+            <td><code>S=½ab·sinC=½bc·sinA=½ac·sinB</code>。</td>
+            <td>用两边及其夹角，别把角对应错。</td>
+          </tr>
+          <tr>
+            <td>实际应用</td>
+            <td>仰角、俯角、方位角、坡度；测量距离、高度。</td>
+            <td>画出示意图，标清已知量与所求量，再选定理。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>八、复数</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>概念与分类</td>
+            <td>
+              <code>z=a+bi</code>（a,b∈R），a 为实部，b 为虚部，<code>i²=−1</code>。<br>
+              b=0 为实数；b≠0 为虚数；a=0 且 b≠0 为纯虚数。
+            </td>
+            <td>虚部是 <strong>b</strong>，不是 bi；纯虚数要求实部为 0。</td>
+          </tr>
+          <tr>
+            <td>相等与共轭</td>
+            <td>
+              <code>a+bi=c+di ⟺ a=c 且 b=d</code>；共轭 <code>z̄=a−bi</code>；<code>z·z̄=|z|²</code>。
+            </td>
+            <td>共轭是“实部相同、虚部相反”。</td>
+          </tr>
+          <tr>
+            <td>模与几何意义</td>
+            <td>
+              <code>|z|=√(a²+b²)</code>；z 对应复平面上的点 (a,b) 与向量 <code>OZ</code>；<br>
+              <code>|z₁−z₂|</code> 表示两点间的距离。
+            </td>
+            <td>模是非负实数，不要写成复数。</td>
+          </tr>
+          <tr>
+            <td>四则运算</td>
+            <td>
+              <code>(a+bi)(c+di)=(ac−bd)+(ad+bc)i</code>；<br>
+              <code>(a+bi)/(c+di)=((a+bi)(c−di))/(c²+d²)</code>。
+            </td>
+            <td>除法分母实数化；i 的幂以 4 为周期：i, −1, −i, 1。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>九、立体几何初步</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>几何体结构</td>
+            <td>棱柱（侧棱平行且相等、底面全等）、棱锥、棱台；圆柱、圆锥、圆台、球。</td>
+            <td>棱台是截锥，上下底面相似且平行。</td>
+          </tr>
+          <tr>
+            <td>表面积与体积</td>
+            <td>
+              圆柱：侧面积 <code>2πrh</code>，体积 <code>πr²h</code>；<br>
+              圆锥：侧面积 <code>πrl</code>，体积 <code>⅓πr²h</code>；<br>
+              圆台：侧面积 <code>π(r₁+r₂)l</code>，体积 <code>⅓πh(r₁²+r₁r₂+r₂²)</code>；<br>
+              球：<code>S=4πR²</code>，<code>V=4/3πR³</code>。
+            </td>
+            <td>圆锥、圆台中的 l 是母线长，不是高；<code>l²=r²+h²</code>。</td>
+          </tr>
+          <tr>
+            <td>三视图与直观图</td>
+            <td>三视图：长对正、高平齐、宽相等；斜二测画法：x 轴不变，y 轴减半，夹角 45°。</td>
+            <td>斜二测画出的图形面积是原图面积的 √2/4 倍。</td>
+          </tr>
+          <tr>
+            <td>线面平行</td>
+            <td>
+              判定：平面外一条直线与此平面内的一条直线平行 ⇒ 线面平行。<br>
+              性质：线面平行，过该线的平面与此平面相交，交线与该线平行。
+            </td>
+            <td>必须写“平面外”；找平行线常用中位线、平行四边形。</td>
+          </tr>
+          <tr>
+            <td>面面平行</td>
+            <td>判定：一个平面内两条<strong>相交</strong>直线都平行于另一个平面；性质：两平行平面被第三个平面所截，交线平行。</td>
+            <td>“两条相交直线”缺一不可。</td>
+          </tr>
+          <tr>
+            <td>线面垂直</td>
+            <td>判定：一条直线与平面内两条相交直线都垂直；性质：垂直于同一平面的两条直线平行；线面垂直则垂直于面内所有直线。</td>
+            <td>证线线垂直，常先证线面垂直。</td>
+          </tr>
+          <tr>
+            <td>面面垂直</td>
+            <td>判定：一个平面经过另一个平面的垂线；性质：两平面垂直，一个平面内垂直于交线的直线垂直于另一个平面。</td>
+            <td>性质定理的三个条件（面面垂直、交线、面内垂线）要写全。</td>
+          </tr>
+          <tr>
+            <td>空间角</td>
+            <td>
+              异面直线所成角 (0°,90°]；线面角 [0°,90°]，<code>sinθ=h/l</code>；二面角 [0°,180°]。
+            </td>
+            <td>线面角是斜线与它在平面内射影的夹角。</td>
+          </tr>
+          <tr>
+            <td>外接球与内切球</td>
+            <td>
+              长方体：<code>2R=√(a²+b²+c²)</code>；正方体：<code>2R=√3a</code>；<br>
+              内切球用等体积法：<code>r=3V/S表</code>。
+            </td>
+            <td>球心在对称轴上，到各顶点距离相等。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>十、统计</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>抽样方法</td>
+            <td>
+              简单随机抽样：抽签法、随机数法（总体较小、差异不大）；<br>
+              分层抽样：按比例抽取，每层抽出 <code>n<sub>i</sub>=(N<sub>i</sub>/N)·n</code>。
+            </td>
+            <td>分层抽样各层抽样比相同；抽样比 = n/N。</td>
+          </tr>
+          <tr>
+            <td>频率分布直方图</td>
+            <td>
+              纵轴 = 频率 / 组距；小矩形面积 = 频率；所有小矩形面积之和 = 1。
+            </td>
+            <td>纵轴不是频率；求频率要“面积”，求频数再乘样本容量。</td>
+          </tr>
+          <tr>
+            <td>数字特征</td>
+            <td>
+              众数：最高矩形底边中点；<br>
+              中位数：面积平分线对应的横坐标；<br>
+              平均数：各组中点 × 该组频率之和。
+            </td>
+            <td>直方图求中位数要“补面积”，不能取最高矩形中点。</td>
+          </tr>
+          <tr>
+            <td>方差与标准差</td>
+            <td>
+              <code>s²=(1/n)Σ(x<sub>i</sub>−x̄)²</code>；<code>s=√s²</code>；方差、标准差越小，数据越稳定。
+            </td>
+            <td>数据变换：<code>y=ax+b</code> ⇒ <code>ȳ=ax̄+b</code>，<code>s<sub>y</sub>²=a²s<sub>x</sub>²</code>，<code>s<sub>y</sub>=|a|s<sub>x</sub></code>。</td>
+          </tr>
+          <tr>
+            <td>百分位数</td>
+            <td>
+              从小到大排序；计算 <code>n×p%</code>：若为整数，取第 i 项与第 i+1 项的平均；若不为整数，取第 <code>[np%]+1</code> 项。
+            </td>
+            <td>先排序；项数从 1 开始数。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>十一、概率</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>样本空间与事件</td>
+            <td>样本空间 <code>Ω</code>；随机事件 <code>A⊆Ω</code>；<code>P(A)</code> ∈ [0,1]，<code>P(Ω)=1</code>，<code>P(∅)=0</code>。</td>
+            <td>事件是样本空间的子集，写事件时用集合语言。</td>
+          </tr>
+          <tr>
+            <td>事件关系与运算</td>
+            <td>
+              互斥（不能同时发生）：<code>P(A∪B)=P(A)+P(B)</code>；<br>
+              对立：<code>P(Ā)=1−P(A)</code>；<br>
+              独立（互不影响）：<code>P(AB)=P(A)·P(B)</code>。
+            </td>
+            <td>互斥 ≠ 独立；互斥事件不能同时发生，独立事件可以同时发生。</td>
+          </tr>
+          <tr>
+            <td>古典概型</td>
+            <td>
+              有限、等可能：<code>P(A)=A 包含的基本事件数 / 基本事件总数</code>；<br>
+              列举方法：列表法、树状图。
+            </td>
+            <td>“有序”“无序”要统一；不重不漏。</td>
+          </tr>
+          <tr>
+            <td>“至少”型问题</td>
+            <td><code>P(至少一个)=1−P(一个都没有)</code>。</td>
+            <td>正面分类太多时优先用对立事件。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout tip">
+      <h4>临考速查 · 十个必背公式</h4>
+      <div class="formula-grid" style="margin-bottom:4px">
+        <div class="formula"><span>基本不等式</span><strong>a+b ≥ 2√(ab)　(a,b&gt;0)</strong></div>
+        <div class="formula"><span>正弦定理</span><strong>a/sinA = b/sinB = c/sinC = 2R</strong></div>
+        <div class="formula"><span>余弦定理</span><strong>a² = b²+c²−2bc·cosA</strong></div>
+        <div class="formula"><span>三角周期</span><strong>T = 2π/|ω|</strong></div>
+        <div class="formula"><span>弧长 · 扇形面积</span><strong>l = |α|r　，　S = ½|α|r²</strong></div>
+        <div class="formula"><span>向量数量积</span><strong>a·b = x₁x₂+y₁y₂ = |a||b|cosθ</strong></div>
+        <div class="formula"><span>共轭复数</span><strong>z·z̄ = |z|² = a²+b²</strong></div>
+        <div class="formula"><span>球</span><strong>V = 4/3πR³　，　S = 4πR²</strong></div>
+        <div class="formula"><span>方差</span><strong>s² = (1/n)Σ(x<sub>i</sub>−x̄)²</strong></div>
+        <div class="formula"><span>二分法零点</span><strong>f(a)·f(b) &lt; 0 ⇒ 零点在 (a,b)</strong></div>
+      </div>
+    </div>
+
+    <div class="callout warn">
+      <h4>高频易错点</h4>
+      <ol class="mistakes">
+        <li>集合题忘记空集，或求出参数后不检验互异性。</li>
+        <li>用基本不等式不求“等号能否取到”，一正二定三相等缺一不可。</li>
+        <li>解二次不等式二次项系数为负未变号；分式不等式忘分母不为 0。</li>
+        <li>单调区间用“∪”连接（应写“和”或逗号）。</li>
+        <li>判断奇偶性不先看定义域是否关于原点对称。</li>
+        <li>对数真数未要求大于 0；指数、对数函数含参时忘记分类讨论底数。</li>
+        <li><code>y=Asin(ωx+φ)</code> 平移伸缩时没有先化 x 的系数为 1，平移量写成 φ 而不是 φ/ω。</li>
+        <li>由数量积为负判夹角为钝角，漏掉反向共线；由数量积为正判锐角，漏掉同向共线。</li>
+        <li>解三角形中“两边及一边对角”可能有两解，漏判或多解。</li>
+        <li>复数虚部写成 bi；纯虚数忘记要求实部 a=0。</li>
+        <li>立体几何证明线面平行漏“平面外”，面面平行漏“相交直线”。</li>
+        <li>直方图把纵轴当成频率；数据变换时方差忘记乘 <code>a²</code>。</li>
+        <li>互斥事件与独立事件混淆；“至少一个”不用对立事件，正面硬算又算漏。</li>
+      </ol>
+    </div>
+
+    <div class="callout">
+      <h4>考场策略（90 分钟）</h4>
+      <p>选择 + 填空控制在 40 分钟内，小题小做——特值、排除、画图、代入验证；不会的题先跳过，标记后再回看。解答题 45 分钟，三角、统计、立体几何、解三角形是主要得分点，<strong>公式先写、步骤写全</strong>，即使算不出最后结果，关键步骤也有分。最后 5 分钟检查：定义域、单位、符号、端点、答案是否完整。合格考不考偏难怪题，基础题拿满就能稳过。</p>
+    </div>
+
+  </section>
+
+  <!-- ================= 英语 ================= -->
+  <section class="subject" id="english" style="--accent:#694a8b;--accent-ink:#46305f;--accent-soft:#f4effa">
+    <div class="subject-head">
+      <div class="subj-no">03</div>
+      <div class="subj-title">
+        <small>ENGLISH　·　必修第一 / 二 / 三册</small>
+        <h2>英语</h2>
+      </div>
+    </div>
+
+    <div class="exam-card">
+      <div><b>考试范围</b>必修第一、二、三册</div>
+      <div><b>考试时长</b>90 分钟（12 月 27 日 10:30–12:00）</div>
+      <div><b>卷面分值</b>100 分</div>
+      <div><b>常见题型</b>语法填空、完形、阅读、书面表达等（以本省卷面为准）</div>
+      <div><b>词汇要求</b>必修单元词汇 + 课标常用词</div>
+    </div>
+
+    <div class="chips">
+      <span class="chip">核心时态</span>
+      <span class="chip">被动语态</span>
+      <span class="chip">非谓语动词</span>
+      <span class="chip">虚拟语气</span>
+      <span class="chip">定语从句</span>
+      <span class="chip">名词性从句</span>
+      <span class="chip">状语从句</span>
+      <span class="chip">倒装与强调</span>
+      <span class="chip">应用文写作</span>
+    </div>
+
+    <div class="dummies">
+      <span class="tag">说人话 · 时间不够就看这里</span>
+      <h4>英语：最少时间怎么拿分</h4>
+      <ul>
+        <li><b>背模板：</b>本节最后有应用文“三段式万能框架”，背下来，考场上只换关键词，不动结构。</li>
+        <li><b>语法抓三样：</b>时态（尤其现在完成时 vs 一般过去时）、被动语态、非谓语（to do / doing / done），其余先放。</li>
+        <li><b>阅读先看题：</b>先读题干，再回原文划“同义词”；别逐句翻译，太慢。</li>
+      </ul>
+      <div class="mn"><b>口诀</b>作文学三段　阅读划关键词　时态别写错</div>
+    </div>
+
+    <div class="note" style="margin-top:12px">
+      <b>复习主线。</b>英语合格考的分数分布很“老实”：<strong>词汇量 + 核心语法 + 阅读速度 + 应用文模板</strong>。语法不需要面面俱到，把下面八张表过三遍，再做本省真题，足够覆盖绝大部分考点。词汇以必修三册单元词表为准，优先背动词、形容词和固定搭配。<br>
+      <b>范围说明。</b>虚拟语气、倒装与强调在部分教材版本中安排在选择性必修或作为提高内容，合格考是否考查以本省考试说明为准；基础薄弱的同学优先保证<strong>时态、被动语态、非谓语动词、三大从句</strong>，这四块是必考主干。
+    </div>
+
+    <h3>一、核心时态（必考）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>时态</th><th>构成（以 do 为例）</th><th>典型时间状语 / 用法</th></tr></thead>
+        <tbody>
+          <tr><td>一般现在时</td><td>do / does；am / is / are</td><td>often, usually, always, every day；客观事实、现在状态、时刻表将来（The train leaves at 8.）</td></tr>
+          <tr><td>一般过去时</td><td>did；was / were</td><td>yesterday, last week, two days ago, in 2020；过去发生的动作或状态</td></tr>
+          <tr><td>一般将来时</td><td>will do；be going to do；be about to do</td><td>tomorrow, next year, in the future；计划、预测、即将发生</td></tr>
+          <tr><td>现在进行时</td><td>am / is / are doing</td><td>now, at present, look, listen；现阶段正在进行；表按计划将发生</td></tr>
+          <tr><td>过去进行时</td><td>was / were doing</td><td>at that time, at this time yesterday, when / while 引导的过去时间点</td></tr>
+          <tr><td>将来进行时</td><td>will be doing</td><td>at this time tomorrow；将来某时刻正在进行</td></tr>
+          <tr><td>现在完成时</td><td>have / has done</td><td>already, yet, ever, never, since, for, so far, recently, in the past years；过去对现在的影响，或持续到现在</td></tr>
+          <tr><td>过去完成时</td><td>had done</td><td>by / before + 过去时间；动作发生在“过去的过去”</td></tr>
+          <tr><td>过去将来时</td><td>would do；was / were going to do</td><td>宾语从句中，从过去看将来</td></tr>
+          <tr><td>现在完成进行时</td><td>have / has been doing</td><td>动作从过去持续到现在，并可能继续</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <h4>时态三组高频易混</h4>
+      <p><b>① 一般过去时 vs 现在完成时</b>：有具体过去时间（yesterday, in 2020, ago）用一般过去时；强调对现在的影响或“至今”用现在完成时。<br>
+      <b>② since 句型</b>：since 从句用一般过去时，主句用现在完成时：<em>He has lived here since he came to the city.</em><br>
+      <b>③ by the time</b>：by the time + 过去时，主句用过去完成时；by the time + 现在时，主句用将来完成时。</p>
+    </div>
+
+    <h3>二、被动语态</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>时态 / 形式</th><th>被动结构</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr><td>一般现在时</td><td>am / is / are + done</td><td>English <em>is spoken</em> in many countries.</td></tr>
+          <tr><td>一般过去时</td><td>was / were + done</td><td>The bridge <em>was built</em> in 2010.</td></tr>
+          <tr><td>一般将来时</td><td>will be + done</td><td>The work <em>will be finished</em> tomorrow.</td></tr>
+          <tr><td>现在进行时</td><td>am / is / are being + done</td><td>The road <em>is being repaired</em> now.</td></tr>
+          <tr><td>过去进行时</td><td>was / were being + done</td><td>The hall <em>was being cleaned</em> at that time.</td></tr>
+          <tr><td>现在完成时</td><td>have / has been + done</td><td>The problem <em>has been solved</em>.</td></tr>
+          <tr><td>过去完成时</td><td>had been + done</td><td>He said the letter <em>had been sent</em>.</td></tr>
+          <tr><td>情态动词</td><td>can / must / should + be + done</td><td>Waste <em>must be dealt with</em> properly.</td></tr>
+          <tr><td>不定式</td><td>to be + done</td><td>She hopes <em>to be given</em> another chance.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout purple">
+      <h4>三条特殊规则</h4>
+      <ul>
+        <li><b>不用被动</b>：happen, take place, break out, belong to, consist of, cost, weigh 等不及物动词或短语无被动语态。</li>
+        <li><b>主动表被动</b>：<em>The book sells well.</em>（书卖得好）；<em>The pen writes smoothly.</em>；<em>The room needs cleaning.</em>（= needs to be cleaned）；<em>The film is worth seeing.</em></li>
+        <li><b>短语动词变被动别丢介词</b>：<em>The child was looked after by his grandma.</em>（look after 整体变被动）。</li>
+      </ul>
+    </div>
+
+    <h3>三、非谓语动词</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>形式</th><th>意义</th><th>常见用法与搭配</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>to do</td>
+            <td>将来、目的、主动</td>
+            <td>
+              作宾语：want, decide, hope, plan, manage, agree, refuse, promise, offer, learn, afford, expect；<br>
+              作目的状语：<em>To keep healthy, he runs every day.</em>；<br>
+              作定语：<em>the first to arrive</em>；<br>
+              作宾补：ask / tell / allow / advise / encourage / warn sb to do；<br>
+              固定：too...to...；enough to do；be sure to do。
+            </td>
+          </tr>
+          <tr>
+            <td>doing</td>
+            <td>进行、主动、习惯</td>
+            <td>
+              作主语、宾语：enjoy, finish, mind, suggest, avoid, consider, practise, keep, give up, can't help, be fond of, look forward to（介词）；<br>
+              作定语：<em>a sleeping baby</em>（正在睡觉的婴儿）；<br>
+              作状语：<em>Hearing the news, she cried.</em>（听到消息，她哭了）；<br>
+              系表：<em>The film is exciting.</em>；need / want / require doing（表被动）。
+            </td>
+          </tr>
+          <tr>
+            <td>done</td>
+            <td>完成、被动</td>
+            <td>
+              作定语：<em>a broken cup</em>（被打破的杯子）；<br>
+              作状语：<em>Given more time, we could do it better.</em>；<br>
+              作宾补：have / get sth done（让别人做）；see / hear / find sth done；<br>
+              系表：<em>I'm interested in it.</em>
+            </td>
+          </tr>
+          <tr>
+            <td>独立主格</td>
+            <td>自带逻辑主语</td>
+            <td><em>Weather permitting, we'll go hiking.</em>；<em>There being no bus, we had to walk.</em>；<em>Time given, we can finish it.</em></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <h4>判断三步：先看成分，再看逻辑，最后看时间</h4>
+      <p>① 句中已有谓语且无连词 ⇒ 用非谓语；② 与逻辑主语是主动关系用 doing（或 to do），被动关系用 done；③ 表目的、将来用 to do，表进行、伴随用 doing。分词作状语时，<strong>逻辑主语必须与句子主语一致</strong>，否则用独立主格。</p>
+    </div>
+
+    <h3>四、虚拟语气</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类型</th><th>if 从句</th><th>主句</th></tr></thead>
+        <tbody>
+          <tr><td>与现在事实相反</td><td>did / were</td><td>would / could / might / should + do</td></tr>
+          <tr><td>与过去事实相反</td><td>had done</td><td>would / could / might / should + have done</td></tr>
+          <tr><td>与将来事实相反</td><td>did / were to do / should do</td><td>would / could / might / should + do</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <h4>必须记住的七种虚拟句式</h4>
+      <ul>
+        <li><b>省略 if 的倒装</b>：<em>Had I known the truth, I would have told you.</em> / <em>Were I you, I would accept it.</em> / <em>Should it rain, we would stay at home.</em></li>
+        <li><b>wish 宾语从句</b>：现在 did / were；过去 had done；将来 would / could do。</li>
+        <li><b>建议、要求、命令</b>：suggest, advise, order, demand, insist, require, propose, recommend + (should) do；名词 suggestion / advice / order / demand 后的从句也用 (should) do。</li>
+        <li><b>It is necessary / important / essential that...</b> + (should) do。</li>
+        <li><b>It is (high) time that...</b> + did / should do。</li>
+        <li><b>would rather</b> + 从句：did（现在/将来）/ had done（过去）。</li>
+        <li><b>as if / as though；If only...</b>：按时间选用相应虚拟形式。</li>
+      </ul>
+    </div>
+    <p class="small"><b>特例：</b>insist 表“坚持说”、suggest 表“暗示、表明”时，从句用陈述语气，不用 (should) do。</p>
+
+    <h3>五、定语从句</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>关系词</th><th>先行词</th><th>在从句中作</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>that</td><td>人 / 物</td><td>主语、宾语</td><td>非限制性定语从句不用 that</td></tr>
+          <tr><td>which</td><td>物</td><td>主语、宾语</td><td>介词后、指代整个主句时只用 which</td></tr>
+          <tr><td>who</td><td>人</td><td>主语</td><td>口语中也可作宾语</td></tr>
+          <tr><td>whom</td><td>人</td><td>宾语</td><td>介词后只能用 whom</td></tr>
+          <tr><td>whose</td><td>人 / 物</td><td>定语</td><td>whose + 名词 = of whom / of which + the + 名词</td></tr>
+          <tr><td>as</td><td>人 / 物 / 整句</td><td>主语、宾语</td><td>“正如”，such...as, the same...as</td></tr>
+          <tr><td>when</td><td>时间</td><td>时间状语</td><td>time / day / year 等</td></tr>
+          <tr><td>where</td><td>地点</td><td>地点状语</td><td>place / city / house 等；抽象地点也可用（situation, point, case）</td></tr>
+          <tr><td>why</td><td>原因</td><td>原因状语</td><td>先行词只有 reason</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout purple">
+      <h4>三条铁律</h4>
+      <p><b>只用 that：</b>先行词是不定代词（all, everything, nothing, anything, little, much）；被最高级、序数词修饰；被 the only / the very / the same 修饰；人和物并存。<br>
+      <b>只用 which：</b>介词后面；非限制性定语从句；指代前面整个句子。<br>
+      <b>限制性 vs 非限制性：</b>非限制性有逗号，去掉后句子仍成立；that 不能引导非限制性定语从句。<br>
+      <b>定语从句 vs 同位语从句：</b>定语从句中的 that 要作成分（主语/宾语）；同位语从句中的 that 不作成分，只起连接作用，且不能省略。</p>
+    </div>
+
+    <h3>六、名词性从句</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类别</th><th>常用连接词</th><th>注意点</th></tr></thead>
+        <tbody>
+          <tr><td>主语从句</td><td>that, whether, what, who, which, when, where, why, how</td><td>that 不省；用 whether 不用 if；常用 it 作形式主语</td></tr>
+          <tr><td>宾语从句</td><td>that, whether / if, what, who, whom, which, when, where, why, how</td><td>陈述语序；that 可省；介词后不用 if；主句过去时，从句相应过去时</td></tr>
+          <tr><td>表语从句</td><td>that, whether, what, who, because, why, how...</td><td>that 不省；不用 if；The reason is that...（不用 because）</td></tr>
+          <tr><td>同位语从句</td><td>that, whether, when, where, why, how</td><td>解释说明 news, fact, idea, hope, suggestion, order 等；that 不作成分、不能省</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small"><b>要点：</b>所有名词性从句一律用<strong>陈述语序</strong>（连接词 + 主语 + 谓语）；<code>what</code> 在从句中作成分（主语、宾语、表语），<code>that</code> 不作成分、无意义。</p>
+
+    <h3>七、状语从句</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类型</th><th>常用连词</th></tr></thead>
+        <tbody>
+          <tr><td>时间</td><td>when, while, as, before, after, since, until, as soon as, by the time, hardly...when, no sooner...than</td></tr>
+          <tr><td>地点</td><td>where, wherever</td></tr>
+          <tr><td>原因</td><td>because, since, as, now that</td></tr>
+          <tr><td>结果</td><td>so...that, such...that（such + 名词，so + 形容词/副词）</td></tr>
+          <tr><td>目的</td><td>so that, in order that</td></tr>
+          <tr><td>条件</td><td>if, unless, as long as, in case, provided that</td></tr>
+          <tr><td>让步</td><td>although, though, even if / though, while, no matter + 疑问词, whatever / whoever / however</td></tr>
+          <tr><td>方式</td><td>as, as if / as though</td></tr>
+          <tr><td>比较</td><td>than, as...as</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout warn">
+      <h4>两个必考规律</h4>
+      <p><b>① 主将从现：</b>时间、条件状语从句中用一般现在时表将来：<em>If it rains tomorrow, we will stay at home.</em><br>
+      <b>② 倒装与时态：</b>no sooner...than, hardly...when 引导的句型，主句用过去完成时，从句用一般过去时，且否定词提前时主句部分倒装：<em>No sooner had he left than it began to rain.</em></p>
+    </div>
+
+    <h3>八、主谓一致</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>情况</th><th>谓语</th></tr></thead>
+        <tbody>
+          <tr><td>either...or, neither...nor, not only...but also, or, there be</td><td>就近原则：谓语与最近的主语一致</td></tr>
+          <tr><td>A with / together with / as well as / along with / besides / except / including + B</td><td>就远原则：谓语与 A 一致</td></tr>
+          <tr><td>family, team, class, audience, public</td><td>指整体用单数，指成员用复数</td></tr>
+          <tr><td>the number of + 复数名词 / a number of + 复数名词</td><td>前者单数（……的数量），后者复数（许多）</td></tr>
+          <tr><td>百分数、分数、most、half、rest of + 名词</td><td>看后面的名词：复数用复数，不可数用单数</td></tr>
+          <tr><td>each / every / either / neither of + 复数名词；a series of</td><td>单数</td></tr>
+          <tr><td>不定式、动名词、从句作主语</td><td>单数</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>九、倒装与强调</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类型</th><th>规则</th><th>例句</th></tr></thead>
+        <tbody>
+          <tr><td>完全倒装</td><td>Here / There / Now / Then、方位状语、表语提前，谓语全部提到主语前（主语为名词）</td><td><em>Here comes the bus.</em></td></tr>
+          <tr><td>部分倒装</td><td>否定词 Never, Hardly, Seldom, Little, Not until, No sooner, By no means 提前</td><td><em>Never have I seen such a film.</em></td></tr>
+          <tr><td>部分倒装</td><td>only + 状语提前，主句部分倒装</td><td><em>Only in this way can we solve the problem.</em></td></tr>
+          <tr><td>部分倒装</td><td>so + adj. / adv. ... that 提前</td><td><em>So loudly did he speak that everyone heard him.</em></td></tr>
+          <tr><td>部分倒装</td><td>neither / nor 表“也不”</td><td><em>He didn't go; nor did I.</em></td></tr>
+          <tr><td>部分倒装</td><td>as / though 引导让步，表语/状语/动词提前</td><td><em>Young as he is, he knows a lot.</em></td></tr>
+          <tr><td>强调句</td><td>It is / was + 被强调部分 + that / who + 其余</td><td><em>It was in the park that I met him.</em></td></tr>
+          <tr><td>强调谓语</td><td>do / does / did + 动词原形</td><td><em>I did finish my homework.</em></td></tr>
+          <tr><td>强调疑问</td><td>特殊疑问词 + is / was it that...?</td><td><em>Where was it that you lost your keys?</em></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small"><b>提醒：</b>主语是代词时不倒装（<em>Here he comes.</em>）；强调人可用 who 或 that，强调其他成分一律用 that；判断强调句的办法是去掉 It is...that，句子仍然完整。</p>
+
+    <h3>十、其他高频小考点</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th></tr></thead>
+        <tbody>
+          <tr><td>反意疑问句</td><td><em>I am late, aren't I?</em>；<em>Let's go, shall we?</em>；<em>Let us go, will you?</em>；陈述部分有 never, hardly, few, little, nothing 等否定词时，反意部分用肯定。</td></tr>
+          <tr><td>感叹句</td><td><em>What + (a/an) + adj. + n. + 主语 + 谓语！</em>；<em>How + adj./adv. + 主语 + 谓语！</em>（How interesting the story is!）</td></tr>
+          <tr><td>冠词</td><td>a / an 看<strong>音素</strong>：an hour, an honest boy, a university, a useful tool；特指用 the，泛指用 a/an，固定搭配要记牢。</td></tr>
+          <tr><td>构词法</td><td>前缀：un-, in-, im-, dis-, re-, pre-, mis-, non-, over-；后缀：-er/-or/-ist（人）、-ment、-tion、-ness、-ity、-ful、-less、-able、-ive、-ly、-en、-ify。</td></tr>
+          <tr><td>比较级</td><td>倍数表达：<em>A is three times as big as B.</em> = <em>A is three times the size of B.</em>；<em>the more..., the more...</em>；比较级表最高级（<em>He is taller than any other boy in his class.</em>）。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>十一、必修三册 · 单元主题与高频短语</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>册次</th><th>单元主题</th><th>高频短语与搭配</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>必修一</td>
+            <td>Teenage Life；Travelling Around；Sports and Fitness；Natural Disasters；Languages Around the World</td>
+            <td>look forward to；be addicted to；be curious about；take part in；sign up for；get used to；in advance；make sense；in store；set out；in charge of；be responsible for；make a difference；hand in；take notes；suffer from；in shock；in ruins；turn to；in spite of；be based on；date back to；make the most of；refer to；be aware of；be faced with；along with；up and down；take control of；in general</td>
+          </tr>
+          <tr>
+            <td>必修二</td>
+            <td>Cultural Heritage；Wildlife Protection；The Internet；History and Traditions；Music</td>
+            <td>cultural heritage；in terms of；give way to；take away；in danger of；adapt to；die out；be concerned about；in harmony with；on average；be made up of；be known as；take advantage of；in addition；be accessible to；keep in touch with；in person；set off；in celebration of；make progress；carry out；in return；in short</td>
+          </tr>
+          <tr>
+            <td>必修三</td>
+            <td>Festivals and Celebrations；Morals and Virtues；Diverse Cultures；Space Exploration；The Value of Money</td>
+            <td>in honour of；dress up；play a trick on；as though；in memory of；take place；on the basis of；be grateful for；in tears；in despair；in a row；be known for；be home to；in the meantime；in addition to；set foot on；in the hope of；be proud of；be trapped in；in charge of；make progress</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">背短语的方法：<strong>按“动词 + 介词”归类</strong>（look forward to / be used to / devote to 中的 to 都是介词，后接 doing）；把短语放回课文原句读两遍，比孤立抄写有效得多。</p>
+
+    <h3>十二、题型与解题要点</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>题型</th><th>考查内容</th><th>解题要点</th></tr></thead>
+        <tbody>
+          <tr><td>听力</td><td>对话、独白，获取事实信息与主旨</td><td>预读题干，圈关键词；关注数字、时间、地点、人物关系、态度；同义转述是常考；没听清立刻放弃，保住下一题。</td></tr>
+          <tr><td>单项选择</td><td>时态语态、非谓语、从句、虚拟、倒装、词义辨析</td><td>先看语境和句子结构，再用排除法；注意固定搭配与介词。</td></tr>
+          <tr><td>语法填空</td><td>有提示词与无提示词两类空</td><td>有提示词：词性转换、时态语态、非谓语、比较级；无提示词：冠词、介词、连词、代词。先判断空格在句中作什么成分。</td></tr>
+          <tr><td>完形填空</td><td>语境理解 + 词汇辨析</td><td>通读首句定主旨；利用上下文逻辑、复现词、感情色彩、固定搭配；先易后难，最后通读检查。</td></tr>
+          <tr><td>阅读理解</td><td>细节、主旨、推断、词义猜测</td><td>细节题回原文定位；主旨看首尾段与各段中心句；推断题必须“原文有据”；词义题看上下文和构词。</td></tr>
+          <tr><td>七选五 / 五选四</td><td>语篇衔接</td><td>看代词（it, they, this）、连词（however, therefore）、复现词、段落主题句、句式一致。</td></tr>
+          <tr><td>单词拼写 / 完成句子</td><td>词汇拼写与语法形式</td><td>先定词性，再定时态、语态、单复数，最后查拼写。</td></tr>
+          <tr><td>短文改错</td><td>10 处错误</td><td>高频：动词时态、主谓一致、名词单复数、冠词、介词、代词、连词、形容词副词、非谓语、从句引导词；一般增、删、改各 1 处左右。</td></tr>
+          <tr><td>书面表达</td><td>应用文为主（建议信、申请信、通知、演讲稿、倡议书）</td><td>审题（文体、人称、时态）→ 列要点 → 三段式 → 连接词 → 检查时态、单复数、拼写。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="small">河南卷说明：河南合格考外语 90 分钟、100 分，近年以阅读、完形、语法填空、书面表达等笔试题型命题；听力是否计入以本省当年卷面为准。若不含听力，把原本练听力的时间全部投给阅读和写作。</p>
+
+    <div class="callout tip">
+      <h4>应用文写作：三段式万能框架</h4>
+      <p><b>开头（1–2 句）</b>：说明目的——<em>I'm writing to give you some advice on...</em> / <em>I'm writing to apply for the position of...</em><br>
+      <b>主体（3–5 句）</b>：分点展开——<em>First of all, ... What's more, ... Last but not least, ...</em>；建议句：<em>You'd better... / It would be a good idea to... / Why not...?</em><br>
+      <b>结尾（1–2 句）</b>：表达期望——<em>I hope you will find these suggestions helpful. / Looking forward to your early reply.</em></p>
+      <p><b>提分句式（背 5 句就够）</b>：<br>
+      ① <em>It is important for us to...</em>　② <em>Only in this way can we...</em>　③ <em>Not only... but also...</em><br>
+      ④ <em>As far as I'm concerned, ...</em>　⑤ <em>There is no doubt that...</em></p>
+      <p class="small">注意：题目要求写书信就补称呼和落款；不出现真实姓名（用 Li Hua）；时态以一般现在时为主，叙述过去用一般过去时；字数按题目要求，一般 80–100 词。</p>
+    </div>
+
+    <div class="callout warn">
+      <h4>高频易错点</h4>
+      <ol class="mistakes">
+        <li>时态错位：since 从句用一般过去时，主句用现在完成时；by the time 后主从句时态不呼应。</li>
+        <li>主谓一致：<em>the number of</em> 用单数，<em>a number of</em> 用复数；with / together with 就远不看远。</li>
+        <li>介词后忘用 doing（<em>look forward to hearing from you</em>）；情态动词后误加 to。</li>
+        <li>非限制性定语从句用 that；介词后用 that；先行词为不定代词却用 which。</li>
+        <li>名词性从句用疑问语序；whether / if 混用；该用 that 时省略。</li>
+        <li>suggest / advise / demand 后从句忘用 (should) do；if 虚拟与现在、过去时态错位。</li>
+        <li>only + 状语提前后没有部分倒装；否定词提前没有倒装；<em>Here he comes.</em> 硬要倒装。</li>
+        <li>冠词看字母不看音素：<em>an hour, an honest boy, a university, a useful tool</em>。</li>
+        <li>拼写易错：environment, government, necessary, definitely, separate, believe, receive, foreign, exercise, because, tomorrow。</li>
+        <li>写作：时态混乱、要点遗漏、中式英语、字数不足、卷面潦草。</li>
+      </ol>
+    </div>
+
+    <div class="callout">
+      <h4>考场时间分配（河南 90 分钟）</h4>
+      <p>语法填空 / 单项 15 分钟 → 完形填空 15 分钟 → 阅读理解 35 分钟 → 书面表达 20 分钟 → 检查涂卡 5 分钟；若卷面含听力，听力占 20 分钟，阅读理解压缩到 25 分钟。阅读先看题干再读文，能定位就不通读；作文必须留足 15 分钟，先列要点再下笔，最后 2 分钟专门查时态、单复数和拼写。</p>
+    </div>
+
+  </section>
+
+  <!-- ================= 物理 ================= -->
+  <section class="subject" id="physics" style="--accent:#1f6f68;--accent-ink:#12504a;--accent-soft:#e8f4f2">
+    <div class="subject-head">
+      <div class="subj-no">04</div>
+      <div class="subj-title">
+        <small>PHYSICS　·　必修 1 / 2 / 3</small>
+        <h2>物理</h2>
+      </div>
+    </div>
+
+    <div class="exam-card">
+      <div><b>考试范围</b>必修 1、2、3</div>
+      <div><b>考试时长</b>80 分钟（12 月 26 日 8:20–9:40）</div>
+      <div><b>卷面分值</b>100 分</div>
+      <div><b>常见题型</b>选择、填空与实验、计算</div>
+      <div><b>难度定位</b>重概念与公式的直接应用</div>
+    </div>
+
+    <div class="chips">
+      <span class="chip">直线运动</span>
+      <span class="chip">相互作用</span>
+      <span class="chip">牛顿运动定律</span>
+      <span class="chip">曲线运动</span>
+      <span class="chip">万有引力</span>
+      <span class="chip">机械能</span>
+      <span class="chip">静电场</span>
+      <span class="chip">恒定电路</span>
+      <span class="chip">磁场</span>
+      <span class="chip">电磁感应</span>
+      <span class="chip">实验</span>
+    </div>
+
+    <div class="dummies">
+      <span class="tag">说人话 · 时间不够就看这里</span>
+      <h4>物理：最少时间怎么拿分</h4>
+      <ul>
+        <li><b>公式在哪：</b>本节最后的“临考速查 · 十六个必背公式”，先背 <code>v=v₀+at</code>、<code>x=v₀t+½at²</code>、<code>F=ma</code>、<code>W合=½mv²−½mv₀²</code>、<code>P=UI</code>。</li>
+        <li><b>计算题套路：</b>画受力图（重力 → 弹力 → 摩擦力 → 其他力）→ 选公式 → 代数据带单位 → 写一句结论。</li>
+        <li><b>选择题：</b>先用“单位不对、方向不对、说得太绝对”排除；多选题宁少勿多。</li>
+      </ul>
+      <div class="mn"><b>口诀</b>先画力　再列式　带单位</div>
+    </div>
+
+    <div class="note" style="margin-top:12px">
+      <b>得分逻辑。</b>物理合格考的计算题难度低，几乎都是“一个模型 + 一两个公式”。真正拉开差距的是：<strong>受力分析是否画对、公式是否写对、单位与方向是否交代</strong>。计算题即使算不出结果，把公式、代入、单位写清楚，也能拿到步骤分。<br>
+      <b>范围提醒。</b>磁场与电磁感应只考必修三第十三章（磁感线、磁感应强度、磁通量、感应电流的产生条件、电磁波、能量量子化）；<strong>安培力、洛伦兹力、法拉第电磁感应定律属于选择性必修二</strong>，本手册已单独标为“拓展”，学有余力再看，不必作为合格考重点。
+    </div>
+
+    <h3>一、运动的描述与匀变速直线运动</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>基本概念</td>
+            <td>
+              质点：忽略形状和大小、只有质量的点（大小形状对问题影响可忽略时）。<br>
+              位移 <code>x</code>：矢量，初位置指向末位置；路程 <code>s</code>：标量，轨迹长度；<code>|x| ≤ s</code>。<br>
+              速度 <code>v=Δx/Δt</code>（平均速度，矢量）；瞬时速度；速率是速度的大小。<br>
+              加速度 <code>a=Δv/Δt</code>（矢量，方向与 Δv 相同，与 v 方向无关）。
+            </td>
+            <td>平均速度 ≠ 平均速率；加速度大不代表速度大；减速时 a 与 v 反向。</td>
+          </tr>
+          <tr>
+            <td>匀变速直线运动</td>
+            <td>
+              <code>v=v₀+at</code>；<code>x=v₀t+½at²</code>；<code>v²−v₀²=2ax</code>；<code>x=(v₀+v)t/2</code>。<br>
+              推论：中间时刻速度 <code>v(t/2)=(v₀+v)/2=x/t</code>；<br>
+              中间位置速度 <code>v(x/2)=√((v₀²+v²)/2)</code>；<br>
+              连续相等时间间隔位移差 <code>Δx=aT²</code>；<code>x<sub>m</sub>−x<sub>n</sub>=(m−n)aT²</code>。
+            </td>
+            <td>四个公式中各有“缺一个量”，按题目缺哪个量选公式；符号要带正负。</td>
+          </tr>
+          <tr>
+            <td>自由落体与竖直上抛</td>
+            <td>
+              自由落体：<code>v=gt</code>，<code>h=½gt²</code>，<code>v²=2gh</code>；<code>g≈9.8 m/s²</code>（计算常取 10）。<br>
+              竖直上抛：上升时间 <code>t=v₀/g</code>，最大高度 <code>h=v₀²/(2g)</code>，上升与下落对称。
+            </td>
+            <td>自由落体只受重力、初速度为 0；竖直上抛要分段或整体用匀变速公式（注意正方向）。</td>
+          </tr>
+          <tr>
+            <td>运动图像</td>
+            <td>
+              <code>x-t</code> 图：斜率 = 速度；<code>v-t</code> 图：斜率 = 加速度，图线与 t 轴围成的面积 = 位移（t 轴下方为负）。
+            </td>
+            <td>图像不是运动轨迹；看斜率的正负与大小，再看截距和交点。</td>
+          </tr>
+          <tr>
+            <td>打点计时器</td>
+            <td>
+              电磁打点计时器 / 电火花计时器接交流电源，频率 50 Hz，每隔 0.02 s 打一个点；每 5 个间隔取一个计数点，则 T=0.1 s。<br>
+              某点瞬时速度 = 该点前后一段的平均速度 <code>v=(x₁+x₂)/(2T)</code>；逐差法 <code>a=(x₄+x₃−x₂−x₁)/(4T²)</code>。
+            </td>
+            <td>先接通电源再释放小车；注意单位是 cm 还是 m。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、相互作用与牛顿运动定律</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>三种性质力</td>
+            <td>
+              重力 <code>G=mg</code>，竖直向下，作用点在重心（重心可在物体外）。<br>
+              弹力：接触且发生形变；方向垂直接触面指向受力物体；绳的拉力沿绳；<b>胡克定律</b> <code>F=kx</code>（x 为形变量，不是总长）。<br>
+              摩擦力：滑动摩擦 <code>f=μN</code>（N 为正压力，不一定等于 mg）；静摩擦 <code>0&lt;f≤f<sub>max</sub></code>，大小由平衡条件或牛顿第二定律求；方向与相对运动（趋势）方向相反。
+            </td>
+            <td>“相对运动方向”不是“运动方向”；静摩擦力不能用 μN 算。</td>
+          </tr>
+          <tr>
+            <td>力的合成与分解</td>
+            <td>
+              平行四边形定则；合力范围 <code>|F₁−F₂| ≤ F ≤ F₁+F₂</code>；<br>
+              正交分解：<code>F<sub>x</sub>=Fcosθ</code>，<code>F<sub>y</sub>=Fsinθ</code>。<br>
+              共点力平衡：<code>F合=0</code>，三力平衡时任意两力的合力与第三力等大反向。
+            </td>
+            <td>分解时先建坐标系（一般沿运动方向和垂直方向）；三角函数对应哪条边要看角度。</td>
+          </tr>
+          <tr>
+            <td>牛顿运动定律</td>
+            <td>
+              第一定律（惯性定律）：力是改变运动状态的原因，不是维持运动的原因；惯性只与质量有关。<br>
+              第二定律 <code>F=ma</code>：矢量性、瞬时性、独立性、同体性；1 N = 1 kg·m/s²。<br>
+              第三定律：作用力与反作用力等大、反向、共线、作用在两个不同物体上。
+            </td>
+            <td>作用力与反作用力 ≠ 平衡力（平衡力作用在同一物体）；a 与 F 同时产生、同时消失。</td>
+          </tr>
+          <tr>
+            <td>超重与失重</td>
+            <td>
+              超重：加速度向上，视重 &gt; 重力；<br>
+              失重：加速度向下，视重 &lt; 重力；<br>
+              完全失重：a=g，视重为 0（水中的气泡、太空中的物体）。
+            </td>
+            <td>超重失重看加速度方向，不看速度方向；失重并非重力消失。</td>
+          </tr>
+          <tr>
+            <td>动力学两类问题</td>
+            <td>
+              已知力求运动：受力分析 → 求 F合 → a=F合/m → 运动学公式求 v、x。<br>
+              已知运动求力：运动学求 a → F合=ma → 受力分析求某力。<br>
+              连接体：先整体求 a，再隔离求内力；传送带、板块注意摩擦力方向与临界状态。
+            </td>
+            <td>受力分析按“重力—弹力—摩擦力—其他力”顺序，画图；不要多画“合力”和“向心力”。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>三、曲线运动与圆周运动</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>曲线运动</td>
+            <td>
+              条件：合力方向与速度方向不在同一直线上；轨迹夹在合力与速度之间，向合力一侧弯曲。<br>
+              运动的合成与分解：独立性和等时性，按平行四边形定则。
+            </td>
+            <td>轨迹不能“穿过”力的方向；变力也可做曲线运动。</td>
+          </tr>
+          <tr>
+            <td>平抛运动</td>
+            <td>
+              水平：<code>x=v₀t</code>，<code>v<sub>x</sub>=v₀</code>；竖直：<code>y=½gt²</code>，<code>v<sub>y</sub>=gt</code>。<br>
+              飞行时间 <code>t=√(2h/g)</code>（只由高度决定）；<br>
+              速度 <code>v=√(v₀²+v<sub>y</sub>²)</code>，<code>tanθ=v<sub>y</sub>/v₀=gt/v₀</code>；<br>
+              位移偏角 <code>tanα=y/x=gt/(2v₀)</code>，且 <code>tanθ=2tanα</code>。
+            </td>
+            <td>时间只看高度，与初速度无关；角度别把速度偏角和位移偏角弄混。</td>
+          </tr>
+          <tr>
+            <td>圆周运动描述</td>
+            <td>
+              <code>v=ωr</code>；<code>T=2πr/v=2π/ω</code>；<code>f=1/T</code>；<br>
+              向心加速度 <code>a=v²/r=ω²r=(2π/T)²r</code>；<br>
+              向心力 <code>F=mv²/r=mω²r</code>。
+            </td>
+            <td>同轴转动 ω 相同；皮带、齿轮接触点 v 相同。</td>
+          </tr>
+          <tr>
+            <td>竖直面内圆周运动</td>
+            <td>
+              绳模型：最高点最小速度 <code>v=√(gR)</code>（重力提供向心力）；<br>
+              杆模型：最高点最小速度 <code>v=0</code>（杆可提供支持力）；<br>
+              拱桥最高点 <code>N=mg−mv²/R</code>；凹桥最低点 <code>N=mg+mv²/R</code>。
+            </td>
+            <td>向心力是“效果力”，受力分析时不能重复画出。</td>
+          </tr>
+          <tr>
+            <td>离心运动</td>
+            <td>提供的向心力小于所需向心力时做离心运动；火车转弯 <code>v=√(gRtanθ)</code>。</td>
+            <td>离心不是受“离心力”，是合力不足以提供向心力。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>四、万有引力与宇宙航行</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>开普勒定律</td>
+            <td>轨道定律（椭圆，太阳在焦点）；面积定律（相等时间扫过相等面积）；周期定律 <code>T²/a³=k</code>（k 只与中心天体有关）。</td>
+            <td>k 由中心天体决定，不同中心天体 k 不同。</td>
+          </tr>
+          <tr>
+            <td>万有引力定律</td>
+            <td>
+              <code>F=G·m₁m₂/r²</code>，<code>G=6.67×10⁻¹¹ N·m²/kg²</code>；<br>
+              适用于质点或均匀球体，r 为两球心之间的距离。
+            </td>
+            <td>两物体间的引力是一对作用力与反作用力，大小相等；r 不是表面到表面的距离。</td>
+          </tr>
+          <tr>
+            <td>重力与引力</td>
+            <td>
+              忽略自转：<code>mg=GMm/R²</code> ⇒ <strong>黄金代换</strong> <code>GM=gR²</code>；<br>
+              赤道上：引力 = 重力 + 向心力；两极：引力 = 重力。
+            </td>
+            <td>一般计算忽略自转；求天体质量有两套：<code>gR²/G</code> 与 <code>4π²r³/(GT²)</code>。</td>
+          </tr>
+          <tr>
+            <td>天体质量与密度</td>
+            <td>
+              绕行法：<code>M=4π²r³/(GT²)</code>；表面法：<code>M=gR²/G</code>；<br>
+              密度 <code>ρ=M/(4/3πR³)</code>，近地卫星 <code>ρ=3π/(GT²)</code>。
+            </td>
+            <td>r 是轨道半径，R 是天体半径；只有近地轨道才有 r≈R。</td>
+          </tr>
+          <tr>
+            <td>卫星运行规律</td>
+            <td>
+              由 <code>GMm/r²=mv²/r=mω²r=m(4π²/T²)r</code> 得<br>
+              <code>v=√(GM/r)</code>，<code>ω=√(GM/r³)</code>，<code>T=2π√(r³/GM)</code>，<code>a=GM/r²</code>。<br>
+              结论：<strong>高轨低速长周期、小加速度</strong>。
+            </td>
+            <td>卫星的 a、v、T 只由轨道半径决定，与卫星质量无关。</td>
+          </tr>
+          <tr>
+            <td>宇宙速度</td>
+            <td>
+              第一宇宙速度 <code>v₁=√(gR)=√(GM/R)=7.9 km/s</code>（最小发射速度、最大环绕速度）；<br>
+              第二宇宙速度 11.2 km/s（脱离地球）；第三宇宙速度 16.7 km/s（脱离太阳系）。
+            </td>
+            <td>第一宇宙速度是“环绕”还是“发射”，要看语境；近地卫星速度就是 7.9 km/s。</td>
+          </tr>
+          <tr>
+            <td>同步卫星</td>
+            <td>周期 24 h；轨道平面必须在赤道平面内；高度约 3.6×10⁴ km（约 5.6R）；线速度约 3.1 km/s。</td>
+            <td>“同步”指相对地面静止，不是“相对太阳静止”。</td>
+          </tr>
+          <tr>
+            <td>变轨与双星</td>
+            <td>
+              加速做离心运动升高轨道，减速做近心运动降低轨道；<br>
+              双星：角速度、周期相同，轨道半径与质量成反比，<code>r₁+r₂=L</code>。
+            </td>
+            <td>同一轨道上加速后，新轨道稳定时的速度反而更小（高轨低速），但机械能增加。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>五、机械能及其守恒定律</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>功</td>
+            <td>
+              <code>W=Flcosα</code>；α&lt;90° 做正功，α=90° 不做功，α&gt;90° 做负功；<br>
+              总功 = 各力做功的代数和 = 合外力做的功。
+            </td>
+            <td>功是标量；位移应取力的作用点对地的位移。</td>
+          </tr>
+          <tr>
+            <td>功率</td>
+            <td>
+              平均功率 <code>P=W/t</code>；瞬时功率 <code>P=Fvcosα</code>；<br>
+              额定功率（正常工作的最大功率）与实际功率；机车启动分恒定功率与恒定牵引力两类。
+            </td>
+            <td>公式中的 v 是瞬时速度；匀加速启动结束时功率达到额定。</td>
+          </tr>
+          <tr>
+            <td>动能定理</td>
+            <td><code>W合=Ek₂−Ek₁=½mv₂²−½mv₁²</code>，对直线、曲线、变力都适用。</td>
+            <td>只算合外力做功；速度必须用对地速度。</td>
+          </tr>
+          <tr>
+            <td>势能</td>
+            <td>
+              重力势能 <code>Ep=mgh</code>（相对参考面，可正可负）；<code>W<sub>G</sub>=Ep1−Ep2</code>，重力做功与路径无关；<br>
+              弹性势能与形变量、劲度系数有关。
+            </td>
+            <td>重力势能属于物体与地球组成的系统；参考面选取影响势能数值，不影响其变化量。</td>
+          </tr>
+          <tr>
+            <td>机械能守恒</td>
+            <td>
+              条件：<strong>只有重力或系统内弹力做功</strong>（其他力做功代数和为 0）；<br>
+              表达式：<code>Ek1+Ep1=Ek2+Ep2</code> 或 <code>ΔEk=−ΔEp</code>。
+            </td>
+            <td>合外力为零不一定守恒；有摩擦、有拉力做功一般都不守恒。</td>
+          </tr>
+          <tr>
+            <td>功能关系</td>
+            <td>
+              除重力、弹力外的其他力做功 = 机械能的增加量；<br>
+              摩擦生热 <code>Q=f·s相对</code>；能量守恒：能量只会转化或转移，总量不变。
+            </td>
+            <td>摩擦生热用“相对路程”，不是某一物体对地的位移。</td>
+          </tr>
+          <tr>
+            <td>验证机械能守恒</td>
+            <td>
+              原理 <code>mgh=½mv²</code>；v 用纸带上某点的中间时刻速度；<br>
+              重物选质量大、体积小的；不需要测质量。
+            </td>
+            <td>不能用 <code>v=gt</code> 算速度（那等于默认了机械能守恒）；先接通电源再释放纸带。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>六、静电场及其应用</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>电荷与库仑定律</td>
+            <td>
+              两种电荷；电荷守恒（转移，总量不变）；元电荷 <code>e=1.6×10⁻¹⁹ C</code>；<br>
+              库仑定律 <code>F=k·q₁q₂/r²</code>，<code>k=9.0×10⁹ N·m²/C²</code>，适用于真空中的点电荷，同斥异吸。
+            </td>
+            <td>元电荷是最小电荷量，不是“电子”；带电体看成点电荷的条件是距离远大于自身大小。</td>
+          </tr>
+          <tr>
+            <td>电场强度</td>
+            <td>
+              定义式 <code>E=F/q</code>（与试探电荷无关）；点电荷场强 <code>E=kQ/r²</code>；<br>
+              矢量，方向与正电荷受力方向相同；多个电场叠加用平行四边形定则。
+            </td>
+            <td><code>E=F/q</code> 是比值定义，E 由电场本身决定；负电荷受力方向与 E 相反。</td>
+          </tr>
+          <tr>
+            <td>电场线</td>
+            <td>
+              从正电荷（或无穷远）出发，到负电荷（或无穷远）终止；<br>
+              密处场强大，切线方向即场强方向；不相交；不是电荷的运动轨迹。
+            </td>
+            <td>电场线是假想模型；轨迹由初速度与受力共同决定，不能等同于电场线。</td>
+          </tr>
+          <tr>
+            <td>电势能与电势</td>
+            <td>
+              电势能 <code>Ep</code>；电势 <code>φ=Ep/q</code>（标量，相对零势点）；<br>
+              沿电场线方向电势降低；负电荷在电势高处电势能反而小。
+            </td>
+            <td>Ep、φ 都有正负；求电势能变化用 <code>W=−ΔEp</code>，别丢负号。</td>
+          </tr>
+          <tr>
+            <td>电势差与匀强电场</td>
+            <td>
+              <code>U<sub>AB</sub>=φ<sub>A</sub>−φ<sub>B</sub>=W<sub>AB</sub>/q</code>；<code>W<sub>AB</sub>=qU<sub>AB</sub></code>；<br>
+              匀强电场：<code>U=Ed</code>（d 为沿场强方向的距离），<code>E=U/d</code>。
+            </td>
+            <td>d 是沿场强方向的投影，不是两点间的直线距离；W、U、q 带符号运算。</td>
+          </tr>
+          <tr>
+            <td>等势面</td>
+            <td>与电场线垂直；同一等势面上移动电荷电场力不做功；等差等势面越密处场强越大。</td>
+            <td>等势面一定与电场线垂直，但电场线不一定是直线。</td>
+          </tr>
+          <tr>
+            <td>带电粒子的加速与偏转</td>
+            <td>
+              加速：<code>qU=½mv²−½mv₀²</code>；<br>
+              偏转（类平抛）：<code>L=v₀t</code>，<code>a=qU/(md)</code>，<code>y=qUL²/(2mdv₀²)</code>，<code>tanθ=qUL/(mdv₀²)</code>。
+            </td>
+            <td>偏转量与 q、m 都有关；先分解为水平匀速、竖直匀加速两路。</td>
+          </tr>
+          <tr>
+            <td>电容器</td>
+            <td>
+              定义式 <code>C=Q/U</code>；平行板电容器 <code>C=ε<sub>r</sub> S/(4πkd)</code>；<br>
+              动态分析：始终接电源则 U 不变；充电后断开则 Q 不变。
+            </td>
+            <td>C 由电容器本身结构决定，与 Q、U 无关；插入电介质 C 变大。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>七、电路及其应用</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>电流与电阻</td>
+            <td>
+              <code>I=q/t</code>；微观表达式 <code>I=nqSv</code>；<br>
+              <code>R=U/I</code>（定义式）；电阻定律 <code>R=ρl/S</code>（ρ 由材料和温度决定）。
+            </td>
+            <td>R 与 U、I 无关；电阻率是材料属性，不是电阻。</td>
+          </tr>
+          <tr>
+            <td>串联与并联</td>
+            <td>
+              串联：I 相同，<code>U=U₁+U₂</code>，<code>R=R₁+R₂</code>，电压与电阻成正比；<br>
+              并联：U 相同，<code>I=I₁+I₂</code>，<code>1/R=1/R₁+1/R₂</code>，电流与电阻成反比。
+            </td>
+            <td>并联总电阻小于任一支路电阻；公式别把串并联弄反。</td>
+          </tr>
+          <tr>
+            <td>电功、电功率、焦耳定律</td>
+            <td>
+              <code>W=UIt</code>；<code>P=UI</code>；<code>Q=I²Rt</code>；<br>
+              纯电阻电路 <code>W=Q</code>；非纯电阻（电动机）<code>W=Q+E机</code>。
+            </td>
+            <td>电动机正常工作时不能直接用 <code>I=U/R</code>；<code>P=UI</code> 是总功率。</td>
+          </tr>
+          <tr>
+            <td>闭合电路欧姆定律</td>
+            <td>
+              <code>I=E/(R+r)</code>；<code>E=U外+U内=IR+Ir</code>；路端电压 <code>U=E−Ir</code>；<br>
+              U-I 图像：纵截距为 E，斜率绝对值为 r。
+            </td>
+            <td>电动势由电源决定，不是路端电压；图像纵轴若不从 0 开始，截距读数要小心。</td>
+          </tr>
+          <tr>
+            <td>电源功率与效率</td>
+            <td>
+              总功率 <code>P总=EI</code>；输出功率 <code>P出=UI</code>；内耗 <code>P内=I²r</code>；<br>
+              <code>R=r</code> 时输出功率最大 <code>P=E²/(4r)</code>；效率 <code>η=U/E=R/(R+r)</code>。
+            </td>
+            <td>输出功率最大时效率只有 50%；效率最大对应 R 越大越好。</td>
+          </tr>
+          <tr>
+            <td>电路动态分析</td>
+            <td>局部电阻增大 → 总电阻增大 → 总电流减小 → 内电压减小 → 路端电压增大（可记“串反并同”）。</td>
+            <td>按“局部→整体→再回局部”的顺序推，不要跳步。</td>
+          </tr>
+          <tr>
+            <td>电表改装</td>
+            <td>
+              表头（内阻 Rg、满偏电流 Ig）；<br>
+              改装电压表：串联大电阻 <code>R=U/Ig−Rg</code>；<br>
+              改装电流表：并联小电阻 <code>R=IgRg/(I−Ig)</code>。
+            </td>
+            <td>串联分压、并联分流；改装后内阻会改变。</td>
+          </tr>
+          <tr>
+            <td>伏安法测电阻</td>
+            <td>
+              内接法适合大电阻，外接法适合小电阻；<br>
+              滑动变阻器：限流式（阻值相近）、分压式（需要从 0 开始调节）。
+            </td>
+            <td>“大内偏大，小外偏小”；分压式接法变阻器要选小阻值的。</td>
+          </tr>
+          <tr>
+            <td>多用电表</td>
+            <td>欧姆挡先调零，换挡后重新调零；测电阻必须断开电源；电流“红进黑出”。</td>
+            <td>指针偏角太小说明电阻大，应换大倍率；偏角太大换小倍率。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>八、磁场、电磁感应初步与电磁波（必修三 第十三章）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>易错提醒</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>磁场与磁感线</td>
+            <td>
+              磁体、电流周围都存在磁场；磁体之间、磁体与电流之间、电流与电流之间通过磁场发生相互作用。<br>
+              磁感线：为形象描述磁场而假想的曲线；磁体外部由 N 极指向 S 极，内部由 S 极指向 N 极，是闭合曲线；<br>
+              磁感线的疏密表示磁场强弱，某点的切线方向表示该点的磁场方向。
+            </td>
+            <td>磁感线是假想模型，不是真实存在的曲线；任何两条磁感线不相交。</td>
+          </tr>
+          <tr>
+            <td>磁感应强度</td>
+            <td>
+              <code>B=F/(IL)</code>（电流方向与磁场方向垂直），单位特斯拉（T），矢量；<br>
+              方向：小磁针 N 极在该点的受力方向，也就是磁感线在该点的切线方向。
+            </td>
+            <td>B 由磁场本身决定，与试探电流无关；公式要求 L⊥B。</td>
+          </tr>
+          <tr>
+            <td>磁通量</td>
+            <td><code>Φ=BS</code>（S 为垂直于 B 的有效面积）；B 与面平行时 Φ=0；单位韦伯（Wb）。</td>
+            <td>有夹角时取投影面积；磁通量是标量，但有正负（表示穿过方向）。</td>
+          </tr>
+          <tr>
+            <td>电磁感应现象</td>
+            <td>
+              1831 年法拉第发现电磁感应现象；<br>
+              产生感应电流的条件：<strong>闭合回路</strong> + 穿过回路的<strong>磁通量发生变化</strong>；<br>
+              应用：发电机、动圈式话筒、无线充电、电磁炉等。
+            </td>
+            <td>磁通量变化才产生感应电流；磁通量很大但不变，没有感应电流；有感应电动势不一定有电流。</td>
+          </tr>
+          <tr>
+            <td>电磁波</td>
+            <td>
+              麦克斯韦预言电磁波的存在，赫兹用实验证实；<br>
+              变化的电场产生磁场，变化的磁场产生电场；电磁波是横波，传播不需要介质；<code>c=λf</code>；<br>
+              电磁波谱：无线电波、红外线、可见光、紫外线、X 射线、γ 射线（频率升高、波长变短、能量变大）。
+            </td>
+            <td>电磁波在真空中的速度等于光速；红外线热效应显著，紫外线可杀菌、使荧光物质发光。</td>
+          </tr>
+          <tr>
+            <td>能量量子化</td>
+            <td>黑体辐射规律；普朗克提出能量子 <code>ε=hν</code>，微观世界的能量是一份一份的。</td>
+            <td>量子化不违背能量守恒；宏观世界常把能量近似看作连续的。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout warn">
+      <h4>拓展 · 选择性必修二（合格考一般不考，学有余力再看）</h4>
+      <p>以下内容不属于必修范围，多数省份合格考不作要求，但可作为理解磁场力与电磁感应的延伸：</p>
+      <ul>
+        <li><b>安培力</b>：<code>F=BIL</code>（L⊥B），方向用左手定则（磁感线穿入掌心，四指指电流方向，拇指指受力方向）。</li>
+        <li><b>洛伦兹力</b>：<code>F=qvB</code>（v⊥B），方向用左手定则（负电荷反向），洛伦兹力永不做功。</li>
+        <li><b>带电粒子在匀强磁场中</b>：做匀速圆周运动，<code>qvB=mv²/r</code> ⇒ <code>r=mv/(qB)</code>，<code>T=2πm/(qB)</code>。</li>
+        <li><b>楞次定律</b>：感应电流的磁场总要阻碍原磁通量的变化（“增反减同”）；导体棒切割磁感线时用右手定则判断电流方向。</li>
+        <li><b>法拉第电磁感应定律</b>：<code>E=nΔΦ/Δt</code>；导体棒垂直切割 <code>E=BLv</code>；自感现象（通电自感、断电自感）。</li>
+        <li><b>应用</b>：速度选择器 <code>v=E/B</code>、质谱仪、回旋加速器（交变电压周期等于粒子做圆周运动的周期）。</li>
+      </ul>
+    </div>
+
+    <h3>九、必做实验汇总</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>实验</th><th>原理 / 操作</th><th>注意点</th></tr></thead>
+        <tbody>
+          <tr><td>探究加速度与力、质量的关系</td><td>控制变量法；作 a-F 图、a-1/M 图</td><td>平衡摩擦力；小车质量远大于槽码质量；先接通电源后释放小车</td></tr>
+          <tr><td>探究平抛运动的特点</td><td>描迹法；水平匀速、竖直自由落体</td><td>斜槽末端水平；每次从同一位置由静止释放</td></tr>
+          <tr><td>探究向心力大小</td><td>控制变量：质量、半径、角速度</td><td>用力传感器读数；保持其余量不变</td></tr>
+          <tr><td>验证机械能守恒定律</td><td><code>mgh=½mv²</code></td><td>不用测质量；v 用中间时刻速度；不能用 <code>v=gt</code></td></tr>
+          <tr><td>测电源电动势和内阻</td><td><code>U=E−Ir</code>；作 U-I 图像</td><td>纵截距为 E，斜率绝对值为 r；注意纵轴起点</td></tr>
+          <tr><td>测金属丝的电阻率</td><td><code>R=ρl/S</code>；伏安法测 R</td><td>螺旋测微器读数；大电阻内接、小电阻外接</td></tr>
+          <tr><td>描绘小灯泡伏安特性曲线</td><td>分压式、电流表外接</td><td>电压从 0 开始；灯丝电阻随温度升高而增大</td></tr>
+          <tr><td>练习使用多用电表</td><td>欧姆挡调零、测电阻与电压电流</td><td>测电阻先断电源；换挡重新调零；“红进黑出”</td></tr>
+          <tr><td>验证力的平行四边形定则</td><td>等效替代：两次拉到同一位置 O</td><td>弹簧测力计与木板平行；读数记录方向</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout tip">
+      <h4>临考速查 · 十六个必背公式</h4>
+      <div class="formula-grid" style="margin-bottom:4px">
+        <div class="formula"><span>匀变速速度</span><strong>v = v₀ + at</strong></div>
+        <div class="formula"><span>匀变速位移</span><strong>x = v₀t + ½at²</strong></div>
+        <div class="formula"><span>速度位移关系</span><strong>v² − v₀² = 2ax</strong></div>
+        <div class="formula"><span>逐差法</span><strong>Δx = aT²</strong></div>
+        <div class="formula"><span>牛顿第二定律</span><strong>F = ma</strong></div>
+        <div class="formula"><span>平抛时间</span><strong>t = √(2h/g)</strong></div>
+        <div class="formula"><span>向心加速度</span><strong>a = v²/r = ω²r</strong></div>
+        <div class="formula"><span>万有引力</span><strong>F = Gm₁m₂/r²</strong></div>
+        <div class="formula"><span>卫星线速度</span><strong>v = √(GM/r)</strong></div>
+        <div class="formula"><span>黄金代换</span><strong>GM = gR²</strong></div>
+        <div class="formula"><span>动能定理</span><strong>W合 = ½mv² − ½mv₀²</strong></div>
+        <div class="formula"><span>机械能守恒</span><strong>mgh₁ + ½mv₁² = mgh₂ + ½mv₂²</strong></div>
+        <div class="formula"><span>库仑定律</span><strong>F = kq₁q₂/r²</strong></div>
+        <div class="formula"><span>电场力做功</span><strong>W = qU</strong></div>
+        <div class="formula"><span>闭合电路</span><strong>I = E/(R+r)</strong></div>
+        <div class="formula"><span>磁通量 / 电磁波</span><strong>Φ = BS　，　c = λf</strong></div>
+      </div>
+      <p class="small" style="margin:6px 4px 0">另外记住：<code>C=Q/U</code>，<code>Φ=BS</code>，<code>c=λf</code>，<code>ε=hν</code>；<code>B=F/(IL)</code> 为磁感应强度的定义式。</p>
+    </div>
+
+    <div class="callout warn">
+      <h4>高频易错点</h4>
+      <ol class="mistakes">
+        <li>加速度方向与速度方向关系不清；减速运动时仍以为 a 与 v 同向。</li>
+        <li>平均速度与平均速率混淆；位移与路程混淆。</li>
+        <li>静摩擦力用 <code>μN</code> 计算；摩擦力方向误判为“运动方向的反方向”。</li>
+        <li>平抛运动时间误以为与初速度有关；速度偏角与位移偏角混用。</li>
+        <li>把向心力当成独立存在的力画进受力图；绳、杆模型的临界速度记反。</li>
+        <li>万有引力公式中的 r 当成表面距离；忘记“黄金代换”的适用条件。</li>
+        <li>卫星变轨：以为加速到高轨道后速度变大（实际稳定后变小）。</li>
+        <li>机械能守恒条件判断错误；摩擦生热用对地位移计算。</li>
+        <li>电场线当成运动轨迹；沿电场线方向电势降低，负电荷电势能与电势关系相反。</li>
+        <li><code>U=Ed</code> 中的 d 没有取沿场强方向的距离。</li>
+        <li>电容器动态分析未先判断是 U 不变还是 Q 不变。</li>
+        <li>闭合电路动态分析跳步，忘记“路端电压 = E − Ir”。</li>
+        <li>（选必拓展）洛伦兹力方向负电荷未反向；误以为洛伦兹力能做功。</li>
+        <li>（选必拓展）感应电动势用变化量代替变化率；闭合回路没有磁通量变化却以为有感应电流。</li>
+        <li>实验：先释放纸带后接通电源；逐差法忘记单位换算（cm → m）。</li>
+      </ol>
+    </div>
+
+    <div class="callout">
+      <h4>计算题规范（阅卷老师按步骤给分）</h4>
+      <p>① 先画受力分析图或运动过程图；② 写出原始公式（不要直接代数字）；③ 统一单位后代入数据，结果带单位并说明方向；④ 多过程问题分段写清“研究哪一段”；⑤ 最后写一句结论。即使结果算错，公式、代入、单位写对，也能拿到大部分步骤分。选择题注意看清“单选题”还是“多选题”，多选题宁少勿多。</p>
+    </div>
+
+  </section>
+
+  <!-- ================= 政治 ================= -->
+  <section class="subject" id="politics" style="--accent:#94651a;--accent-ink:#67440c;--accent-soft:#faf2e2">
+    <div class="subject-head">
+      <div class="subj-no">05</div>
+      <div class="subj-title">
+        <small>POLITICS　·　必修 1 / 2 / 3 / 4</small>
+        <h2>思想政治</h2>
+      </div>
+    </div>
+
+    <div class="exam-card">
+      <div><b>考试范围</b>必修 1–4 + 2024 年 4 月以来时政</div>
+      <div><b>考试时长</b>80 分钟（12 月 27 日 8:20–9:40）</div>
+      <div><b>卷面分值</b>100 分</div>
+      <div><b>常见题型</b>选择、材料分析</div>
+      <div><b>难度定位</b>选择题重概念，主观题重“原理 + 材料”</div>
+    </div>
+
+    <div class="chips">
+      <span class="chip">中国特色社会主义</span>
+      <span class="chip">经济与社会</span>
+      <span class="chip">政治与法治</span>
+      <span class="chip">哲学与文化</span>
+      <span class="chip">时政专题</span>
+      <span class="chip">答题模板</span>
+    </div>
+
+    <div class="dummies">
+      <span class="tag">说人话 · 时间不够就看这里</span>
+      <h4>政治：最少时间怎么拿分</h4>
+      <ul>
+        <li><b>主体表：</b>本节有“主体定位”速查——党、政府、人大、政协、公民、企业各能做什么。选择题先看主体，主体不对直接排除。</li>
+        <li><b>主观题格式：</b>设问问什么就答什么，每条“原理一句 + 材料中……一句”，分点、编号，别写成一大段。</li>
+        <li><b>时政别慌：</b>看“时政热词 30 个”，每个记一句万能话；不用背新闻全文。</li>
+      </ul>
+      <div class="mn"><b>口诀</b>主体对　术语准　材料抄一句</div>
+    </div>
+
+    <div class="note" style="margin-top:12px">
+      <b>复习顺序建议。</b>先背<strong>主体定位</strong>（党、政府、人大、政协、公民、企业、个人分别能做什么），再背<strong>原理表述</strong>，最后用材料题练“原理 + 材料”。选择题的错误选项大多是“主体错位”“过于绝对”“与材料无关”，掌握这三招能排除大半。
+    </div>
+
+    <h3>一、必修 1　中国特色社会主义</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>关键词</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>社会形态更替</td>
+            <td>
+              原始社会（生产力低下、共同占有、无阶级）→ 奴隶社会（阶级、国家出现）→ 封建社会（地主占有土地、地租、君主专制）→ 资本主义社会（雇佣劳动、剩余价值、经济危机）→ 社会主义社会。<br>
+              判断标准：生产关系是否适应生产力、上层建筑是否适应经济基础。
+            </td>
+            <td>生产力决定生产关系；经济基础决定上层建筑</td>
+          </tr>
+          <tr>
+            <td>科学社会主义</td>
+            <td>
+              思想来源：空想社会主义；理论基石：唯物史观、剩余价值学说；<br>
+              诞生标志：1848 年《共产党宣言》发表；实践：巴黎公社、十月革命、二战后多国走上社会主义道路。
+            </td>
+            <td>空想社会主义没有找到变革社会的阶级力量和现实道路</td>
+          </tr>
+          <tr>
+            <td>近代中国</td>
+            <td>
+              社会性质：半殖民地半封建社会；两大历史任务：民族独立、人民解放；国家富强、人民幸福。<br>
+              1919 五四运动（新民主主义革命开端）→ 1921 中国共产党成立 → 1949 中华人民共和国成立（新民主主义革命胜利）→ 1956 三大改造完成（社会主义制度确立）→ 1953–1957 一五计划。
+            </td>
+            <td>没有共产党就没有新中国；只有社会主义才能救中国</td>
+          </tr>
+          <tr>
+            <td>改革开放</td>
+            <td>1978 年十一届三中全会开启改革开放；改革开放是决定当代中国命运的关键一招；形成中国特色社会主义道路、理论、制度、文化。</td>
+            <td>关键一招；四个自信</td>
+          </tr>
+          <tr>
+            <td>新时代</td>
+            <td>
+              2012 年党的十八大以来进入新时代；主要矛盾：人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。<br>
+              中国梦：国家富强、民族振兴、人民幸福；<br>
+              “两步走”：2035 年基本实现社会主义现代化，本世纪中叶建成富强民主文明和谐美丽的社会主义现代化强国；<br>
+              “五位一体”总体布局；“四个全面”战略布局；新发展理念；“十四个坚持”。
+            </td>
+            <td>主要矛盾变化没有改变基本国情：仍处于并将长期处于社会主义初级阶段</td>
+          </tr>
+          <tr>
+            <td>习近平新时代中国特色社会主义思想</td>
+            <td>
+              核心内容：“十个明确”“十四个坚持”“十三个方面成就”；<br>
+              “两个结合”：同中国具体实际相结合、同中华优秀传统文化相结合；<br>
+              “六个必须坚持”：人民至上、自信自立、守正创新、问题导向、系统观念、胸怀天下。
+            </td>
+            <td>当代中国马克思主义、二十一世纪马克思主义</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>二、必修 2　经济与社会</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>关键词</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>基本经济制度</td>
+            <td>公有制为主体、多种所有制经济共同发展；按劳分配为主体、多种分配方式并存；社会主义市场经济体制。</td>
+            <td>三项制度是一个整体</td>
+          </tr>
+          <tr>
+            <td>公有制与非公有制</td>
+            <td>
+              国有经济起主导作用，控制国民经济命脉；集体经济；<br>
+              非公有制经济包括个体经济、私营经济、外资经济等，是社会主义市场经济的重要组成部分；<br>
+              “两个毫不动摇”：毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济发展。
+            </td>
+            <td>公有制主体 ≠ 国有经济主导；非公有制不是“补充”</td>
+          </tr>
+          <tr>
+            <td>市场机制</td>
+            <td>
+              价值规律：价值决定价格，供求影响价格；市场通过价格、供求、竞争机制配置资源；市场在资源配置中起决定性作用。
+            </td>
+            <td>市场决定资源配置是市场经济的一般规律</td>
+          </tr>
+          <tr>
+            <td>市场缺陷与秩序</td>
+            <td>
+              自发性（为利益不择手段）、盲目性（信息不全、一哄而上）、滞后性（事后调节）；<br>
+              建设现代市场体系，维护公平竞争、诚信经营，完善社会信用体系。
+            </td>
+            <td>市场调节不是万能的</td>
+          </tr>
+          <tr>
+            <td>政府与宏观调控</td>
+            <td>
+              调控手段：经济手段（财政政策、货币政策）、法律手段、行政手段；<br>
+              政府经济职能：经济调节、市场监管、社会管理、公共服务；<br>
+              推动有效市场和有为政府更好结合。
+            </td>
+            <td>以经济手段和法律手段为主，辅之以必要的行政手段</td>
+          </tr>
+          <tr>
+            <td>财政与货币</td>
+            <td>
+              财政是国家治理的基础和重要支柱，包括税收、国债、财政支出；<br>
+              财政政策：扩张性（增支减税）与紧缩性；<br>
+              货币政策：调整存贷款基准利率、存款准备金率、公开市场操作。
+            </td>
+            <td>财政政策与货币政策都是宏观调控的经济手段</td>
+          </tr>
+          <tr>
+            <td>分配与共同富裕</td>
+            <td>
+              按劳分配（公有制范围内）；生产要素按贡献参与分配（劳动、资本、技术、管理、数据等）；<br>
+              初次分配（市场）、再分配（税收、社会保障、转移支付）、第三次分配（慈善）；<br>
+              扎实推进共同富裕，扩大中等收入群体，规范收入分配秩序。
+            </td>
+            <td>共同富裕是社会主义的本质要求</td>
+          </tr>
+          <tr>
+            <td>社会保障</td>
+            <td>
+              社会保险（养老、医疗、失业、工伤、生育）、社会救助、社会福利、社会优抚、慈善事业；<br>
+              目标：覆盖全民、统筹城乡、公平统一、安全规范、可持续。
+            </td>
+            <td>社会保险是社会保障体系的核心</td>
+          </tr>
+          <tr>
+            <td>企业</td>
+            <td>
+              公司制：有限责任公司、股份有限公司；组织机构：股东会、董事会、监事会；<br>
+              经营成功因素：正确战略、创新、诚信经营、科学管理；<br>
+              劳动者权利：平等就业、取得劳动报酬、休息休假、劳动安全、社会保险等。
+            </td>
+            <td>企业是市场经济活动的主要参加者</td>
+          </tr>
+          <tr>
+            <td>生产与消费</td>
+            <td>
+              生产决定消费（对象、方式、质量水平、创造动力）；消费反作用于生产（目的、导向、动力）；<br>
+              消费类型：生存/发展/享受；物质/精神；钱货两清/贷款/租赁；<br>
+              影响因素：收入是基础和前提、价格、消费预期、消费观；<br>
+              正确消费观：量入为出、适度消费；避免盲从、理性消费；保护环境、绿色消费；勤俭节约、艰苦奋斗。
+            </td>
+            <td>消费对经济发展具有基础性作用</td>
+          </tr>
+          <tr>
+            <td>新发展理念与高质量发展</td>
+            <td>
+              创新（动力）、协调（内在要求）、绿色（必要条件）、开放（必由之路）、共享（本质要求）；<br>
+              新发展格局：以国内大循环为主体、国内国际双循环相互促进；<br>
+              现代化经济体系、供给侧结构性改革、乡村振兴、区域协调、新质生产力、高水平对外开放、“一带一路”、人类命运共同体。
+            </td>
+            <td>新发展理念要完整、准确、全面贯彻</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>三、必修 3　政治与法治</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>关键词</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>中国共产党</td>
+            <td>
+              性质：中国工人阶级的先锋队，同时是中国人民和中华民族的先锋队；<br>
+              宗旨：全心全意为人民服务；执政理念：立党为公、执政为民；<br>
+              初心使命：为中国人民谋幸福、为中华民族谋复兴；<br>
+              领导方式：政治领导、思想领导、组织领导；执政方式：科学执政、民主执政、依法执政（依法执政是基本方式）；<br>
+              全面从严治党，勇于自我革命。
+            </td>
+            <td>党不是国家机关，不能履行政府职能；党的领导是中国特色社会主义最本质的特征</td>
+          </tr>
+          <tr>
+            <td>人民民主</td>
+            <td>
+              国家性质：工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家；<br>
+              本质：人民当家作主；全过程人民民主：最广泛、最真实、最有效；<br>
+              民主与专政辩证统一。
+            </td>
+            <td>公民 ≠ 人民；民主具有阶级性</td>
+          </tr>
+          <tr>
+            <td>人民代表大会制度</td>
+            <td>
+              全国人大：最高国家权力机关；其常委会是常设机关；地方人大：地方国家权力机关；<br>
+              职权：立法权、决定权、任免权、监督权；<br>
+              人大代表：审议权、表决权、提案权、质询权；义务：密切联系群众、模范遵守宪法法律等；<br>
+              组织和活动原则：民主集中制。
+            </td>
+            <td>人大代表个人不能行使国家权力；人大是权力机关，不是行政机关</td>
+          </tr>
+          <tr>
+            <td>政党制度</td>
+            <td>
+              中国共产党领导的多党合作和政治协商制度；<br>
+              民主党派是参政党；人民政协是爱国统一战线组织，不是国家机关；<br>
+              政协职能：政治协商、民主监督、参政议政；<br>
+              方针：长期共存、互相监督、肝胆相照、荣辱与共。
+            </td>
+            <td>政协不是权力机关；民主党派不是在野党、反对党</td>
+          </tr>
+          <tr>
+            <td>民族区域自治制度</td>
+            <td>
+              基本政治制度；社会主义民族关系：平等团结互助和谐；<br>
+              自治地方：自治区、自治州、自治县；自治机关：自治地方的人大和政府；<br>
+              处理民族关系原则：民族平等、民族团结、各民族共同繁荣。
+            </td>
+            <td>民族乡不是民族自治地方；自治机关不包括法院、检察院</td>
+          </tr>
+          <tr>
+            <td>基层群众自治制度</td>
+            <td>
+              基本政治制度；村民委员会、居民委员会；<br>
+              自我管理、自我教育、自我服务、自我监督；<br>
+              基层民主实践：民主选举、民主协商、民主决策、民主管理、民主监督。
+            </td>
+            <td>村委会、居委会不是国家机关，不是基层政权</td>
+          </tr>
+          <tr>
+            <td>全面依法治国</td>
+            <td>
+              总目标：建设中国特色社会主义法治体系、建设社会主义法治国家；<br>
+              原则：坚持党的领导、人民当家作主、依法治国有机统一；法律面前人人平等；依法治国与以德治国相结合；从中国实际出发；<br>
+              要求：科学立法、严格执法、公正司法、全民守法；法治国家、法治政府、法治社会一体建设；<br>
+              宪法是国家的根本法。
+            </td>
+            <td>依法执政是党的基本执政方式；依法行政是对政府的要求；检察院是法律监督机关</td>
+          </tr>
+          <tr>
+            <td>公民权利与义务</td>
+            <td>
+              权利：选举权和被选举权、政治自由、监督权、人身自由、财产权、受教育权等；<br>
+              义务：维护国家统一和民族团结、遵守宪法法律、维护国家安全荣誉利益、依法服兵役、依法纳税等；<br>
+              权利与义务相统一；维权途径：信访、行政复议、行政诉讼、调解、仲裁、诉讼。
+            </td>
+            <td>选举权和被选举权是公民基本的民主权利</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>四、必修 4　哲学与文化</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>考点</th><th>核心内容</th><th>关键词</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>哲学基本问题</td>
+            <td>
+              思维和存在的关系问题：谁为第一性（唯物主义 / 唯心主义）；有无同一性（可知论 / 不可知论）。<br>
+              唯物主义三形态：古代朴素、近代形而上学、辩证唯物主义和历史唯物主义；唯心主义两形式：主观、客观。<br>
+              马克思主义哲学的特征：实践性、科学性、革命性、人民性。
+            </td>
+            <td>哲学是系统化、理论化的世界观</td>
+          </tr>
+          <tr>
+            <td>唯物论</td>
+            <td>
+              物质：不依赖于人的意识、并能为人的意识所反映的客观实在；<br>
+              运动是物质的固有属性和存在方式；规律具有客观性、普遍性；<br>
+              意识：起源、生理基础、本质；能动作用（目的性、自觉选择性、能动创造性，能指导实践改造世界）；<br>
+              方法论：一切从实际出发、实事求是。
+            </td>
+            <td>意识不能直接改造世界，必须通过实践</td>
+          </tr>
+          <tr>
+            <td>联系观</td>
+            <td>
+              联系具有普遍性、客观性、多样性；整体与部分（整体居主导地位、统率部分；关键部分可对整体起决定作用）；<br>
+              系统优化：整体性、有序性、内部结构优化趋向；用联系的观点看问题。
+            </td>
+            <td>人们可以根据事物固有的联系，建立新的具体联系</td>
+          </tr>
+          <tr>
+            <td>发展观</td>
+            <td>
+              发展的实质：新事物的产生和旧事物的灭亡；<br>
+              量变与质变：量变是质变的必要准备，质变是量变的必然结果；<br>
+              前进性与曲折性统一；用发展的观点看问题。
+            </td>
+            <td>新事物不是“新出现的事物”，而是符合规律、有强大生命力的</td>
+          </tr>
+          <tr>
+            <td>矛盾观</td>
+            <td>
+              对立统一（同一性、斗争性）；矛盾是事物发展的源泉和动力；<br>
+              普遍性：承认矛盾、分析矛盾、敢于揭露矛盾；<br>
+              特殊性：具体问题具体分析；普遍性与特殊性：共性寓于个性之中；<br>
+              主要矛盾与次要矛盾：抓重点、统筹兼顾；矛盾主要方面与次要方面：抓主流、全面看；<br>
+              两点论与重点论相统一。
+            </td>
+            <td>矛盾普遍性与特殊性是共性与个性关系，不是整体与部分关系</td>
+          </tr>
+          <tr>
+            <td>认识论</td>
+            <td>
+              实践：客观物质性、主观能动性、社会历史性；<br>
+              实践是认识的基础：来源、动力、检验标准、目的；认识对实践有反作用；<br>
+              真理：客观性、条件性、具体性；追求真理是永无止境的过程（反复性、无限性、上升性）。
+            </td>
+            <td>实践是检验认识真理性的唯一标准</td>
+          </tr>
+          <tr>
+            <td>历史唯物主义</td>
+            <td>
+              社会存在决定社会意识，社会意识具有反作用；社会基本矛盾运动；<br>
+              改革是社会主义制度的自我完善和发展；人民群众是历史的创造者；<br>
+              群众观点与群众路线；价值观的导向作用；<br>
+              价值判断与价值选择：社会历史性；遵循社会发展客观规律、站在人民立场上；<br>
+              人生价值：社会价值与自我价值；在劳动和奉献中创造价值，在个人与社会的统一中实现价值，在砥砺自我中走向成功。
+            </td>
+            <td>正确的价值判断必须符合客观规律、维护人民利益</td>
+          </tr>
+          <tr>
+            <td>文化</td>
+            <td>
+              文化是社会实践的产物；文化与经济、政治相互影响、相互交融；<br>
+              文化多样性：尊重差异、交流互鉴；<br>
+              传统文化：继承性、相对稳定性、鲜明民族性；推动创造性转化、创新性发展；<br>
+              文化传播的途径与手段；文化创新：立足实践、继承传统推陈出新、面向世界博采众长、以人民为中心；<br>
+              民族精神以爱国主义为核心；文化自信；<br>
+              社会主义核心价值观：国家层面富强民主文明和谐，社会层面自由平等公正法治，个人层面爱国敬业诚信友善；<br>
+              文化强国与思想道德建设。
+            </td>
+            <td>文化对经济政治是反作用，不是决定作用</td>
+          </tr>
+          <tr>
+            <td>“两个结合”</td>
+            <td>马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合。</td>
+            <td>是又一次思想解放，是文化自信的深厚根基</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>五、必修 1—4 核心结论与易混辨析</h3>
+    <p class="small">前面四张表按“考点”铺开，这一节按“答题必背句 + 易混点”收口。每条黑体句都能直接写进主观题，右边一列是选择题最常设的陷阱。</p>
+
+    <h4 style="margin:18px 0 4px">（一）必修 1 · 中国特色社会主义</h4>
+    <div class="table-wrap">
+      <table class="pol2">
+        <thead><tr><th>必背结论</th><th>易混 / 易错</th></tr></thead>
+        <tbody>
+          <tr><td><strong>生产力决定生产关系，经济基础决定上层建筑。</strong>生产关系一定要适应生产力状况、上层建筑一定要适应经济基础状况，是人类社会发展的基本规律。</td><td>起决定作用的是生产力、经济基础，不是生产关系、上层建筑；生产关系、上层建筑有反作用，但“决定”不能颠倒。</td></tr>
+          <tr><td>奴隶社会是人类第一个阶级社会，国家随之产生；封建社会主要矛盾是农民阶级与地主阶级的矛盾；资本主义基本矛盾是<strong>生产社会化和生产资料资本主义私人占有之间的矛盾</strong>。</td><td>原始社会没有阶级、没有国家，但已有共同劳动；资本主义基本矛盾要写全，不能只写“贫富差距”。</td></tr>
+          <tr><td>空想社会主义是科学社会主义的思想来源；<strong>唯物史观和剩余价值学说</strong>使社会主义由空想变为科学；1848 年《共产党宣言》发表标志科学社会主义诞生。</td><td>空想社会主义没有找到实现变革的<strong>阶级力量</strong>和<strong>现实道路</strong>；科学社会主义的理论基石是唯物史观和剩余价值学说，不是空想社会主义。</td></tr>
+          <tr><td>1949 年新中国成立，实现了中国从几千年封建专制政治向人民民主的伟大飞跃；1956 年三大改造基本完成，社会主义制度确立，实现了中华民族有史以来<strong>最为广泛而深刻的社会变革</strong>。</td><td>“最广泛而深刻的社会变革”指 1956 年社会主义制度确立，不是 1949 年新中国成立；这两句表述常被调换。</td></tr>
+          <tr><td>1978 年十一届三中全会开启改革开放；改革开放是决定当代中国命运的<strong>关键一招</strong>，是党和人民大踏步赶上时代的重要法宝，是坚持和发展中国特色社会主义的必由之路。</td><td>“关键一招”“必由之路”“重要法宝”三个帽子不能张冠李戴；改革开放是“强国之路”，四项基本原则是“立国之本”。</td></tr>
+          <tr><td>党的十八大以来，中国特色社会主义进入<strong>新时代</strong>，这是我国发展新的历史方位；2017 年党的十九大指出，我国社会主要矛盾已转化为<strong>人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾</strong>。</td><td>主要矛盾变了，但我国仍处于并将长期处于社会主义初级阶段的<strong>基本国情没有变</strong>，最大发展中国家的国际地位没有变。</td></tr>
+          <tr><td>中国梦的本质是<strong>国家富强、民族振兴、人民幸福</strong>；中国梦是国家的梦、民族的梦，也是每一个中国人的梦；实现中国梦必须走中国道路、弘扬中国精神、凝聚中国力量。</td><td>中国梦不是“个人梦的简单相加”；“中国精神”以爱国主义为核心的民族精神和以改革创新为核心的时代精神为内容。</td></tr>
+          <tr><td>全面建成社会主义现代化强国分两步走：2020—2035 年<strong>基本实现社会主义现代化</strong>；2035 年到本世纪中叶<strong>建成富强民主文明和谐美丽的社会主义现代化强国</strong>。</td><td>2035 年是“基本实现”，本世纪中叶是“建成强国”，时间与目标不能错位；2026—2030 年“十五五”是为基本实现现代化夯实基础的阶段。</td></tr>
+          <tr><td>习近平新时代中国特色社会主义思想的核心内容是<strong>“十个明确”“十四个坚持”“十三个方面成就”</strong>；要深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。</td><td>“十个明确”是理论层面（是什么），“十四个坚持”是实践要求（怎么做），不要对调；“两个确立”指确立习近平同志党中央的核心、全党的核心地位，确立习近平新时代中国特色社会主义思想的指导地位。</td></tr>
+          <tr><td>新时代是全体中华儿女勠力同心、奋力实现中华民族伟大复兴中国梦的时代；新时代新征程中国共产党的中心任务是团结带领全国各族人民全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴。</td><td>“中心任务”与“主要矛盾”不是一回事，选择题常把二者混在一起。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin:20px 0 4px">（二）必修 2 · 经济与社会</h4>
+    <div class="table-wrap">
+      <table class="pol2">
+        <thead><tr><th>必背结论</th><th>易混 / 易错</th></tr></thead>
+        <tbody>
+          <tr><td>我国社会主义基本经济制度包括三项：<strong>公有制为主体、多种所有制经济共同发展的所有制结构；按劳分配为主体、多种分配方式并存的分配制度；社会主义市场经济体制。</strong></td><td>三项缺一不可，选择题常漏掉“社会主义市场经济体制”；基本经济制度不等于“公有制为主体”一项。</td></tr>
+          <tr><td>公有制主体地位体现为：<strong>公有资产在社会总资产中占优势；国有经济控制国民经济命脉，对经济发展起主导作用。</strong>国有经济的主导作用主要体现在控制力上。</td><td>“公有资产占优势”是就全国而言，有的地方、有的产业可以有所差别；国有经济不是“在各个行业都占支配地位”，而是重要行业和关键领域。</td></tr>
+          <tr><td>国有经济是国民经济的主导力量，国有企业是中国特色社会主义的重要物质基础和政治基础，是我们党执政兴国的重要支柱和依靠力量。</td><td>公有制经济=国有经济+集体经济+混合所有制经济中的国有成分和集体成分；不能把“公有制”缩成“国有经济”。</td></tr>
+          <tr><td>非公有制经济是<strong>社会主义市场经济的重要组成部分</strong>，是经济社会发展的基础，是扩大就业、改善民生的重要力量；要坚持“两个毫不动摇”，鼓励、支持、引导其发展。</td><td>非公有制经济不是“社会主义经济”的组成部分（社会主义经济专指公有制经济）；不能把非公有制经济和公有制经济“地位完全等同”（所有制地位不同，但市场竞争中地位平等、依法同等保护）。</td></tr>
+          <tr><td>分配制度：按劳分配为主体、多种分配方式并存；按劳分配是公有制经济内部分配的基本原则；生产要素按贡献参与分配（劳动、资本、土地、知识、技术、管理、数据等）。</td><td>按劳分配只在公有制范围内；私营、外资企业职工工资属于按劳动要素分配，不是按劳分配；再分配由政府对收入分配进行调节。</td></tr>
+          <tr><td>共同富裕是社会主义的本质要求，是中国式现代化的重要特征；要扎实推进共同富裕，正确处理效率与公平的关系，构建初次分配、再分配、第三次分配协调配套的制度体系。</td><td>共同富裕不是<strong>同步富裕、同时富裕、同等富裕</strong>，也不是“杀富济贫”、平均主义。</td></tr>
+          <tr><td>市场在资源配置中起<strong>决定性作用</strong>，但市场调节有自发性、盲目性、滞后性；要发挥有效市场与有为政府作用，建设高标准市场体系、社会信用体系。</td><td>起决定作用的是市场，不是政府；政府作用不是“替代市场”，而是弥补市场失灵、保持宏观经济稳定、提供公共服务、保障公平竞争、推动可持续发展。</td></tr>
+          <tr><td>新发展理念：<strong>创新是第一动力，协调是内在要求，绿色是必要条件，开放是必由之路，共享是本质要求。</strong>高质量发展是全面建设社会主义现代化国家的首要任务。</td><td>“第一动力”是创新；“首要任务”是高质量发展；“优先发展”是农业农村（农业农村农民问题是关系国计民生的根本性问题）。</td></tr>
+          <tr><td>加快构建新发展格局：以<strong>国内大循环为主体、国内国际双循环相互促进</strong>；坚持扩大内需这个战略基点，使生产、分配、流通、消费各环节更多依托国内市场。</td><td>新发展格局不是“闭关自守”，也不是“只搞内需”；“双循环”不是两个循环各自独立。</td></tr>
+          <tr><td>财政是国家治理的基础和重要支柱，税收是国家财政收入的最重要来源；财政作用：促进社会公平、改善人民生活；促进资源合理配置；促进国民经济平稳运行（逆周期调节）。</td><td>财政政策由国务院及财政部门实施（税收、国债、转移支付等），货币政策由中国人民银行实施（公开市场业务、存款准备金率、利率等），二者不能混。</td></tr>
+          <tr><td>我国宏观调控的主要目标是促进经济增长、增加就业、稳定物价、保持国际收支平衡；宏观调控以经济和法律手段为主，辅之以必要的行政手段。</td><td>“增加就业”是宏观调控目标，不是“充分就业”写死；“国家直接安排企业生产”不是宏观调控，而是计划经济做法。</td></tr>
+          <tr><td>社会保障体系包括社会保险（<strong>核心</strong>）、社会救助（<strong>最后一道防线</strong>）、社会福利、社会优抚；要建成覆盖全民、统筹城乡、公平统一、安全规范、可持续的多层次社会保障体系。</td><td>社会保险是核心，社会救助是最后防线，二者常对调；“社会保障=社会福利”错误。</td></tr>
+          <tr><td>企业要制定正确的经营战略，提高自主创新能力，形成竞争优势；诚信经营，承担社会责任；劳动者要依法签订劳动合同、提高职业技能、依法维权。</td><td>企业以营利为目的，但不能唯利是图；自主创新是企业形成竞争优势的关键；企业不能“决定价格”（价格由价值决定并受供求影响）。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin:20px 0 4px">（三）必修 3 · 政治与法治</h4>
+    <div class="table-wrap">
+      <table class="pol2">
+        <thead><tr><th>必背结论</th><th>易混 / 易错</th></tr></thead>
+        <tbody>
+          <tr><td>中国共产党的领导是中国特色社会主义<strong>最本质的特征</strong>、中国特色社会主义制度的<strong>最大优势</strong>；党的领导是全面的、系统的、整体的，党是最高政治领导力量，总揽全局、协调各方。</td><td>党不是国家机关，不代替国家机关行使职权；“党领导一切”不是说党直接管理企业、学校的具体事务；共同富裕是“最本质要求”不是“最本质特征”。</td></tr>
+          <tr><td>党的性质：中国工人阶级的先锋队，同时是中国人民和中华民族的先锋队；宗旨是全心全意为人民服务；初心使命是为中国人民谋幸福、为中华民族谋复兴；执政理念是立党为公、执政为民。</td><td>“宗旨”是全心全意为人民服务；“出发点最终落脚点”是人民的根本利益；不要写成“党为人民服务是党的性质”。</td></tr>
+          <tr><td>党的领导方式包括政治领导、思想领导、组织领导；执政方式包括科学执政、民主执政、依法执政，其中<strong>依法执政是基本方式</strong>。</td><td>“科学/民主/依法执政”是执政方式，“政治/思想/组织领导”是领导方式，常混；依法执政不是“依法治国”（依法治国是基本方略）。</td></tr>
+          <tr><td>全面从严治党的核心是加强党的领导；党的建设以<strong>政治建设为统领</strong>，思想建设是基础，要把党的政治建设摆在首位；党的自我革命是党最鲜明的品格。</td><td>“政治建设”与“思想建设”关系常考；党员不享有“法外特权”，党内法规严于国家法律。</td></tr>
+          <tr><td>我国是工人阶级领导的、以工农联盟为基础的人民民主专政的社会主义国家，<em>国体</em>是人民民主专政，<em>政体</em>是人民代表大会制度；<strong>国家一切权力属于人民</strong>。</td><td>人民民主专政“本质”是人民当家作主；广泛性、真实性、管用性是全过程人民民主的特点；公民与人民不是同一概念。</td></tr>
+          <tr><td>人民代表大会制度是我国的<strong>根本政治制度</strong>，组织和活动原则是<strong>民主集中制</strong>；全国人民代表大会是最高国家权力机关，全国人大常委会是其常设机关，行使立法权、决定权、任免权、监督权。</td><td>最高国家权力机关是全国人大，不是全国人大常委会；人大代表个人不“行使立法权”；行政机关、监察机关、审判机关、检察机关由人大产生、对人大负责、受人大监督。</td></tr>
+          <tr><td>人大代表由人民民主选举产生（县、乡两级直接选举，县级以上间接选举），职权包括审议权、表决权、提案权、质询权；要同人民群众保持密切联系，接受人民监督。</td><td>“监督权”不是人大代表个人职权（监督权属于人大及其常委会）；人大代表不能“决定一切重大事项”（决定权属于人大集体）。</td></tr>
+          <tr><td>人民政协是中国人民爱国统一战线组织，是中国共产党领导的多党合作和政治协商的<strong>重要机构</strong>，不是国家机关；主题是团结和民主；职能是政治协商、民主监督、参政议政。</td><td>政协不立法、不决策、不执法；民主党派是参政党，不是执政党，也不是在野党；“政治协商”不等于“执政”。</td></tr>
+          <tr><td>民族区域自治制度是我国的基本政治制度；自治地方是自治区、自治州、自治县；自治机关是自治地方的人民代表大会和人民政府；自治权是自治机关依法行使的自治权。</td><td>自治机关不包括法院、检察院；民族自治地方不是“民族自治”，更不是“高度自治”；民族区域自治以国家统一为前提。</td></tr>
+          <tr><td>基层群众自治制度是基本政治制度；村委会、居委会是基层群众性自治组织，不是基层政权机关；实行自我管理、自我教育、自我服务、自我监督。</td><td>乡镇政府与村委会是指导与被指导关系，不是领导关系；基层群众自治不等于“基层政权建设”。</td></tr>
+          <tr><td>全面依法治国的总目标是<strong>建设中国特色社会主义法治体系、建设社会主义法治国家</strong>；坚持科学立法、严格执法、公正司法、全民守法；宪法是国家的根本法，具有最高法律效力。</td><td>“宪法是一切法律的总和”错；党领导立法、保证执法、支持司法、带头守法，党必须在宪法和法律范围内活动。</td></tr>
+          <tr><td>全过程人民民主是社会主义民主政治的本质属性，是最广泛、最真实、最管用的民主；坚持<strong>党的领导、人民当家作主、依法治国</strong>有机统一。</td><td>“最广泛”指主体和权利广泛，“最真实”指制度实践有保障，“最管用”指能解决实际问题；三者常被随意对应。</td></tr>
+          <tr><td>法治政府是职能科学、权责法定、执法严明、公开公正、智能高效、廉洁诚信、人民满意的政府；要不断推进政府治理体系和治理能力现代化。</td><td>政府依法行政，但“政府是唯一的执法主体”错；法院、检察院依法独立行使审判权、检察权，不受行政机关、社会团体和个人干涉。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin:20px 0 4px">（四）必修 4 · 哲学与文化</h4>
+    <div class="table-wrap">
+      <table class="pol2">
+        <thead><tr><th>必背结论</th><th>易混 / 易错</th></tr></thead>
+        <tbody>
+          <tr><td>哲学是世界观和方法论的统一；具体科学是哲学的基础，哲学为具体科学提供世界观和方法论的指导。</td><td>哲学不是“科学之科学”，不能取代具体科学；哲学有正确与错误之分，不是所有哲学都是科学的。</td></tr>
+          <tr><td>物质决定意识，意识对物质具有能动作用；物质是不依赖于人的意识并能为人的意识所反映的客观实在；要一切从实际出发、实事求是。</td><td>“意识能够直接改造世界”错，必须通过实践；意识有能动性，但没有“直接现实性”，实践才有。</td></tr>
+          <tr><td>规律是客观的、普遍的，不以人的意志为转移；人可以发挥主观能动性，认识和利用规律，但不能创造、改变、消灭规律。</td><td>“人定胜天”“人能在规律面前无能为力”都错；正确表述是“尊重客观规律与发挥主观能动性相结合”。</td></tr>
+          <tr><td>实践是认识的基础：实践是认识的来源、动力、检验标准、目的；认识对实践具有反作用。</td><td>认识的来源只有一个——实践；“间接经验”也是从实践中来的；读书是获得认识的途径，不是来源。</td></tr>
+          <tr><td>真理是客观的、具体的、有条件的；认识具有反复性、无限性、上升性，追求真理是一个永无止境的过程。</td><td>真理不因人而异；“真理面前人人平等”是对的；真理与谬误相伴而行，但不能说“真理中包含谬误”。</td></tr>
+          <tr><td>世界是普遍联系的整体；联系具有普遍性、客观性、多样性；整体与部分相互联系，要树立全局观念、重视关键部分的作用；要掌握系统优化的方法。</td><td>“联系是普遍的”不等于“任何两个事物之间都有直接联系”；人为事物的联系也是客观的。</td></tr>
+          <tr><td>发展的实质是事物的前进和上升，是新事物的产生和旧事物的灭亡；量变是质变的必要准备，质变是量变的必然结果；事物发展是前进性与曲折性的统一。</td><td>量变不一定引起质变，只有量变达到一定程度才引起质变；新事物不等于“新出现的事物”，判断标准是是否符合规律、有强大生命力。</td></tr>
+          <tr><td>矛盾就是对立统一；矛盾具有普遍性、特殊性，<strong>普遍性寓于特殊性之中</strong>，要具体问题具体分析；主要矛盾与次要矛盾、矛盾主要方面与次要方面要求坚持两点论与重点论统一。</td><td>“特殊性寓于普遍性之中”“矛盾越多越好”都错；主要矛盾决定事物发展进程，主要矛盾的主要方面决定事物性质，二者不能混。</td></tr>
+          <tr><td>社会存在决定社会意识，社会意识具有相对独立性；社会基本矛盾运动推动社会发展；<strong>人民群众是社会历史的主体，是历史的创造者</strong>；要坚持群众观点和群众路线。</td><td>社会意识有反作用但不能“决定”社会存在；人民群众不是“所有个人”的加总；杰出人物不能“创造历史”。</td></tr>
+          <tr><td>价值观是人生的重要向导；价值判断和价值选择具有社会历史性、阶级性、主体差异性；人生的真正价值在于对社会的贡献，要在劳动和奉献中创造价值，在个人与社会的统一中实现价值。</td><td>价值观“决定”人生道路错，应为“导向”；人生价值包括社会价值与自我价值，社会价值是基础。</td></tr>
+          <tr><td>文化是民族的血脉，是人民的精神家园；文化与经济政治相互影响、相互交融；文化越来越成为民族凝聚力和创造力的重要源泉，越来越成为综合国力竞争的重要因素。</td><td>文化对经济政治起“反作用”，不能说“决定”；文化有相对独立性，可能超前或滞后于经济政治。</td></tr>
+          <tr><td>文化多样性是人类社会的基本特征，也是人类文明进步的重要动力；要尊重差异、理解个性、和睦相处，既认同本民族文化，又尊重其他民族文化。</td><td>“文化多样性会消失/趋同”错；“认同本民族文化”与“尊重其他民族文化”不能颠倒；交流互鉴不是“消除差异”。</td></tr>
+          <tr><td>中华优秀传统文化是中华民族的突出优势，要坚持<strong>创造性转化、创新性发展</strong>；要坚持“两个结合”（马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合）；坚定文化自信，建设文化强国。</td><td>文化自信不是“文化自负”；“两创”不是“照搬传统”或“抛弃传统”；传承不等于保守，创新是传承的必然要求。</td></tr>
+          <tr><td>社会主义核心价值观是当代中国精神的集中体现，凝结着全体人民共同的价值追求；国家层面：富强、民主、文明、和谐；社会层面：自由、平等、公正、法治；个人层面：爱国、敬业、诚信、友善。</td><td>三个层面的内容不能错位；核心价值观属于“先进文化”方向，不是“传统文化”本身。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>六、时政专题（2024.4—2026）</h3>
+    <p class="small">河南 2024 级范围明确为“2024 年 4 月以来国内外重要时事政治、党的二十大和二十届三中全会精神”；2025 级请同时关注二十届四中全会与“十五五”规划建议，最终以学校下发的考试范围为准。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>专题</th><th>核心表述</th><th>可能命题角度</th></tr></thead>
+        <tbody>
+          <tr><td>中国式现代化</td><td>人口规模巨大、全体人民共同富裕、物质文明和精神文明相协调、人与自然和谐共生、走和平发展道路；本质要求涵盖党的领导、中国特色社会主义、高质量发展、全过程人民民主、共同富裕、人类命运共同体等。</td><td>综合题、意义类</td></tr>
+          <tr><td>新质生产力</td><td>创新起主导作用，具有高科技、高效能、高质量特征，符合新发展理念的先进生产力质态；以科技创新推动产业创新。</td><td>经济措施类、创新类</td></tr>
+          <tr><td>全过程人民民主</td><td>最广泛、最真实、最有效；协商民主是中国特色社会主义民主政治的特有形式；体现人民意志、保障人民权益、激发人民创造活力。</td><td>政治制度类、体现类</td></tr>
+          <tr><td>全面依法治国</td><td>宪法是国家的根本法；坚持依宪治国、依宪执政；法治国家、法治政府、法治社会一体建设。</td><td>法治类、意义类</td></tr>
+          <tr><td>文化自信与“两个结合”</td><td>中华优秀传统文化创造性转化、创新性发展；建设中华民族现代文明；建设文化强国。</td><td>文化意义类、评析类</td></tr>
+          <tr><td>生态文明</td><td>绿水青山就是金山银山；人与自然和谐共生；碳达峰碳中和；绿色发展。</td><td>哲学 + 经济综合</td></tr>
+          <tr><td>共同富裕与乡村振兴</td><td>共同富裕是社会主义的本质要求；全面推进产业、人才、文化、生态、组织振兴；城乡融合发展。</td><td>经济措施类</td></tr>
+          <tr><td>高水平对外开放</td><td>“一带一路”建设；人类命运共同体；以国内大循环为主体、国内国际双循环相互促进；制度型开放。</td><td>开放类、国际意义</td></tr>
+          <tr><td>科技自立自强</td><td>关键核心技术攻关；新型举国体制；航天、人工智能、新能源等重大成就。</td><td>创新类、原因类</td></tr>
+          <tr><td>国家安全</td><td>总体国家安全观；统筹发展和安全；粮食、能源、产业链供应链安全。</td><td>综合题、措施类</td></tr>
+          <tr><td>“十五五”开局</td><td>2026 年起进入“十五五”时期；党的二十届四中全会对“十五五”发展作出战略部署；以高质量发展为主题，以中国式现代化全面推进强国建设。</td><td>时政选择题、背景材料</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin:20px 0 4px">（二）2025—2026 重大时政（按时间）</h4>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>时间</th><th>事件</th><th>关键词与命题角度</th></tr></thead>
+        <tbody>
+          <tr><td>2024 年 6 月</td><td><b>嫦娥六号</b>完成人类首次月球背面采样返回。</td><td>科技自立自强、新型举国体制、创新驱动；必修 2、必修 1。</td></tr>
+          <tr><td>2024 年 7 月</td><td><b>党的二十届三中全会</b>通过《中共中央关于进一步全面深化改革、推进中国式现代化的决定》，提出 300 多项改革举措，明确到 2029 年完成。</td><td>改革开放是关键一招、制度优势、“六个坚持”；必修 1、3。</td></tr>
+          <tr><td>2024 年 7 月 / 12 月</td><td><b>“北京中轴线”申遗成功；春节列入人类非物质文化遗产代表作名录。</b></td><td>文化自信、“两创”、文明交流互鉴；必修 4 文化。</td></tr>
+          <tr><td>2025 年 5 月 20 日</td><td><b>民营经济促进法施行</b>，这是我国第一部专门促进民营经济发展的基础性法律（公平竞争、投资融资促进、科技创新、规范经营、权益保护）。</td><td>“两个毫不动摇”、法治是最好的营商环境；必修 2、3。</td></tr>
+          <tr><td>2025 年 8 月 31 日—9 月 1 日</td><td><b>上海合作组织天津峰会</b>举行，习近平主席提出<strong>全球治理倡议</strong>（主权平等、国际法治、多边主义、以人为本、行动导向）。</td><td>与全球发展、全球安全、全球文明倡议并称“四大全球倡议”；人类命运共同体、多边主义。</td></tr>
+          <tr><td>2025 年 9 月 3 日</td><td><b>纪念中国人民抗日战争暨世界反法西斯战争胜利 80 周年大会</b>在天安门广场举行并阅兵；受阅装备全部为国产现役主战装备，无人智能、网电作战等新域新质力量亮相。</td><td>伟大抗战精神、民族精神、国家安全、国防和军队现代化；必修 4 文化、时政。</td></tr>
+          <tr><td>2025 年 10 月 20—23 日</td><td><b>党的二十届四中全会</b>审议通过《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》。</td><td>“十五五”时期是基本实现社会主义现代化<strong>夯实基础、全面发力</strong>的关键时期，具有承前启后的重要地位；“六个坚持”原则；七大主要目标（高质量发展取得显著成效居首）。</td></tr>
+          <tr><td>2025 年 11 月</td><td><b>第十五届全国运动会</b>由粤港澳三地联合举办。</td><td>“一国两制”、粤港澳大湾区、区域协调发展；必修 3、时政。</td></tr>
+          <tr><td>2025 年 11 月 5 日</td><td><b>福建舰入列</b>，我国第一艘电磁弹射型航空母舰。</td><td>科技强军、国防和军队现代化；时政。</td></tr>
+          <tr><td>2025 年 12 月 18 日</td><td><b>海南自由贸易港正式启动全岛封关运作。</b></td><td>高水平对外开放、制度型开放、以开放促改革；必修 2。</td></tr>
+          <tr><td>2025 年 12 月</td><td><b>中央经济工作会议</b>部署 2026 年经济工作，以“稳中求进、提质增效”定调，提出“五个必须”“八个坚持”，把<strong>坚持内需主导、建设强大国内市场</strong>列为首项任务。</td><td>宏观调控、扩大内需、高质量发展；必修 2。</td></tr>
+          <tr><td>2026 年 1 月 20 日</td><td>省部级主要领导干部学习贯彻党的二十届四中全会精神专题研讨班开班，强调<strong>建设现代化产业体系、实现产业体系整体跃升</strong>是“十五五”重要战略任务，要前瞻布局未来产业。</td><td>现代化产业体系、新质生产力、未来产业；必修 2。</td></tr>
+          <tr><td>2026 年 3 月</td><td><b>全国两会</b>：十四届全国人大四次会议批准“十五五”规划纲要——5 方面 20 项主要指标、16 方面战略任务、109 项重大工程。</td><td>人民代表大会制度、全过程人民民主、党的主张通过法定程序转化为国家意志；必修 1、3。</td></tr>
+          <tr><td>2025 年全年</td><td>“国补”加力扩围（手机、平板等纳入以旧换新）、育儿补贴等民生政策落地；“十四五”圆满收官。</td><td>扩大内需、共享发展、社会保障、以人民为中心；必修 2。</td></tr>
+          <tr><td>2025 年</td><td>美国对包括中国在内的贸易伙伴滥施关税；中国坚持多边贸易体制、扩大自主开放。</td><td>单边主义与多边主义、经济全球化、高水平对外开放；必修 2、国际时政。</td></tr>
+          <tr><td>2025 年 9 月</td><td>习近平主席在联合国气候变化峰会宣布中国新一轮国家自主贡献目标。</td><td>“双碳”目标、绿色发展、美丽中国、全球气候治理；必修 4。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin:22px 0 4px">（三）时政热词 30 个 · 一句话解释</h4>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>热词</th><th>一句话解释</th><th>关联模块</th></tr></thead>
+        <tbody>
+          <tr><td>中国式现代化</td><td>人口规模巨大、全体人民共同富裕、物质文明和精神文明相协调、人与自然和谐共生、走和平发展道路的现代化。</td><td>必修 1</td></tr>
+          <tr><td>新质生产力</td><td>创新起主导作用，具有高科技、高效能、高质量特征，以全要素生产率大幅提升为核心标志的先进生产力质态。</td><td>必修 2</td></tr>
+          <tr><td>高质量发展</td><td>全面建设社会主义现代化国家的首要任务，推动经济实现质的有效提升和量的合理增长。</td><td>必修 2</td></tr>
+          <tr><td>全过程人民民主</td><td>社会主义民主政治的本质属性，最广泛、最真实、最管用，选举民主与协商民主相结合。</td><td>必修 3</td></tr>
+          <tr><td>共同富裕</td><td>社会主义的本质要求、中国式现代化的重要特征；不是同步富裕、同时富裕、同等富裕。</td><td>必修 1、2</td></tr>
+          <tr><td>“两个毫不动摇”</td><td>毫不动摇巩固和发展公有制经济，毫不动摇鼓励、支持、引导非公有制经济发展。</td><td>必修 2</td></tr>
+          <tr><td>全国统一大市场</td><td>高效规范、公平竞争、充分开放的国内市场，破除地方保护和市场分割。</td><td>必修 2</td></tr>
+          <tr><td>新发展格局</td><td>以国内大循环为主体、国内国际双循环相互促进；坚持扩大内需的战略基点。</td><td>必修 2</td></tr>
+          <tr><td>“两重”“两新”</td><td>国家重大战略实施和重点领域安全能力建设；大规模设备更新和消费品以旧换新。</td><td>必修 2</td></tr>
+          <tr><td>“人工智能+”</td><td>推动人工智能与经济社会各领域深度融合，培育新产业新业态新模式。</td><td>必修 2</td></tr>
+          <tr><td>未来产业</td><td>量子科技、生物制造、氢能和核聚变能、脑机接口、具身智能、第六代移动通信等前沿领域。</td><td>必修 2</td></tr>
+          <tr><td>“投资于人”</td><td>推动更多资金资源用于人的全面发展、民生改善和人力资本积累。</td><td>必修 2</td></tr>
+          <tr><td>银发经济</td><td>向老年人提供产品或服务，以及为老龄阶段做准备的一系列经济活动的总和。</td><td>必修 2</td></tr>
+          <tr><td>低空经济</td><td>以低空飞行活动为牵引，涵盖低空制造、低空飞行、低空保障等的综合性经济形态。</td><td>必修 2</td></tr>
+          <tr><td>城市更新</td><td>从大规模增量扩张转向存量提质增效，建设宜居、韧性、智慧城市。</td><td>必修 2</td></tr>
+          <tr><td>乡村全面振兴</td><td>产业振兴、人才振兴、文化振兴、生态振兴、组织振兴“五个振兴”。</td><td>必修 2</td></tr>
+          <tr><td>“千万工程”</td><td>浙江“千村示范、万村整治”工程，学习运用其经验推进乡村全面振兴。</td><td>必修 2</td></tr>
+          <tr><td>粮食安全</td><td>中国人的饭碗牢牢端在自己手中，藏粮于地、藏粮于技，守住耕地红线、推进种业振兴。</td><td>必修 2</td></tr>
+          <tr><td>“双碳”</td><td>力争 2030 年前实现碳达峰、2060 年前实现碳中和。</td><td>必修 2、4</td></tr>
+          <tr><td>美丽中国</td><td>人与自然和谐共生的现代化，绿水青山就是金山银山。</td><td>必修 4</td></tr>
+          <tr><td>“两个结合”</td><td>马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合。</td><td>必修 1、4</td></tr>
+          <tr><td>“两创”</td><td>对中华优秀传统文化进行创造性转化、创新性发展。</td><td>必修 4</td></tr>
+          <tr><td>四大全球倡议</td><td>全球发展倡议、全球安全倡议、全球文明倡议、全球治理倡议。</td><td>时政、必修 4</td></tr>
+          <tr><td>人类命运共同体</td><td>建设持久和平、普遍安全、共同繁荣、开放包容、清洁美丽的世界。</td><td>时政</td></tr>
+          <tr><td>“全球南方”</td><td>新兴市场国家和发展中国家群体性崛起，是国际秩序变革的重要力量。</td><td>时政</td></tr>
+          <tr><td>总体国家安全观</td><td>以人民安全为宗旨、政治安全为根本、经济安全为基础、军事科技文化社会安全为保障、促进国际安全为依托。</td><td>时政、必修 3</td></tr>
+          <tr><td>新时代“枫桥经验”</td><td>基层社会治理经验，做到矛盾不上交、平安不出事、服务不缺位。</td><td>必修 3</td></tr>
+          <tr><td>制度型开放</td><td>稳步扩大规则、规制、管理、标准等制度型开放，对接国际高标准经贸规则。</td><td>必修 2</td></tr>
+          <tr><td>“十五五”</td><td>2026—2030 年，基本实现社会主义现代化夯实基础、全面发力的关键时期。</td><td>必修 1、时政</td></tr>
+          <tr><td>综合整治“内卷式”竞争</td><td>依法治理低价无序竞争、地方保护和市场分割，维护公平竞争市场秩序。</td><td>必修 2</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin:22px 0 4px">（四）时政主观题“万能句”</h4>
+    <div class="callout tip">
+      <ul class="tight">
+        <li><b>经济类：</b>贯彻新发展理念，构建新发展格局，推动高质量发展；坚持创新驱动发展，加快发展新质生产力，建设现代化产业体系；坚持扩大内需战略基点，建设强大国内市场，纵深推进全国统一大市场建设；坚持“两个毫不动摇”，激发各类经营主体活力；坚持以人民为中心，扎实推进共同富裕。</li>
+        <li><b>政治类：</b>坚持党的全面领导，发挥党总揽全局、协调各方的领导核心作用；发展全过程人民民主，保障人民当家作主；坚持党的领导、人民当家作主、依法治国有机统一；建设法治政府、法治社会，在法治轨道上推进国家治理体系和治理能力现代化。</li>
+        <li><b>文化类：</b>坚定文化自信，坚持以社会主义核心价值观引领文化建设；推动中华优秀传统文化创造性转化、创新性发展；加强文化交流互鉴，增强中华文明传播力影响力，建设社会主义文化强国。</li>
+        <li><b>哲学类：</b>坚持一切从实际出发、实事求是；尊重客观规律与发挥主观能动性相结合；坚持用联系、发展、全面的观点看问题；坚持具体问题具体分析，两点论与重点论相统一；坚持群众观点和群众路线，在劳动和奉献中创造价值。</li>
+        <li><b>国际类：</b>坚持独立自主的和平外交政策，推动构建人类命运共同体；践行真正的多边主义，落实四大全球倡议；坚持共商共建共享，高质量共建“一带一路”，推动经济全球化朝着更加开放、包容、普惠、平衡、共赢的方向发展。</li>
+        <li><b>“为什么能”类：</b>党的坚强领导是根本保证；中国特色社会主义制度优势是最大优势；坚持以人民为中心是力量源泉；改革开放是关键一招；科技自立自强是战略支撑。</li>
+      </ul>
+    </div>
+
+    <h4 style="margin:22px 0 4px">（五）时政与模块 · 选择题易错 22 条</h4>
+    <div class="callout warn allowbreak">
+      <ol class="mistakes">
+        <li>“共同富裕就是同步富裕、同等富裕。”——错。共同富裕是全体人民共同富裕，不是平均主义，也不是同步、同时、同等。</li>
+        <li>“市场在资源配置中起决定性作用，政府也能起决定性作用。”——错。市场起决定性作用，政府更好发挥作用。</li>
+        <li>“非公有制经济是社会主义经济的重要组成部分。”——错。非公有制经济是<em>社会主义市场经济</em>的重要组成部分；社会主义经济专指公有制经济。</li>
+        <li>“国有经济在各个行业和领域都占支配地位。”——错。国有经济控制国民经济命脉，主导作用主要体现在控制力上。</li>
+        <li>“公有制主体地位就是公有资产在各地区、各行业都占优势。”——错。就全国而言，公有资产在社会总资产中占优势，有的地方、有的行业可以有所差别。</li>
+        <li>“政协是国家机关，行使国家权力。”——错。政协是爱国统一战线组织，是重要机构，不是国家机关。</li>
+        <li>“全国人大常委会是最高国家权力机关。”——错。全国人大是最高国家权力机关，常委会是其常设机关。</li>
+        <li>“人大代表行使立法权、决定权。”——错。立法权、决定权属于人大及其常委会；人大代表有审议权、表决权、提案权、质询权。</li>
+        <li>“民族自治地方的法院、检察院是自治机关。”——错。自治机关只有自治地方的人大和人民政府。</li>
+        <li>“村委会、居委会是基层政权机关。”——错。它们是基层群众性自治组织，乡镇政府与村委会是指导关系。</li>
+        <li>“党履行国家职能，直接管理经济和社会事务。”——错。党是领导核心，不直接履行国家职能；国家职能由政府等国家机关履行。</li>
+        <li>“民主党派是执政党，与中国共产党共同执政。”——错。中国共产党是执政党，民主党派是参政党。</li>
+        <li>“哲学是科学的世界观和方法论。”——错。哲学有正确与错误之分，只有马克思主义哲学是科学的世界观和方法论。</li>
+        <li>“意识能直接改造客观世界，实践没有直接现实性。”——错。实践具有直接现实性，意识必须通过实践才能改造世界。</li>
+        <li>“人可以创造、消灭或改变规律。”——错。规律客观，人只能认识和利用规律。</li>
+        <li>“真理是主观的，因人而异。”——错。真理是客观的，检验真理的唯一标准是实践。</li>
+        <li>“量变必然引起质变。”——错。量变达到一定程度才引起质变。</li>
+        <li>“矛盾的特殊性寓于普遍性之中。”——错。正确表述是普遍性寓于特殊性之中，特殊性包含普遍性。</li>
+        <li>“社会意识决定社会存在，价值观决定人生道路。”——错。社会存在决定社会意识；价值观起导向作用，不起决定作用。</li>
+        <li>“文化决定经济和政治，文化是综合国力的决定性因素。”——错。文化由经济政治决定并反作用于它们；文化是综合国力竞争的重要因素。</li>
+        <li>“文化多样性会被消除，文化交流会走向文化趋同。”——错。要尊重文化多样性，交流互鉴、和而不同。</li>
+        <li>“传统文化都是财富，传承就是原封不动地保留。”——错。要取其精华、去其糟粕，推动创造性转化、创新性发展。</li>
+      </ol>
+    </div>
+
+    <h3>七、主观题答题模板</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>题型</th><th>设问特征</th><th>答题结构</th></tr></thead>
+        <tbody>
+          <tr><td>原因 / 依据类</td><td>为什么、依据、合理性</td><td>理论依据（原理）+ 现实依据（国情、材料）+ 意义</td></tr>
+          <tr><td>措施 / 建议类</td><td>如何、怎样、建议</td><td>主体 + 具体做法 + 原理 + 材料</td></tr>
+          <tr><td>意义 / 影响类</td><td>意义、作用、影响</td><td>多主体（个人、社会、国家、世界）+ 多领域（经济、政治、文化、生态）</td></tr>
+          <tr><td>体现 / 说明类</td><td>体现了、说明了</td><td>原理 + 材料一一对应，逐条列</td></tr>
+          <tr><td>评析 / 辨析类</td><td>评析、辨析、评价</td><td>判断（片面 / 正确 / 错误）+ 分析合理与局限 + 结论</td></tr>
+          <tr><td>启示 / 借鉴类</td><td>启示、借鉴</td><td>原理 + 做法（分主体、分角度）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <h4>主体定位速查（选择题“主体错位”专杀）</h4>
+      <ul>
+        <li><b>党</b>：领导核心；科学执政、民主执政、依法执政；全面从严治党。<b>不履行政府职能。</b></li>
+        <li><b>政府</b>：经济调节、市场监管、社会管理、公共服务；依法行政；接受监督。<b>不代替人大行使国家权力。</b></li>
+        <li><b>人大</b>：立法权、决定权、任免权、监督权；<b>人大代表</b>：审议、表决、提案、质询。</li>
+        <li><b>政协</b>：政治协商、民主监督、参政议政；<b>不是国家机关。</b></li>
+        <li><b>公民</b>：选举权和被选举权、政治自由、监督权；依法有序参与。</li>
+        <li><b>企业</b>：诚信经营、创新、守法、承担社会责任；<b>个人</b>：践行社会主义核心价值观、依法行使权利履行义务。</li>
+      </ul>
+    </div>
+
+    <div class="callout warn">
+      <h4>高频易错点</h4>
+      <ol class="mistakes">
+        <li>公有制主体与国有经济主导混淆；非公有制经济是“重要组成部分”，不是“补充”。</li>
+        <li>市场在资源配置中起决定性作用，政府是“更好发挥”作用，不是取代市场。</li>
+        <li>宏观调控以经济手段和法律手段为主，行政手段为辅。</li>
+        <li>人民政协不是国家机关，不行使国家职能；民主党派是参政党，不是反对党、在野党。</li>
+        <li>民族乡不是民族自治地方；自治机关只包括自治地方的人大和政府。</li>
+        <li>村委会、居委会不是国家机关，不是基层政权。</li>
+        <li>检察院是法律监督机关，法院是审判机关；政府是行政机关。</li>
+        <li>党不履行政府职能；政府不能行使国家权力，人大行使国家权力。</li>
+        <li>意识不能直接改造世界，必须通过实践；物质不依赖于意识，意识依赖于物质。</li>
+        <li>矛盾普遍性与特殊性是共性与个性关系，不是整体与部分关系。</li>
+        <li>实践是检验认识的真理性的唯一标准，不是权威、多数人意见或书本。</li>
+        <li>真理是客观的，但价值判断与价值选择具有主体差异性、社会历史性。</li>
+        <li>文化对经济、政治是反作用，不是决定作用；文化有相对独立性。</li>
+        <li>“新事物”不等于“新出现的事物”，要看是否符合规律、有强大生命力。</li>
+        <li>新时代主要矛盾变化，没有改变我国仍处于并将长期处于社会主义初级阶段的基本国情。</li>
+      </ol>
+    </div>
+
+    <div class="callout tip">
+      <h4>考场策略（河南 80 分钟）</h4>
+      <p>选择题 25–28 分钟，用排除法：表述绝对化的（“消除”“杜绝”“唯一”“根本保证”等）先警惕，再看主体是否对得上、是否与材料有关。主观题 40–45 分钟：先审设问（知识范围、主体、题型），再列原理，再结合材料，分点作答——<strong>每点“原理一句 + 材料一句”</strong>。不会的题也绝不能留白，把相关模块的术语写上去就有机会得点分。</p>
+    </div>
+
+  </section>
+
+  <!-- ================= 附录 ================= -->
+  <section class="subject" id="plan" style="--accent:#8a2118;--accent-ink:#5e1611;--accent-soft:#f5e6e2">
+    <div class="subject-head">
+      <div class="subj-no">06</div>
+      <div class="subj-title">
+        <small>APPENDIX　·　冲刺安排与考场规范</small>
+        <h2>附录</h2>
+      </div>
+    </div>
+
+    <h3>考前 48 小时安排（12 月 25 日下午—27 日）</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>时段</th><th>任务</th></tr></thead>
+        <tbody>
+          <tr><td><b>12 月 25 日<br>下午 + 晚上</b></td><td>物理：公式速查 + 必修三磁场、电磁感应一页；数学：10 个必背公式 + 一套选填限时 40 分钟；语文：默写清单过一遍，只圈易错字；英语：三册高频短语 + 应用文 5 个提分句型；政治：主体定位表 + 时政专题（四中全会、“十五五”、新质生产力）。22:30 前睡，把准考证、身份证、文具装进透明袋。</td></tr>
+          <tr><td><b>12 月 26 日<br>6:40–12:00</b></td><td>6:40 起床，7:20 到考点，7:50 前完成入场（物理 8:20 开考）。物理考完不对答案，看数学公式；10:10 前入场（数学 10:30 开考），12:00 结束。午餐清淡，午休 30 分钟。</td></tr>
+          <tr><td><b>12 月 26 日<br>14:00–晚上</b></td><td>14:20 到考点，14:30 入场（语文 15:00 开考），16:30 结束。回家只做三件事：政治四模块框架 + 主体定位；英语作文模板默写 2 遍；语文默写易错字再看一遍。不刷新题，22:00 前睡。</td></tr>
+          <tr><td><b>12 月 27 日<br>7:20–12:00</b></td><td>7:50 前入场（政治 8:20 开考），9:40 结束；10:00 前入场（外语 10:30 开考，10:15 后不得入场），12:00 结束。两科之间不讨论答案，只看作文句型。</td></tr>
+          <tr><td><b>考后</b></td><td>成绩在河南省教育考试院网站（haeea.cn）查询；信息技术 2027 年 1 月 5—6 日上午另行安排。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <h4>进考场带什么、不带什么</h4>
+      <p><b>必带：</b>准考证、身份证；透明外壳黑色中性笔（含备用芯）、2B 自动涂卡铅笔（含备用芯）、HB/2B 绘图铅笔、无封套橡皮、45°/30° 三角板、圆规、直尺，全部装进全透明塑料文具袋。<br>
+      <b>禁带：</b>手机、智能手表、耳机、电子存储设备、涂改液、修正带、不透明文具盒、任何资料。进考点前把手机交给家长或按考点要求存放。</p>
+    </div>
+
+    <h3>考场通用规范</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>环节</th><th>要点</th></tr></thead>
+        <tbody>
+          <tr><td>考前准备</td><td>准考证、身份证；透明外壳黑色中性笔（含备用芯）、2B 自动涂卡铅笔、HB/2B 绘图铅笔、无封套橡皮、三角板、圆规、直尺，全部装入全透明塑料文具袋；不带手机、智能手表、耳机、涂改液、修正带；提前踩点，物理/语文/政治/外语开考前 30 分钟、数学开考前 20 分钟到场。</td></tr>
+          <tr><td>填写信息</td><td>开考后先填姓名、考号，贴条形码，核对试卷页码与科目是否正确。</td></tr>
+          <tr><td>答题卡</td><td>选择题用 2B 铅笔涂满涂黑，修改用橡皮擦净；主观题写在指定区域内，超出边框无效；字迹工整，分点标号。</td></tr>
+          <tr><td>时间策略</td><td>先易后难，遇到卡壳的题先标记跳过；预留 5–10 分钟检查涂卡、单位、符号与漏题。</td></tr>
+          <tr><td>检查重点</td><td>姓名考号是否填全；选择题是否错位；计算题是否带单位、是否写“答”；作文题目、字数是否达标。</td></tr>
+          <tr><td>心态</td><td>合格考以“过关”为目标，基础题拿稳即可；不因一道题影响整场，考完不对答案。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>常见问题</h3>
+    <div class="callout purple">
+      <h4>河南合格考六个关键问题</h4>
+      <ul>
+        <li><b>考什么？</b>语文必修上、下册；数学必修第一、二册；外语必修一至三册；物理必修 1、2、3；思想政治必修 1–4，另加 2024 年 4 月以来国内外重要时政、党的二十大和二十届三中全会精神（2025 级以学校下发范围为准）。</li>
+        <li><b>多少分算合格？</b>不是 60 分线，而是按人数比例划 A、B、C、D、E：A 约 20%、B 约 30%、C 约 30%、D 与 E 共约 20%，其中 E 为不合格（不超过 5%）。</li>
+        <li><b>不合格怎么办？</b>随下一年级相应科目合格考补考一次；合格后不再重复报考。</li>
+        <li><b>有什么用？</b>合格考合格是普通高中毕业的主要依据，也是报名参加高考的前提条件。</li>
+        <li><b>能提前交卷吗？</b>不能。开考 15 分钟后迟到不得入场；外语开考前 15 分钟（10:15）后不得入场。</li>
+        <li><b>开卷吗？</b>五科全部闭卷笔试；信息技术为上机考试，2027 年 1 月 5—6 日上午进行。</li>
+      </ul>
+    </div>
+
+  </section>
+
+
+</main>
+
+<button class="backtop" id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<footer>
+  <div class="wrap" style="padding:0">
+    <p>本手册依据《普通高中课程方案和语文等学科课程标准（2017 年版 2020 年修订）》必修课程内容整理，供学业水平合格性考试复习使用。</p>
+    <p>本版按河南省教育厅、河南省教育考试院 2025 级合格考通知与考生指南整理（截至 2026 年 12 月 25 日）；如与最新通知不一致，以省教育考试院为准。</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var bar = document.getElementById('progress');
+  var top = document.getElementById('backtop');
+
+  function update(){
+    var y = window.scrollY || window.pageYOffset;
+    var pos = y + 100, cur = 0;
+    targets.forEach(function(t,i){ if(t && t.offsetTop <= pos) cur = i; });
+    links.forEach(function(a,i){ a.classList.toggle('active', i === cur); });
+    if(bar){
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.width = (h > 0 ? Math.min(100, y / h * 100) : 0) + '%';
+    }
+    if(top){ top.classList.toggle('show', y > 700); }
+  }
+  window.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update);
+  update();
+
+  if(top){ top.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); }); }
+
+  // 字号切换：标准 / 大号 / 特大
+  var z = 0, btn = document.getElementById('zoomBtn');
+  var names = ['标准','大号','特大'];
+  if(btn){
+    btn.addEventListener('click', function(){
+      z = (z + 1) % 3;
+      document.body.classList.remove('zoom-1','zoom-2');
+      if(z === 1) document.body.classList.add('zoom-1');
+      if(z === 2) document.body.classList.add('zoom-2');
+      btn.textContent = '字号：' + names[z];
+    });
+  }
+
+  // 给每个单元格补上表头文字，手机端表格变成卡片时显示
+  Array.prototype.forEach.call(document.querySelectorAll('table'), function(t){
+    if(t.classList.contains('night')) return;
+    var heads = Array.prototype.map.call(t.querySelectorAll('thead th'), function(th){ return th.textContent.trim(); });
+    if(!heads.length) return;
+    Array.prototype.forEach.call(t.querySelectorAll('tbody tr'), function(tr){
+      Array.prototype.forEach.call(tr.children, function(td, i){
+        if(heads[i] && !td.hasAttribute('data-label')) td.setAttribute('data-label', heads[i]);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
